@@ -1,0 +1,787 @@
+id	speaker	clip_s	gap_after_s	score	text
+L367	Alemania	1.41	0.44	1.0	Ese castillo del parque...
+L368	Alemania	1.7	0.58	1.0	...se parece mucho a uno mío.
+L369	Alemania	1.96	0.48	0.88	Neuschwanstein. En Baviera.
+L370	Alemania	1.53	0.34	1.0	Lo tomaron como inspiración.
+L371	Alemania	1.76	0.26	0.97	Y el mío es mucho más alto.
+L373	Alemania	1.78	0.43	1.0	Es un dato. Y otra cosa.
+L374	Alemania	1.41	0.26	1.0	El cuento de la manzana...
+L375	Alemania	1.55	0.28	0.98	...y el del zapato de cristal...
+L376	Alemania	1.43	0.4	0.91	...los recogieron los Grimm.
+L377	Alemania	1.41	0.39	1.0	Dos hermanos alemanes.
+L482	Alemania	2.59	0.35	1.0	Yo, tres franjas. Ni una cruz.
+L298	Astrónoma	2.25	0.47	1.0	Detective, la foto dice algo más.
+L300	Astrónoma	1.28	0.36	1.0	Mire dónde está la Polar.
+L301	Astrónoma	1.36	0.28	0.99	No está cerca del suelo.
+L302	Astrónoma	1.09	0.38	1.0	Está muy alta.
+L304	Astrónoma	0.84	0.33	1.0	Es un truco...
+L305	Astrónoma	1.45	0.35	1.0	...de los marineros de antes.
+L306	Astrónoma	1.21	0.18	1.0	La altura de la Polar...
+L307	Astrónoma	1.06	0.24	0.98	...sobre el horizonte...
+L308	Astrónoma	1.74	0.46	1.0	...es casi igual a tu latitud.
+L309	Astrónoma	1.24	0.22	1.0	Si estás en el ecuador,
+L310	Astrónoma	1.41	0.36	1.0	la Polar toca el suelo.
+L311	Astrónoma	1.45	0.16	1.0	Si estás en el Polo Norte,
+L312	Astrónoma	1.17	0.4	0.99	la tienes encima.
+L314	Astrónoma	1.54	0.2	0.64	Más de cincuenta grados.
+L316	Astrónoma	1.98	0.35	0.86	...al norte del paralelo 50.
+L199	Australia	1.48	0.37	0.98	Yo en mi cielo tengo otra.
+L200	Australia	1.11	0.42	0.99	La Cruz del Sur.
+L201	Australia	1.28	0.43	1.0	Está hasta en mi bandera.
+L202	Australia	0.9	0.2	0.94	Desde Canberra,
+L203	Australia	1.44	0.39	1.0	la Polar no la veo nunca.
+L205	Australia	0.86	0.28	1.0	Me voy al vagón.
+L206	Australia	1.1	0.43	1.0	Con mis estrellas.
+L209	Australia	1.12	0.37	1.0	¡Me la copiaste!
+L249	Australia	1.16	0.31	1.0	Yo tengo otra teoría.
+L250	Australia	0.73	0.24	1.0	Fue el gato.
+L253	Australia	0.78	0.26	0.93	¡Vivía allí!
+L254	Australia	1.78	0.35	1.0	¡Conocía todos los rincones!
+L086	Austria	1.35	0.4	0.99	Yo tampoco tengo mar.
+L087	Austria	1.31	0.32	1.0	Pero tengo una noria...
+L088	Austria	1.23	0.29	0.97	...famosa en Viena.
+L089	Austria	1.42	0.41	0.68	Del siglo diecinueve.
+L091	Austria	1.37	0.27	1.0	Barcos en el Danubio.
+L092	Austria	1.45	0.39	0.99	No llegan a California.
+L119	Austria	0.9	0.4	0.96	¡Mi violín!
+L145	Austria	0.76	0.51	0.65	¡Ay, no!
+L236	Austria	1.63	0.48	0.98	Yo creo que fue un amante...
+L237	Austria	1.23	0.37	1.0	...de los castillos.
+L238	Austria	1.34	0.33	1.0	El castillo del parque...
+L239	Austria	0.96	0.31	1.0	...es pequeñito.
+L240	Austria	1.64	0.34	0.68	Solo veintitrés metros.
+L247	Austria	0.67	0.35	1.0	¡Trampa!
+L105	Bolivia	1.38	0.39	1.0	Yo tengo marina de guerra.
+L107	Bolivia	1.16	0.44	0.99	En el lago Titicaca.
+L108	Bolivia	1.45	0.2	0.99	Perdí mi costa en una guerra,
+L109	Bolivia	1.0	0.37	0.93	hace muchísimo.
+L110	Bolivia	1.46	0.43	1.0	Pero los barcos los conservo.
+L120	Bolivia	1.48	0.4	1.0	¡Yo me mareo en las bajadas!
+L233	Bolivia	1.03	0.48	1.0	¡Pues para mí fue...
+L234	Bolivia	1.31	0.29	1.0	...alguien sin montañas!
+L235	Bolivia	1.41	0.43	0.99	Para tener por fin una.
+L263	Bolivia	0.7	0.35	0.76	Ay, no.
+L214	Brasil	1.05	0.3	1.0	Mi bandera tiene...
+L215	Brasil	1.6	0.38	0.61	...veintisiete estrellas.
+L216	Brasil	1.2	0.29	1.0	Una por cada estado.
+L217	Brasil	1.18	0.57	1.0	Y el Distrito Federal.
+L219	Brasil	1.95	0.39	1.0	Esa no. Brasilia está en el sur.
+L221	Brasil	1.14	0.29	1.0	¡Pero me llevo la pelota!
+L227	Brasil	1.22	0.39	0.97	¡Mira, sin manos!
+L257	Brasil	1.11	0.28	0.99	¡Fue alguien que quería...
+L258	Brasil	1.2	0.17	1.0	...un parque gratis!
+L259	Brasil	0.88	0.26	0.83	¡Sin colas!
+L262	Brasil	1.6	0.33	1.0	¡Las colas son una tortura!
+L356	Brasil	1.11	0.09	0.84	¡Siéntate en el de atrás,
+L357	Brasil	0.86	0.34	0.99	que se mueve más!
+L610	Brasil	1.32	0.28	1.0	¡Es una montaña rusa!
+L625	Brasil	1.96	0.35	0.69	¡Uuuuh! ¡Un siglo!
+L362	Bélgica	2.08	0.33	0.83	Y Bruselas, a cincuenta coma ocho.
+L363	Bélgica	1.21	0.31	0.99	También por los pelos.
+L364	Bélgica	0.89	0.41	1.0	Y con chocolate.
+L447	Bélgica	1.23	0.21	1.0	Y yo patatas fritas.
+L448	Bélgica	1.64	0.44	1.0	Que son mías, no francesas.
+L490	Bélgica	1.81	0.33	1.0	Negro, amarillo, rojo.
+L491	Bélgica	1.88	0.35	1.0	Como unas patatas fritas quemadas.
+L348	Canadá	1.28	0.34	1.0	Mi país llega casi...
+L349	Canadá	1.23	0.47	1.0	...hasta el Polo Norte.
+L352	Canadá	0.95	0.37	1.0	Siempre me pasa.
+L353	Canadá	0.84	0.27	1.0	Tanto norte...
+L354	Canadá	1.23	0.35	0.99	...y la capital en el sur.
+L326	China	1.2	0.26	0.99	Yo también tengo parque.
+L327	China	0.68	0.35	0.73	En Shanghái.
+L328	China	1.91	0.27	1.0	Con el castillo más alto de todos.
+L330	China	1.83	0.21	0.99	Pues fuera. Pero el castillo,
+L331	China	0.91	0.35	1.0	el más alto.
+L672	Científica	1.13	0.14	1.0	Debajo de lo quemado,
+L673	Científica	0.91	0.37	0.93	se ve el color.
+L674	Científica	1.09	0.24	0.98	El papel era rojo.
+L677	Científica	1.24	0.28	0.99	Y tiene una cruz blanca.
+L678	Científica	1.27	0.37	0.97	Corrida hacia el palillo.
+L679	Científica	1.23	0.25	0.97	Una banderita de papel.
+L680	Científica	0.93	0.29	1.0	De las que se ponen...
+L681	Científica	1.47	0.35	0.96	...en las tartas de cumpleaños.
+L003	Demi	2.38	0.42	0.98	Han robado Disneyland. Entero.
+L004	Demi	3.31	0.34	0.43	194 sospechosos. Cinco pistas.
+L005	Demi	2.0	0.32	1.0	El último que quede es el ladrón.
+L007	Demi	1.26	0.42	1.0	¿Lo adivinas antes que yo?
+L008	Demi	1.77	0.35	1.0	En cada pista hay escondido...
+L009	Demi	1.91	0.23	0.98	...un cubo de palomitas pequeñito.
+L010	Demi	1.98	0.27	1.0	Cuéntalos. Al final te pregunto.
+L016	Demi	0.77	0.28	0.97	¿Y qué había?
+L020	Demi	1.72	0.5	0.99	¿Nieve? ¿En California?
+L022	Demi	1.72	0.27	0.99	El ladrón se dejó dos cosas.
+L023	Demi	1.25	0.34	0.97	Una: una nota.
+L025	Demi	1.87	0.45	0.99	Que alguien se siente muy viejo.
+L027	Demi	1.86	0.36	0.95	Dos: un palillo de madera.
+L029	Demi	1.29	0.18	1.0	Tiene un papelito pegado.
+L030	Demi	1.94	0.37	1.0	Pero está quemado. No se ve nada.
+L031	Demi	1.24	0.44	0.93	Lo mando al laboratorio.
+L033	Demi	0.77	0.29	1.0	¿Usted es...?
+L042	Demi	0.89	0.35	1.0	¿Qué vio anoche?
+L051	Demi	1.47	0.31	0.99	¿Y hacia dónde se fue el barco?
+L054	Demi	0.73	0.35	0.99	¿Qué bandera?
+L059	Demi	1.03	0.34	1.0	¿Y qué forma tenía?
+L063	Demi	1.54	0.28	1.0	El gato lo vio clarito.
+L064	Demi	1.54	0.26	0.99	El parque se fue en barco.
+L065	Demi	1.79	0.24	1.0	Y un barco, para llegar a casa...
+L066	Demi	1.36	0.26	1.0	...necesita un puerto.
+L067	Demi	0.53	0.24	1.0	O sea,
+L068	Demi	2.06	0.28	0.95	el país del ladrón tiene costa.
+L071	Demi	0.83	0.18	0.95	¿Usted también?
+L081	Demi	1.17	0.3	0.98	¿Tienes mar, Suiza?
+L083	Demi	0.48	0.26	1.0	Fuera.
+L090	Demi	0.58	0.3	1.0	¿Y barco?
+L093	Demi	0.5	0.26	1.0	Fuera.
+L095	Demi	1.19	0.42	1.0	El Caspio no tiene...
+L096	Demi	1.3	0.21	0.95	...salida al océano.
+L097	Demi	1.3	0.28	1.0	Muchos lo llaman el lago...
+L098	Demi	1.36	0.28	1.0	...más grande del mundo.
+L100	Demi	1.3	0.18	1.0	Salado y cerrado.
+L101	Demi	0.91	0.26	1.0	Un barco desde...
+L102	Demi	1.29	0.28	0.99	...California no llega.
+L104	Demi	0.53	0.28	1.0	Fuera.
+L106	Demi	0.62	0.27	1.0	¿Sin mar?
+L111	Demi	1.66	0.35	1.0	Muy digno. Pero fuera.
+L115	Demi	2.21	0.35	0.99	Y los eliminados... al vagón.
+L117	Demi	1.04	0.04	1.0	Para que no se vayan.
+L118	Demi	1.02	0.15	1.0	Y para que opinen.
+L121	Demi	1.43	0.2	0.37	Quedan 150.
+L122	Demi	1.34	0.13	1.0	Y casi todo el mapa...
+L123	Demi	1.1	0.28	1.0	...sigue encendido.
+L124	Demi	2.07	0.32	0.99	Pausa si quieres. ¿Sigue tu país?
+L125	Demi	1.69	0.3	0.9	Estados Unidos, una pregunta.
+L126	Demi	1.21	0.27	0.98	¿Alguien odia tu parque?
+L129	Demi	0.83	0.24	1.0	¿Siempre lo fue?
+L131	Demi	0.9	0.25	1.0	El día que abrió.
+L132	Demi	1.16	0.23	1.0	En el propio parque...
+L133	Demi	1.59	0.29	1.0	...lo llamaron Domingo Negro.
+L141	Demi	0.66	0.3	0.99	¿Y qué pasó?
+L148	Demi	0.5	0.36	0.99	¿Por qué?
+L154	Demi	1.21	0.3	0.98	¿Y qué eligió el dueño?
+L163	Demi	0.73	0.32	0.97	¿Falsas?
+L167	Demi	1.07	0.25	1.0	Muy emprendedor.
+L169	Demi	1.38	0.32	0.96	Entonces, a lo mejor...
+L170	Demi	0.87	0.1	1.0	...alguien de aquel...
+L171	Demi	1.36	0.26	0.98	...día quiere venganza.
+L175	Demi	2.58	0.27	0.99	La nota decía: "Yo cumplo siglos".
+L176	Demi	2.16	0.35	0.98	Setenta años no es un siglo.
+L179	Demi	0.8	0.35	1.0	Y por cierto,
+L180	Demi	1.59	0.39	0.98	¿cuánto tardaron en construirlo?
+L183	Demi	1.57	0.24	1.0	Un parque entero en un año.
+L185	Demi	1.4	0.14	0.99	El ladrón me manda una foto.
+L188	Demi	1.77	0.26	1.0	Desde su capital. Mira bien.
+L189	Demi	1.68	0.23	0.94	Ese cazo es la Osa Mayor.
+L190	Demi	1.22	0.33	0.99	Y esa estrella sola...
+L191	Demi	1.33	0.23	0.99	...es la Estrella Polar.
+L193	Demi	1.23	0.06	0.99	Que está casi encima...
+L194	Demi	1.04	0.25	1.0	...del Polo Norte.
+L195	Demi	1.14	0.26	0.99	Y solo se ve desde...
+L196	Demi	1.2	0.3	1.0	...el hemisferio norte.
+L197	Demi	0.75	0.18	0.95	Desde el sur,
+L198	Demi	1.52	0.29	0.99	se esconde bajo el horizonte.
+L204	Demi	1.33	0.24	1.0	Fuera, Australia.
+L212	Demi	2.08	0.29	0.99	Fuera los dos. Y no discutan.
+L218	Demi	0.68	0.39	1.0	¿Y la Polar?
+L220	Demi	0.52	0.26	1.0	Fuera.
+L226	Demi	1.86	0.28	1.0	Un poquito cuenta igual. Fuera.
+L229	Demi	2.36	0.19	0.95	A ver. Teorías. Mientras suben.
+L264	Demi	1.46	0.35	1.0	Ninguna teoría sirve.
+L266	Demi	1.42	0.28	1.0	Tú no tienes mar, Suiza.
+L269	Demi	0.61	0.25	0.9	¿En Tokio?
+L280	Demi	1.14	0.23	1.0	O sea, no es robado.
+L282	Demi	1.3	0.21	0.98	Y el castillo es distinto.
+L283	Demi	1.14	0.29	1.0	El tuyo es más grande.
+L296	Demi	1.6	0.22	1.0	Nadie te ha preguntado, Francia.
+L299	Demi	0.67	0.24	1.0	¿Qué cosa?
+L303	Demi	0.99	0.27	1.0	¿Y eso qué importa?
+L313	Demi	0.7	0.34	1.0	¿Y en la foto?
+L315	Demi	1.36	0.36	0.97	Entonces su capital está...
+L319	Demi	1.06	0.38	0.87	Dos grados son...
+L320	Demi	1.81	0.18	0.7	...más de doscientos kilómetros.
+L322	Demi	0.94	0.19	0.97	Fuera, Francia.
+L329	Demi	1.82	0.28	0.97	Pekín está muy al sur de la línea.
+L337	Demi	1.21	0.28	1.0	Muy bien. ¿Y Roma?
+L339	Demi	0.5	0.21	1.0	Fuera.
+L343	Demi	0.47	0.28	0.99	¿De qué?
+L347	Demi	1.93	0.25	0.9	Madrid, a cuarenta. Fuera.
+L350	Demi	1.42	0.13	0.93	Pero tu capital, Ottawa,
+L351	Demi	1.39	0.25	0.35	está a cuarenta y cinco.
+L358	Demi	1.1	0.21	0.83	Quedan 16.
+L359	Demi	1.54	0.35	0.99	Todos en el norte de Europa.
+L365	Demi	1.53	0.35	1.0	Rápido. Uno por uno.
+L366	Demi	0.8	0.35	0.98	Alemania.
+L372	Demi	0.97	0.38	1.0	¿Eso es un motivo?
+L381	Demi	1.79	0.36	1.0	Francia, tú estás en el vagón.
+L384	Demi	1.0	0.31	1.0	Países Bajos.
+L393	Demi	1.28	0.44	0.97	¿Una papelera que habla?
+L396	Demi	0.88	0.24	0.99	Reino Unido.
+L404	Demi	0.66	0.26	1.0	Irlanda.
+L409	Demi	0.86	0.45	1.0	¿Lo encontraste?
+L411	Demi	0.57	0.27	1.0	Rusia.
+L413	Demi	0.49	0.36	0.75	¿Ah, sí?
+L417	Demi	0.62	0.25	1.0	Polonia.
+L423	Demi	2.19	0.25	1.0	Lituania, Letonia, Estonia.
+L427	Demi	0.71	0.3	1.0	Islandia.
+L432	Demi	1.12	0.28	1.0	¿Eso es una confesión?
+L434	Demi	0.69	0.27	0.96	Noruega.
+L438	Demi	1.52	0.23	0.99	¿Y qué tiene que ver con el caso?
+L440	Demi	0.82	0.19	1.0	Finlandia.
+L444	Demi	2.27	0.23	1.0	Ucrania, Bélgica. Rápido.
+L450	Demi	1.55	0.26	1.0	Suecia. Dinamarca.
+L460	Demi	1.83	0.25	0.98	Basta. Ninguno confiesa.
+L462	Demi	1.16	0.12	1.0	La bandera del barco.
+L463	Demi	0.97	0.26	0.99	¿Qué forma tenía?
+L472	Demi	1.7	0.26	1.0	Una cruz corrida hacia un lado.
+L473	Demi	2.09	0.2	1.0	Eso tiene nombre. Cruz nórdica.
+L487	Demi	0.85	0.14	0.98	Fuera todos.
+L492	Demi	0.51	0.35	1.0	Fuera.
+L498	Demi	2.54	0.35	1.0	Quedan cinco. Los países nórdicos.
+L499	Demi	1.46	0.2	0.99	Todos con su cruz corrida.
+L505	Demi	0.89	0.22	0.98	Quedan cinco.
+L506	Demi	1.39	0.21	0.97	Elige ahora a tu ladrón.
+L507	Demi	2.02	0.32	0.99	Escríbelo abajo, antes de seguir.
+L524	Demi	1.43	0.28	0.97	Eso no es una coartada.
+L526	Demi	1.42	0.27	0.88	Haz tu apuesta, detective.
+L587	Demi	1.67	0.2	1.0	El satélite siguió al barco.
+L588	Demi	1.2	0.16	1.0	Cruzó el Atlántico.
+L589	Demi	1.53	0.14	1.0	Subió por el mar del Norte.
+L590	Demi	1.37	0.22	1.0	Y entró en un estrecho.
+L591	Demi	1.09	0.39	0.92	El de Øresund.
+L593	Demi	2.23	0.39	0.97	Øresund. Con una o tachada.
+L594	Demi	2.03	0.31	0.94	Ahí el barco paró. Y descargó.
+L595	Demi	1.01	0.17	1.0	Pero unas nubes...
+L596	Demi	1.2	0.29	1.0	...taparon de qué lado.
+L597	Demi	1.35	0.2	1.0	Y en un lado del estrecho...
+L598	Demi	1.01	0.28	1.0	...está Dinamarca.
+L599	Demi	1.52	0.32	1.0	Y en el otro, Suecia.
+L608	Demi	1.0	0.22	0.99	Fuera los tres.
+L612	Demi	0.93	0.35	0.99	Y quedan dos.
+L613	Demi	2.04	0.35	0.99	Dinamarca. Y Suecia.
+L618	Demi	1.46	0.22	1.0	Empiezo contigo, Suecia.
+L620	Demi	1.43	0.36	1.0	¿Tienes parque de atracciones?
+L623	Demi	1.11	0.3	0.99	Más de un siglo.
+L626	Demi	2.46	0.3	0.99	La nota decía "yo cumplo siglos".
+L632	Demi	1.97	0.2	0.77	Hmm. Ahora tú, Dinamarca.
+L634	Demi	0.76	0.35	1.0	¿Tienes parque?
+L639	Demi	1.33	0.24	0.99	Y tú ya tienes los dos.
+L640	Demi	1.48	0.29	1.0	¿Para qué querrías un tercero?
+L648	Demi	0.61	0.33	0.99	¿Escania?
+L652	Demi	1.96	0.23	0.82	Eso fue hace más de trescientos...
+L653	Demi	1.25	0.32	0.53	...sesenta años.
+L664	Demi	1.71	0.25	0.98	Bueno. Dos sospechosos.
+L665	Demi	1.75	0.16	1.0	Los dos con parques antiguos.
+L666	Demi	1.71	0.23	1.0	Los dos con cruz en la bandera.
+L667	Demi	1.66	0.26	0.98	Y los dos en el Øresund.
+L668	Demi	0.88	0.3	0.84	Al laboratorio.
+L669	Demi	1.48	0.25	1.0	¿Dinamarca o Suecia?
+L670	Demi	1.38	0.32	0.99	Dilo en voz alta. Ya.
+L671	Demi	1.3	0.29	0.98	Primero, el palillo.
+L683	Demi	1.4	0.35	0.99	¿Y quién pone banderitas...
+L684	Demi	0.96	0.32	0.99	...en las tartas,
+L685	Demi	0.74	0.34	0.99	Dinamarca?
+L689	Demi	1.37	0.33	0.9	Y segundo, la nota.
+L690	Demi	2.3	0.31	0.99	"Yo cumplo siglos". En plural.
+L691	Demi	1.71	0.17	0.99	Suecia tiene un siglo y pico.
+L692	Demi	1.54	0.07	1.0	Pero en el juego, Noruega...
+L693	Demi	1.14	0.15	0.99	...habló de un parque...
+L694	Demi	2.12	0.11	0.83	...de más de cuatrocientos años.
+L696	Demi	0.93	0.34	1.0	Pero yo lo busqué.
+L697	Demi	2.09	0.18	0.92	Bakken. Al norte de Copenhague.
+L698	Demi	1.43	0.32	0.99	El parque más antiguo...
+L699	Demi	1.64	0.28	0.99	...del mundo que sigue abierto.
+L700	Demi	1.57	0.32	0.02	Cuatrocientos cuarenta...
+L701	Demi	1.11	0.32	0.94	...y tres años.
+L702	Demi	1.27	0.28	0.99	Eso sí son siglos.
+L703	Demi	1.35	0.25	0.98	El ladrón de Disneyland...
+L704	Demi	0.44	0.32	1.0	...es...
+L705	Demi	1.03	0.3	1.0	¡Dinamarca!
+L736	Demi	1.29	0.29	0.99	¿Y por eso te lo llevaste?
+L764	Demi	1.62	0.35	0.99	Eso no es un motivo, Suecia.
+L769	Demi	1.72	0.35	0.97	Repaso en veinte segundos.
+L770	Demi	2.02	0.26	1.0	Un barco: su país tiene costa.
+L771	Demi	1.11	0.23	1.0	La Estrella Polar:...
+L772	Demi	1.14	0.27	0.95	...hemisferio norte.
+L773	Demi	1.69	0.07	1.0	Y muy alta: al norte...
+L774	Demi	1.51	0.26	1.0	...del paralelo 50.
+L775	Demi	1.21	0.22	1.0	Una cruz nórdica.
+L776	Demi	1.46	0.22	0.98	El estrecho de Øresund.
+L777	Demi	1.1	0.25	1.0	Y en el laboratorio,
+L778	Demi	0.93	0.23	0.99	una banderita...
+L779	Demi	1.87	0.24	1.0	...y un parque de cuatro siglos.
+L780	Demi	1.73	0.22	0.98	¿Acertaste cuando quedaban cinco?
+L781	Demi	1.08	0.09	0.98	¿Y cuántos cubos...
+L782	Demi	1.39	0.22	1.0	...de palomitas contaste?
+L784	Demi	1.14	0.25	0.96	Pon el número abajo.
+L785	Demi	1.69	0.18	0.99	Soy Demi, el detective.
+L786	Demi	1.84	0.35	0.99	Y este caso queda cerrado.
+L453	Dinamarca	1.73	0.0	0.97	Y yo, las piececitas...
+L454	Dinamarca	1.89	0.36	1.0	...de plástico para construir.
+L457	Dinamarca	2.21	0.4	1.0	Mis piezas, con las manos.
+L459	Dinamarca	2.45	0.4	0.88	Las mías duelen más si las pisas.
+L504	Dinamarca	2.24	0.42	0.96	Y yo, en el medio de todos.
+L522	Dinamarca	1.39	0.26	0.99	Yo solo quiero decir...
+L523	Dinamarca	1.88	0.34	1.0	...que soy muy simpático.
+L525	Dinamarca	1.04	0.24	1.0	Pero es verdad.
+L615	Dinamarca	1.56	0.22	1.0	Con un puente en medio.
+L617	Dinamarca	1.75	0.26	1.0	Y que pagamos a medias.
+L633	Dinamarca	2.24	0.42	0.99	Estoy aquí. Sonriendo.
+L635	Dinamarca	2.0	0.33	1.0	Tengo dos muy famosos.
+L636	Dinamarca	4.45	0.36	0.43	Tivoli, en Copenhague, de 1843.
+L637	Dinamarca	1.91	0.2	1.0	Y uno más viejo todavía,
+L638	Dinamarca	1.14	0.37	1.0	a las afueras.
+L641	Dinamarca	2.19	0.46	1.0	Exacto. Para nada.
+L645	Dinamarca	1.09	0.42	0.98	Es que lo soy.
+L647	Dinamarca	2.66	0.22	0.99	¿Yo? ¡Tú me quitaste Escania!
+L650	Dinamarca	3.84	0.35	0.5	¡Que fue mío! ¡Hasta 1658!
+L654	Dinamarca	2.16	0.35	0.99	Y todavía me acuerdo.
+L657	Dinamarca	1.15	0.64	0.99	¡Las mías son...
+L658	Dinamarca	2.66	0.31	1.0	...más grandes y más planas!
+L660	Dinamarca	1.22	0.44	0.98	¡Eso es raro!
+L682	Dinamarca	0.53	0.47	0.04	Ay.
+L686	Dinamarca	2.21	0.23	0.98	...Yo. En los cumpleaños.
+L687	Dinamarca	2.1	0.42	0.98	En Navidad. En todo.
+L688	Dinamarca	2.37	0.5	0.99	Es una tradición muy bonita.
+L708	Dinamarca	1.58	0.4	0.99	Eso ya lo hablaremos.
+L710	Dinamarca	2.46	0.66	0.99	Bueno... sí. Fui yo.
+L712	Dinamarca	1.55	0.39	0.99	Te cuento una historia.
+L713	Dinamarca	3.23	0.38	0.45	En el verano de 1951...
+L714	Dinamarca	1.77	0.18	1.0	...un señor de California...
+L715	Dinamarca	1.37	0.31	0.97	...vino a mi Tivoli.
+L716	Dinamarca	1.19	0.12	1.0	Con su esposa...
+L717	Dinamarca	1.55	0.45	1.0	...y un amigo de la tele.
+L718	Dinamarca	1.88	0.22	0.96	Paseó por todo el parque.
+L719	Dinamarca	2.39	0.42	1.0	Y apuntaba cosas en una libretita.
+L720	Dinamarca	2.4	0.22	1.0	Los bancos. Los jardines.
+L721	Dinamarca	2.16	0.5	1.0	Las luces. La comida.
+L723	Dinamarca	1.61	0.37	0.98	Cuatro años después,
+L724	Dinamarca	1.47	0.35	0.99	abrió su parque.
+L725	Dinamarca	2.4	0.35	1.0	Limpio. Con jardines.
+L726	Dinamarca	1.75	0.36	0.97	Con luces por la noche.
+L727	Dinamarca	0.82	0.54	1.0	¿Te suena?
+L729	Dinamarca	1.07	0.13	1.0	Y cada año,
+L730	Dinamarca	1.79	0.2	1.0	tú celebras tu cumpleaños.
+L731	Dinamarca	1.92	0.14	1.0	Con fuegos artificiales.
+L732	Dinamarca	0.97	0.18	1.0	Con tarta.
+L733	Dinamarca	2.04	0.4	0.97	Y todo el mundo te felicita.
+L734	Dinamarca	1.82	0.18	0.99	Y yo cumplo siglos.
+L735	Dinamarca	1.84	0.59	1.0	Y nadie me dice nada.
+L737	Dinamarca	1.66	0.4	1.0	Quería ver mis parques...
+L738	Dinamarca	1.57	0.36	1.0	...y el tuyo juntos.
+L739	Dinamarca	1.84	0.21	1.0	Como una foto de familia.
+L740	Dinamarca	3.32	0.44	0.96	El abuelo, el padre... y el nieto.
+L742	Dinamarca	2.36	0.1	1.0	Y además, muchos de tus cuentos...
+L743	Dinamarca	1.59	0.38	0.98	...los escribió un danés.
+L744	Dinamarca	1.98	0.4	0.83	Hans Christian Andersen.
+L745	Dinamarca	1.54	0.2	0.94	La sirenita que quiere...
+L746	Dinamarca	1.22	0.31	1.0	...tener piernas.
+L747	Dinamarca	0.83	0.28	0.97	Es suya.
+L748	Dinamarca	2.43	0.32	0.17	De 1837.
+L749	Dinamarca	2.17	0.3	1.0	Y en mi puerto tiene una estatua.
+L752	Dinamarca	1.02	0.35	0.99	Te lo devuelvo.
+L753	Dinamarca	1.47	0.58	1.0	Con una condición.
+L755	Dinamarca	1.89	0.26	0.99	Que en la entrada de tu parque...
+L756	Dinamarca	1.59	0.29	1.0	...pongas un cartelito.
+L757	Dinamarca	2.24	0.53	1.0	Pequeño. Muy pequeño.
+L758	Dinamarca	4.3	0.35	0.52	"Gracias, Tivoli. 1951."
+L341	España	0.98	0.51	0.98	Yo también quiero...
+L342	España	0.99	0.58	1.0	...quejarme de algo.
+L344	España	0.5	0.62	1.0	De nada.
+L345	España	1.17	0.56	0.99	Pero todos se quejan...
+L346	España	1.29	0.35	1.0	...y yo no quiero ser menos.
+L002	Estados Unidos	1.82	0.54	1.0	¡¡MI PARQUE!! ¡¡ENTERO!!
+L006	Estados Unidos	2.15	0.56	1.0	¡Y yo soy la víctima! ¡Que conste!
+L011	Estados Unidos	1.38	0.35	1.0	¡Pasado mañana abrimos!
+L012	Estados Unidos	1.29	0.61	1.0	¡Y no tengo parque!
+L013	Estados Unidos	1.14	0.35	0.99	Aquí estaba, Demi.
+L014	Estados Unidos	1.19	0.43	1.0	El primero de todos.
+L015	Estados Unidos	3.54	0.43	0.45	Abrió el 17 de julio de 1955.
+L017	Estados Unidos	2.37	0.29	0.99	Un castillo. Montañas rusas.
+L018	Estados Unidos	2.2	0.35	1.0	Un tren. Un barco de vapor.
+L019	Estados Unidos	1.7	0.52	1.0	¡Hasta una montaña con nieve!
+L021	Estados Unidos	2.21	0.55	0.98	De mentira. Pero muy bien hecha.
+L024	Estados Unidos	2.05	0.44	1.0	¿Siglos? ¿Qué quiere decir eso?
+L026	Estados Unidos	1.41	0.5	1.0	¡Pues que se compre una crema!
+L028	Estados Unidos	2.03	0.5	0.99	¿Un palillo? ¿Se comió algo?
+L038	Estados Unidos	2.06	0.4	1.0	Es verdad. Desde hace décadas.
+L039	Estados Unidos	1.86	0.33	1.0	Son mis trabajadores más baratos.
+L075	Estados Unidos	0.89	0.35	0.98	¡Es un homenaje!
+L077	Estados Unidos	1.94	0.35	1.0	¡Con una montaña rusa dentro!
+L078	Estados Unidos	1.25	0.39	0.99	¡La primera del mundo...
+L079	Estados Unidos	1.67	0.43	0.95	...con rieles de tubo de acero!
+L127	Estados Unidos	0.58	0.48	1.0	¡Nadie!
+L128	Estados Unidos	1.87	0.52	1.0	¡Es el lugar más feliz del mundo!
+L130	Estados Unidos	1.47	0.58	0.66	Eh... casi siempre.
+L135	Estados Unidos	2.12	0.38	0.98	Bueno... hizo un calor horrible.
+L136	Estados Unidos	1.43	0.36	0.66	Casi cuarenta grados.
+L137	Estados Unidos	0.89	0.4	0.97	Y el asfalto...
+L138	Estados Unidos	1.21	0.35	0.99	...de la calle principal...
+L139	Estados Unidos	0.95	0.39	1.0	...lo habían puesto...
+L140	Estados Unidos	1.07	0.26	1.0	...el día anterior.
+L142	Estados Unidos	0.88	0.62	0.97	Se derritió.
+L143	Estados Unidos	1.21	0.34	0.88	A las señoras se les...
+L144	Estados Unidos	1.71	0.48	1.0	...quedaban los tacones pegados.
+L146	Estados Unidos	1.22	0.42	0.99	Y las fuentes de agua...
+L147	Estados Unidos	1.01	0.5	1.0	...no funcionaban.
+L149	Estados Unidos	1.59	0.48	0.94	Hubo una huelga de fontaneros.
+L150	Estados Unidos	0.94	0.36	1.0	Les dio tiempo...
+L151	Estados Unidos	1.29	0.39	1.0	...a terminar los baños...
+L152	Estados Unidos	0.86	0.47	1.0	...o las fuentes.
+L153	Estados Unidos	1.12	0.35	1.0	No las dos cosas.
+L155	Estados Unidos	0.72	0.35	0.99	Los baños.
+L156	Estados Unidos	1.33	0.62	1.0	Dijo que la gente podía...
+L157	Estados Unidos	1.27	0.52	1.0	...comprar refrescos...
+L158	Estados Unidos	0.89	0.34	1.0	...pero no podía...
+L159	Estados Unidos	1.48	0.57	0.99	...hacer pis en la calle.
+L161	Estados Unidos	2.03	0.24	1.0	Y encima, miles de personas...
+L162	Estados Unidos	1.76	0.37	1.0	...entraron con entradas falsas.
+L164	Estados Unidos	1.45	0.49	0.95	Y otros saltaron la valla.
+L165	Estados Unidos	1.31	0.17	0.98	Uno puso una escalera...
+L166	Estados Unidos	1.2	0.44	1.0	...y cobraba por subir.
+L168	Estados Unidos	1.03	0.21	1.0	¡Muy tramposo!
+L172	Estados Unidos	2.06	0.48	0.91	¡Han pasado más de setenta años!
+L173	Estados Unidos	1.19	0.69	1.0	¡Ya nadie se acuerda...
+L174	Estados Unidos	1.12	0.41	1.0	...de los tacones!
+L177	Estados Unidos	0.81	0.44	1.0	¡Exacto!
+L178	Estados Unidos	1.46	0.53	1.0	No fue nadie de aquel día.
+L181	Estados Unidos	1.5	0.49	1.0	Un año. Más o menos.
+L182	Estados Unidos	2.11	0.43	0.62	Empezaron en julio del 54.
+L184	Estados Unidos	1.54	0.48	0.99	Y nos lo robaron en una noche.
+L186	Estados Unidos	1.98	0.35	0.99	¿De mi parque? ¡Enséñamela!
+L187	Estados Unidos	2.22	0.59	1.0	Solo estrellas. Ni un castillo.
+L192	Estados Unidos	1.19	0.49	0.99	¿Y qué tiene de especial?
+L241	Estados Unidos	1.86	0.29	1.0	¡Lo hicieron pequeño a propósito!
+L242	Estados Unidos	1.31	0.41	1.0	Para que pareciera amable.
+L243	Estados Unidos	1.46	0.49	0.99	No un castillo que da miedo.
+L244	Estados Unidos	1.23	0.38	1.0	Y las piedras de arriba...
+L245	Estados Unidos	1.07	0.26	1.0	...son más pequeñas...
+L246	Estados Unidos	1.39	0.44	1.0	...para que parezca más alto.
+L248	Estados Unidos	0.51	0.36	1.0	¡Arte!
+L260	Estados Unidos	1.29	0.29	1.0	Las colas son parte...
+L261	Estados Unidos	1.11	0.43	1.0	...de la experiencia.
+L268	Estados Unidos	1.83	0.43	1.0	¡Lo encontraron! ¡En Japón!
+L270	Estados Unidos	1.89	0.4	0.79	¡Ese es! ¡Ese es mi parque!
+L273	Estados Unidos	1.53	0.5	1.0	¡Pero se parece muchísimo!
+L287	Estados Unidos	1.45	0.36	0.98	Bueno. Falsa alarma.
+L290	Estados Unidos	1.02	0.54	1.0	¡Quiero MI parque!
+L390	Estados Unidos	1.18	0.4	1.0	¿Tres años antes?
+L465	Estados Unidos	0.69	0.38	1.0	¿Una cruz?
+L466	Estados Unidos	1.52	0.35	0.99	Hay muchas banderas con cruz.
+L553	Estados Unidos	2.46	0.35	0.98	Real. Subió muchísima gente.
+L554	Estados Unidos	1.64	0.48	1.0	El agua llegó hasta la cubierta.
+L578	Estados Unidos	1.5	0.34	1.0	Real. Arriba,
+L579	Estados Unidos	1.11	0.48	0.99	dentro de la montaña.
+L580	Estados Unidos	0.79	0.3	1.0	Una pequeñita,
+L581	Estados Unidos	1.05	0.53	0.97	para los trabajadores.
+L592	Estados Unidos	0.29	0.45	1.0	¿Ø qué?
+L711	Estados Unidos	0.49	0.6	0.98	¿¡Por qué!?
+L722	Estados Unidos	0.44	0.66	0.99	¿Y qué?
+L728	Estados Unidos	0.7	0.58	1.0	...Me suena.
+L741	Estados Unidos	0.99	0.59	0.99	¿Yo soy el nieto?
+L750	Estados Unidos	1.75	0.43	0.98	Bueno, bueno. Ya entendí.
+L751	Estados Unidos	0.99	0.36	1.0	Te debo una visita.
+L754	Estados Unidos	0.36	0.43	1.0	¿Cuál?
+L759	Estados Unidos	0.7	0.44	0.98	...Trato hecho.
+L761	Estados Unidos	0.7	0.41	0.99	¿Y tú por qué?
+L766	Estados Unidos	0.94	0.35	1.0	¡Justo a tiempo!
+L426	Estonia	1.17	0.26	1.0	Yo soy la de arriba.
+L494	Estonia	0.87	0.35	1.0	Ni una cruz.
+L114	Etiopía	3.25	0.35	1.0	Yo, mucho café. Pero ni una ola.
+L441	Finlandia	1.75	0.48	0.95	En mi Laponia vive Papá Noel.
+L442	Finlandia	1.35	0.55	0.97	Eso dicen en Rovaniemi.
+L443	Finlandia	1.98	0.49	1.0	Él tiene renos. No barcos.
+L502	Finlandia	1.75	0.56	1.0	Yo no discuto. Yo miro.
+L512	Finlandia	1.55	0.39	1.0	Yo tengo miles de lagos.
+L513	Finlandia	1.45	0.41	1.0	Pero lagos con lagos...
+L514	Finlandia	1.21	0.35	1.0	...no se roban parques.
+L537	Finlandia	2.51	0.42	0.99	De cartón. Los gatos no trabajan.
+L540	Finlandia	1.15	0.35	1.0	Perdón, señor gato.
+L552	Finlandia	2.05	0.56	0.98	De cartón. Exageración.
+L555	Finlandia	1.33	0.4	0.93	Hoy no acierto ni una.
+L576	Finlandia	0.72	0.54	1.0	De cartón.
+L577	Finlandia	1.48	0.39	0.99	¡Esta sí que es de cartón!
+L582	Finlandia	0.7	0.49	1.0	¡Me rindo!
+L603	Finlandia	1.16	0.37	1.0	Yo estoy más arriba.
+L604	Finlandia	1.5	0.39	0.98	Muy lejos de ese estrecho.
+L605	Finlandia	1.18	0.34	0.93	Me voy con Papá Noel.
+L663	Finlandia	0.62	0.35	1.0	Siempre.
+L291	Francia	1.47	0.42	0.99	Y antes de que pregunten:...
+L292	Francia	2.16	0.52	1.0	...el de París también es mío.
+L293	Francia	2.52	0.32	0.29	Abrió en 1992.
+L294	Francia	1.39	0.5	1.0	Y su castillo tiene...
+L295	Francia	1.17	0.27	1.0	...nombre francés.
+L297	Francia	0.79	0.6	0.99	Por si acaso.
+L317	Francia	2.05	0.28	0.37	¡París está a cuarenta y ocho!
+L318	Francia	1.3	0.25	0.83	¡Por dos grados!
+L321	Francia	1.65	0.42	1.0	¡Me pongo de puntillas!
+L323	Francia	1.43	0.32	0.99	Mi parque tampoco...
+L324	Francia	1.1	0.41	1.0	...lo habría robado.
+L325	Francia	0.91	0.39	1.0	Ya tengo uno.
+L378	Francia	1.66	0.48	0.97	¡El del zapato lo publicó...
+L379	Francia	1.0	0.31	0.79	...antes Perrault!
+L380	Francia	0.85	0.42	1.0	¡Francés!
+L382	Francia	1.41	0.27	0.99	Desde el vagón también...
+L383	Francia	1.15	0.34	1.0	...se puede opinar.
+L449	Francia	1.68	0.35	0.99	¡Desde el vagón lo niego!
+L032	Gato	2.2	0.5	0.92	Miau. Por fin llega alguien.
+L034	Gato	2.24	0.58	1.0	Gato del parque. Turno de noche.
+L035	Gato	2.03	0.43	0.99	Aquí vivimos muchos gatos, panda.
+L036	Gato	1.07	0.3	1.0	De día dormimos.
+L037	Gato	1.63	0.32	0.98	De noche cazamos ratones.
+L040	Gato	1.16	0.29	1.0	Nos pagan en comida.
+L041	Gato	1.16	0.47	1.0	Y queremos aumento.
+L043	Gato	1.26	0.29	1.0	A las tres de la mañana,
+L044	Gato	1.2	0.28	1.0	un barco enorme.
+L045	Gato	0.93	0.26	0.97	Tiró un ancla.
+L046	Gato	1.45	0.37	0.99	Se enganchó en el castillo.
+L047	Gato	1.07	0.33	1.0	Y tiró del parque...
+L048	Gato	1.12	0.56	0.99	...como de un mantel.
+L049	Gato	1.89	0.36	1.0	Yo iba encima de la montaña rusa.
+L050	Gato	1.42	0.37	1.0	Salté justo a tiempo.
+L052	Gato	1.68	0.38	1.0	Al mar. Mar adentro.
+L053	Gato	1.18	0.43	1.0	Y llevaba una bandera.
+L055	Gato	2.01	0.39	0.99	Era de noche. Solo vi la forma.
+L056	Gato	1.25	0.26	1.0	Los gatos vemos bien...
+L057	Gato	0.84	0.35	1.0	...en la oscuridad...
+L058	Gato	1.85	0.57	1.0	...pero los colores, no tanto.
+L060	Gato	1.09	0.59	1.0	Eso se lo digo luego.
+L061	Gato	1.09	0.34	1.0	Ahora tengo sueño.
+L062	Gato	1.1	0.33	1.0	Es mi hora de dormir.
+L251	Gato	1.8	0.29	0.85	Miau. Estoy dormido,
+L252	Gato	0.84	0.57	0.99	pero te escucho.
+L255	Gato	1.57	0.47	0.85	¿Y dónde iba a esconder un parque?
+L256	Gato	1.42	0.18	0.99	Yo solo escondo ratones.
+L461	Gato	2.42	0.36	0.92	Miau. Ya dormí. Ahora hablo.
+L464	Gato	0.98	0.29	1.0	Tenía una cruz.
+L467	Gato	1.02	0.41	1.0	Una cruz rara.
+L468	Gato	1.44	0.35	1.0	Llegaba de borde a borde.
+L469	Gato	1.33	0.4	1.0	Pero no estaba en el centro.
+L470	Gato	1.76	0.32	0.99	La raya de pie estaba corrida...
+L471	Gato	1.3	0.43	0.99	...hacia el lado del mástil.
+L477	Gato	1.91	0.4	1.0	Todas en el centro. No me sirven.
+L479	Gato	2.02	0.45	0.97	Muchas, pero centradas. Fuera.
+L481	Gato	1.04	0.3	0.98	Te echa un testigo.
+L538	Gato	2.19	0.35	0.96	Miau. Real. Turno de noche.
+L539	Gato	1.48	0.35	1.0	Y sin vacaciones.
+L767	Gato	1.2	0.43	1.0	Y yo me voy a dormir.
+L768	Gato	0.82	0.43	1.0	Que es de día.
+L783	Gato	2.01	0.35	1.0	Yo me comí uno. Réstenle uno.
+L224	Indonesia	1.57	0.52	0.94	Yakarta está un poquito...
+L225	Indonesia	1.24	0.35	1.0	...al sur del ecuador.
+L405	Irlanda	1.16	0.7	1.0	Yo estaba buscando...
+L406	Irlanda	1.48	0.39	0.99	...un trébol de cuatro hojas.
+L407	Irlanda	1.0	0.24	1.0	Para tener suerte...
+L408	Irlanda	1.13	0.5	1.0	...con el interrogatorio.
+L410	Irlanda	2.5	0.48	0.98	Tres hojas. Así que, sigo aquí.
+L488	Irlanda	1.73	0.27	1.0	Franjas de pie. Verde,
+L489	Irlanda	1.35	0.35	1.0	blanco, naranja.
+L428	Islandia	1.97	0.25	1.0	En mi país no hay ni un tren.
+L429	Islandia	0.81	0.4	0.75	Ni uno.
+L430	Islandia	1.31	0.24	0.98	Así que el trenecito...
+L431	Islandia	1.78	0.38	1.0	...del parque me interesa mucho.
+L433	Islandia	1.17	0.39	0.98	Es una envidia.
+L503	Islandia	2.02	0.37	1.0	Yo estoy lejos. En mi isla.
+L515	Islandia	2.01	0.32	0.97	Yo tengo volcanes y géiseres.
+L516	Islandia	1.22	0.2	0.99	Si escondo un parque,
+L517	Islandia	1.86	0.34	0.95	sale disparado por un géiser.
+L544	Islandia	1.4	0.36	1.0	Real. Seguro.
+L561	Islandia	0.79	0.41	1.0	De cartón.
+L562	Islandia	1.21	0.6	1.0	En esa época no...
+L563	Islandia	1.5	0.41	0.99	...había montañas rusas.
+L569	Islandia	0.83	0.4	1.0	¿Y dónde está?
+L606	Islandia	1.78	0.29	1.0	¡Yo estoy en medio del océano!
+L607	Islandia	2.66	0.35	0.87	Ni estrecho, ni puente, ni tren.
+L609	Islandia	1.64	0.26	0.98	¡Por fin me subo a un tren!
+L611	Islandia	1.07	0.35	1.0	¡Para mí cuenta!
+L332	Italia	0.67	0.3	1.0	Detective,
+L333	Italia	1.57	0.23	0.99	el cuento del muñeco de madera...
+L334	Italia	1.03	0.28	0.99	...que miente y le...
+L335	Italia	0.93	0.28	0.99	...crece la nariz...
+L336	Italia	2.21	0.34	0.96	...¡es italiano! De Carlo Collodi.
+L338	Italia	1.44	0.26	0.5	Roma, a cuarenta y uno.
+L340	Italia	1.07	0.35	0.99	¡Juro que no miento!
+L271	Japón	2.09	0.32	1.0	Disculpe. Ese parque es mío.
+L272	Japón	3.32	0.41	0.48	El de Tokio. Abrió en 1983.
+L274	Japón	1.08	0.31	0.99	Porque lo diseñaron...
+L275	Japón	1.0	0.39	1.0	...sus ingenieros.
+L276	Japón	1.7	0.31	0.99	Pero lo construyó y lo lleva...
+L277	Japón	1.21	0.41	0.99	...una empresa japonesa.
+L278	Japón	1.03	0.45	0.98	La Oriental Land.
+L279	Japón	1.06	0.31	1.0	Paga una licencia.
+L281	Japón	2.1	0.46	1.0	Es alquilado. Con contrato y todo.
+L284	Japón	0.86	0.34	0.99	Y fue el primer...
+L285	Japón	1.12	0.19	1.0	...parque de este tipo...
+L286	Japón	1.32	0.46	0.83	...fuera de Estados Unidos.
+L288	Japón	0.8	0.3	0.98	¿Quiere un recuerdo?
+L289	Japón	0.96	0.38	1.0	Tenemos tiendas.
+L355	Japón	1.39	0.35	0.89	Disculpen. ¿Hay sitio?
+L094	Kazajistán	1.95	0.57	1.0	¡Yo tengo mar! ¡El Caspio!
+L099	Kazajistán	1.11	0.49	0.89	¡Pero es salado!
+L103	Kazajistán	1.7	0.25	1.0	¡Pues mi lago es muy grande!
+L160	Kazajistán	1.06	0.35	0.98	¡Hombre sabio!
+L001	Ladrón	1.14	0.31	1.0	Se acabó la función.
+L709	Ladrón	1.33	0.35	1.0	Se acabó la función.
+L425	Letonia	1.39	0.22	1.0	Siempre nos confunden.
+L495	Letonia	0.84	0.35	1.0	Ni media.
+L424	Lituania	0.78	0.36	1.0	Somos tres.
+L496	Lituania	1.3	0.28	1.0	Y yo con tres colores.
+L497	Lituania	0.94	0.35	1.0	Ninguno en cruz.
+L112	Nepal	1.2	0.47	0.9	Yo tengo el Everest.
+L113	Nepal	1.66	0.35	0.99	Pero playa, ni una.
+L435	Noruega	1.8	0.41	0.98	Yo inventé el cortador de queso.
+L436	Noruega	1.6	0.51	1.0	Esa paleta con una ranura.
+L437	Noruega	2.9	0.44	0.57	Un señor noruego, en 1925.
+L439	Noruega	2.02	0.45	1.0	Nada. Pero quería que se supiera.
+L500	Noruega	1.39	0.4	1.0	Somos como una familia.
+L508	Noruega	2.01	0.41	0.98	Elíjanme a mí, que tengo fiordos.
+L509	Noruega	1.18	0.38	1.0	En un fiordo cabe...
+L510	Noruega	1.15	0.26	0.99	...un parque entero.
+L511	Noruega	1.08	0.41	1.0	Lo digo como dato.
+L527	Noruega	1.68	0.31	1.0	Mientras esperamos al satélite,
+L528	Noruega	0.5	0.44	1.0	un juego.
+L529	Noruega	1.93	0.51	1.0	Se llama ¿Real o de cartón?
+L530	Noruega	0.89	0.32	1.0	Yo digo un dato.
+L531	Noruega	1.43	0.29	1.0	Ustedes dicen si es real...
+L532	Noruega	0.54	0.27	1.0	...o falso...
+L533	Noruega	1.41	0.53	1.0	...como un decorado de cartón.
+L534	Noruega	1.34	0.26	1.0	En el parque de California...
+L535	Noruega	1.26	0.24	0.96	...hay gatos trabajando...
+L536	Noruega	0.7	0.35	1.0	...por la noche.
+L541	Noruega	1.8	0.37	0.98	La montaña de nieve del parque...
+L542	Noruega	1.97	0.21	0.72	...mide exactamente cien...
+L543	Noruega	1.69	0.55	0.99	...veces menos que la de Suiza.
+L549	Noruega	1.34	0.27	1.0	El primer día del parque...
+L550	Noruega	1.58	0.15	1.0	...el barco de vapor casi...
+L551	Noruega	1.67	0.47	0.95	...se hunde de tanta gente.
+L556	Noruega	1.31	0.24	1.0	El parque de diversiones...
+L557	Noruega	1.39	0.27	1.0	...más antiguo del mundo...
+L558	Noruega	0.95	0.28	0.97	...que sigue abierto...
+L559	Noruega	0.85	0.3	0.93	...abrió hace...
+L560	Noruega	1.84	0.33	0.82	...más de cuatrocientos años.
+L564	Noruega	3.04	0.41	0.38	Real. Abrió en 1583.
+L565	Noruega	1.82	0.19	0.99	Empezó junto a unos manantiales,
+L566	Noruega	1.55	0.39	1.0	con feria y espectáculos.
+L567	Noruega	1.19	0.11	0.97	Las montañas rusas...
+L568	Noruega	1.41	0.38	0.99	...llegaron mucho después.
+L570	Noruega	0.82	0.25	1.0	Eso no lo digo.
+L571	Noruega	1.58	0.35	0.99	Que es el juego, no el caso.
+L572	Noruega	0.75	0.35	1.0	La última.
+L573	Noruega	1.43	0.22	1.0	En el parque de California...
+L574	Noruega	1.63	0.3	0.98	...hay una cancha de baloncesto...
+L575	Noruega	1.92	0.4	0.99	...escondida dentro de la montaña.
+L583	Noruega	1.16	0.15	0.99	Cuenten sus aciertos...
+L584	Noruega	0.98	0.31	1.0	...en los comentarios.
+L585	Noruega	1.13	0.2	1.0	Si sacaron cinco,
+L586	Noruega	1.23	0.37	0.99	son medio noruegos.
+L600	Noruega	1.49	0.28	1.0	Mi costa es enorme.
+L601	Noruega	0.88	0.35	0.91	Pero ahí no llega.
+L602	Noruega	1.02	0.35	1.0	Fuera, lo sé.
+L662	Noruega	1.42	0.32	1.0	Siempre igual estos dos.
+L695	Noruega	1.29	0.35	1.0	Yo no dije dónde estaba.
+L207	Nueva Zelanda	1.43	0.4	1.0	Yo también tengo la Cruz...
+L208	Nueva Zelanda	1.27	0.67	0.98	...del Sur en la bandera.
+L210	Nueva Zelanda	1.53	0.33	1.0	¡La cruz está en el cielo!
+L211	Nueva Zelanda	1.01	0.37	1.0	¡Es de todos!
+L213	Nueva Zelanda	0.82	0.35	1.0	Empezó él.
+L385	Países Bajos	0.97	0.54	0.99	Yo también tengo...
+L386	Países Bajos	1.2	0.43	1.0	...un parque de cuentos.
+L387	Países Bajos	3.23	0.42	0.43	El Efteling. Abrió en 1952.
+L388	Países Bajos	1.06	0.1	1.0	Tres años antes...
+L389	Países Bajos	0.93	0.42	0.99	...que el de California.
+L391	Países Bajos	1.42	0.35	0.99	Con un bosque de cuentos.
+L392	Países Bajos	1.42	0.42	1.0	Y una papelera que habla.
+L394	Países Bajos	1.32	0.41	0.99	Dice "papel aquí".
+L395	Países Bajos	1.18	0.49	1.0	Los niños la aman.
+L484	Países Bajos	2.45	0.35	1.0	Yo, tres franjas. Muy ordenadas.
+L418	Polonia	2.12	0.32	0.97	Yo construí a mano un castillo...
+L419	Polonia	1.68	0.4	0.95	...de ladrillo gigante.
+L420	Polonia	0.71	0.43	0.85	Malbork.
+L421	Polonia	2.01	0.35	1.0	Uno de los más grandes del mundo.
+L422	Polonia	2.12	0.41	0.99	No necesito el pequeñito de nadie.
+L483	Polonia	3.19	0.35	1.0	Yo, dos franjas. Blanco y rojo.
+L397	Reino Unido	1.22	0.59	0.99	Yo estaba tomando el té.
+L398	Reino Unido	1.48	0.28	0.99	A las tres de la mañana no,
+L399	Reino Unido	0.66	0.62	0.97	obviamente.
+L400	Reino Unido	1.27	0.38	0.99	A las tres de la mañana...
+L401	Reino Unido	0.92	0.47	1.0	...estaba durmiendo.
+L402	Reino Unido	1.21	0.27	0.99	Con mi té en la mesilla.
+L403	Reino Unido	0.69	0.6	0.98	Por si acaso.
+L474	Reino Unido	2.43	0.4	1.0	Yo tengo cruces. Tres, nada menos.
+L475	Reino Unido	0.95	0.15	0.99	La de Inglaterra,
+L476	Reino Unido	1.71	0.35	0.99	la de Escocia y la de Irlanda.
+L478	Reino Unido	1.03	0.32	1.0	¡Pero son muchas!
+L480	Reino Unido	0.76	0.35	0.96	¿Me echa un gato?
+L412	Rusia	1.74	0.37	1.0	Yo tengo muchas montañas rusas.
+L414	Rusia	0.9	0.34	0.72	No. Es broma.
+L415	Rusia	1.35	0.32	0.98	Pero así las llaman en español.
+L416	Rusia	1.52	0.27	0.99	Y nadie me ha pedido permiso.
+L485	Rusia	1.46	0.24	1.0	Y yo, tres franjas.
+L486	Rusia	1.05	0.35	0.96	Al revés que otros.
+L222	Sudáfrica	1.17	0.18	0.99	Ciudad del Cabo,
+L223	Sudáfrica	1.94	0.35	1.0	Pretoria... todas en el sur.
+L451	Suecia	1.22	0.33	1.0	Yo tengo los muebles.
+L452	Suecia	1.07	0.52	1.0	Para armar en casa.
+L455	Suecia	1.23	0.24	0.98	Mis muebles se arman...
+L456	Suecia	1.38	0.51	0.99	...con una llave pequeñita.
+L458	Suecia	1.54	0.46	1.0	Las mías son más útiles.
+L501	Suecia	1.74	0.48	0.99	Una familia que discute mucho.
+L518	Suecia	1.48	0.4	1.0	Yo podría armarlo en casa.
+L519	Suecia	1.17	0.22	1.0	Vendría desmontado,
+L520	Suecia	1.03	0.21	0.99	en cajas planas.
+L521	Suecia	0.99	0.26	1.0	Con instrucciones.
+L614	Suecia	0.67	0.22	1.0	Vecinos.
+L616	Suecia	1.12	0.42	1.0	Que hicimos juntos.
+L619	Suecia	0.62	0.29	1.0	Pregunte.
+L621	Suecia	2.48	0.38	0.99	Claro. Gröna Lund. En Estocolmo.
+L622	Suecia	2.19	0.43	0.29	Abrió en 1883.
+L624	Suecia	1.87	0.28	0.27	Ciento cuarenta y tantos años.
+L627	Suecia	2.41	0.37	0.97	Un siglo. Uno. No "siglos".
+L628	Suecia	0.61	0.28	1.0	Y además,
+L629	Suecia	1.5	0.38	1.0	¿para qué quiero yo otro parque?
+L630	Suecia	1.34	0.28	1.0	El mío está en una isla.
+L631	Suecia	1.12	0.35	1.0	No cabe nada más.
+L642	Suecia	1.66	0.35	0.99	¡Pues yo tengo algo que decir!
+L643	Suecia	1.36	0.45	1.0	Dinamarca siempre...
+L644	Suecia	1.12	0.46	1.0	...se cree la mayor.
+L646	Suecia	1.52	0.49	0.98	¡Hasta que me quitaste el sur!
+L649	Suecia	1.27	0.29	1.0	El sur de mi país.
+L651	Suecia	3.63	0.42	0.5	¡Y ahora es mío! ¡Desde 1658!
+L655	Suecia	1.34	0.39	0.91	¡Y tus albóndigas son...
+L656	Suecia	1.61	0.31	1.0	...una copia de las mías!
+L659	Suecia	1.75	0.34	1.0	¡Las mías vienen con mermelada!
+L661	Suecia	1.11	0.32	1.0	¡Es delicioso!
+L675	Suecia	1.73	0.21	0.99	¡Mi bandera es azul y amarilla!
+L676	Suecia	1.39	0.32	1.0	¡Ni un poquito de rojo!
+L706	Suecia	1.8	0.3	1.0	¡Inocente! ¡Lo sabía!
+L707	Suecia	1.76	0.3	0.99	¡Y Escania sigue siendo mía!
+L760	Suecia	1.39	0.3	0.99	¡Y a mí que me pongan otro!
+L762	Suecia	0.84	0.41	0.99	Por haber sido...
+L763	Suecia	1.51	0.31	1.0	...sospechosa sin motivo.
+L765	Suecia	1.48	0.35	0.99	Valía la pena intentarlo.
+L069	Suiza	0.7	0.39	1.0	Detective,
+L070	Suiza	1.3	0.46	1.0	quiero poner una denuncia.
+L072	Suiza	1.72	0.31	1.0	Ese parque tiene mi montaña.
+L073	Suiza	1.88	0.36	0.94	El Matterhorn. Copiado.
+L074	Suiza	1.39	0.44	0.87	Cien veces más pequeño.
+L076	Suiza	1.39	0.4	0.94	¡Es una copia de yeso!
+L080	Suiza	1.53	0.42	1.0	Eso no lo hace menos copia.
+L082	Suiza	2.59	0.35	1.0	No. Tengo lagos. Muy limpios.
+L084	Suiza	1.27	0.24	0.96	Pues que conste en acta...
+L085	Suiza	1.0	0.26	1.0	...lo de mi montaña.
+L116	Suiza	1.67	0.56	0.99	¿Al vagón? ¿Para qué?
+L134	Suiza	2.12	0.41	1.0	¿Domingo Negro? Cuéntelo todo.
+L228	Suiza	1.55	0.43	0.98	¡Agárrese a la barra, por favor!
+L230	Suiza	1.95	0.28	1.0	Para mí fue alguien con montañas.
+L231	Suiza	0.88	0.25	0.99	Porque el parque...
+L232	Suiza	1.14	0.37	0.99	...tiene una montaña.
+L265	Suiza	1.4	0.37	1.0	Lo mío de la montaña sí.
+L267	Suiza	0.71	0.35	0.97	Detalles.
+L545	Suiza	2.25	0.35	0.42	Real. Cuarenta y cinco metros...
+L546	Suiza	2.07	0.52	0.63	...contra cuatro mil y pico.
+L547	Suiza	1.75	0.33	1.0	Lo calcularon a propósito.
+L548	Suiza	1.23	0.35	1.0	Y aún me molesta.
+L360	Ucrania	1.88	0.38	0.84	Kiev está a cincuenta y medio.
+L361	Ucrania	1.07	0.67	1.0	Por los pelos.
+L445	Ucrania	1.2	0.4	0.92	Yo tengo girasoles.
+L446	Ucrania	1.19	0.5	1.0	Campos enteros.
+L493	Ucrania	2.73	0.35	1.0	Yo, cielo azul y campo de trigo.

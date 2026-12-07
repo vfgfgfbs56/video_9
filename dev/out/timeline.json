@@ -1,0 +1,78 @@
+{
+ "slug": "settest",
+ "total": 30.4,
+ "frames": 912,
+ "fps": 30,
+ "scenes": [
+  {
+   "i": 0,
+   "chapter": "T",
+   "start": 0,
+   "dur": 5,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": "night",
+   "caps": []
+  },
+  {
+   "i": 1,
+   "chapter": "T",
+   "start": 4.733,
+   "dur": 4.5,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "wind",
+   "caps": []
+  },
+  {
+   "i": 2,
+   "chapter": "T",
+   "start": 8.967,
+   "dur": 4.5,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "wind",
+   "caps": []
+  },
+  {
+   "i": 3,
+   "chapter": "T",
+   "start": 13.2,
+   "dur": 4.5,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "room",
+   "caps": []
+  },
+  {
+   "i": 4,
+   "chapter": "T",
+   "start": 17.433,
+   "dur": 4.5,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "night",
+   "caps": []
+  },
+  {
+   "i": 5,
+   "chapter": "T",
+   "start": 21.667,
+   "dur": 4.5,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "night",
+   "caps": []
+  },
+  {
+   "i": 6,
+   "chapter": "T",
+   "start": 25.9,
+   "dur": 4.5,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "wind",
+   "caps": []
+  }
+ ]
+}

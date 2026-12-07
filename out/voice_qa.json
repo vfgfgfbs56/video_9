@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "LONGGAP",
+  "t": 1555.07,
+  "at": "25:55.07",
+  "msg": "5.3 s of silence (L670→L671)"
+ },
+ {
+  "kind": "LONGGAP",
+  "t": 1629.59,
+  "at": "27:09.59",
+  "msg": "1.9 s of silence (L704→L705)"
+ }
+]

@@ -1,0 +1,4425 @@
+{
+ "slug": "disneyland",
+ "total": 1822.946,
+ "frames": 54688,
+ "fps": 30,
+ "scenes": [
+  {
+   "i": 0,
+   "chapter": "GANCHO",
+   "start": 0,
+   "dur": 5.1,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 1,
+   "chapter": "GANCHO",
+   "start": 5.1,
+   "dur": 2.1,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 2,
+   "chapter": "GANCHO",
+   "start": 7.2,
+   "dur": 2.552,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 7.35,
+     "text": "Se acabó la función."
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "chapter": "GANCHO",
+   "start": 9.752,
+   "dur": 6.168,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 9.85,
+     "text": "¡¡MI PARQUE!! ¡¡ENTERO!!"
+    },
+    {
+     "t": 12.69,
+     "text": "Han robado *Disneyland*. Entero."
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "chapter": "GANCHO",
+   "start": 15.653,
+   "dur": 12.36,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 15.85,
+     "text": "*194* sospechosos. *Cinco* pistas."
+    },
+    {
+     "t": 19.72,
+     "text": "El último que quede es el *ladrón*."
+    },
+    {
+     "t": 22.73,
+     "text": "¡Y yo soy la víctima! ¡Que conste!"
+    },
+    {
+     "t": 25.9,
+     "text": "¿Lo adivinas antes que yo?"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "chapter": "GANCHO",
+   "start": 27.746,
+   "dur": 8.058,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 27.95,
+     "text": "En cada pista hay escondido..."
+    },
+    {
+     "t": 30.06,
+     "text": "...un *cubo de palomitas* pequeñito."
+    },
+    {
+     "t": 32.52,
+     "text": "Cuéntalos. Al final te pregunto."
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "chapter": "GANCHO",
+   "start": 35.537,
+   "dur": 4.765,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 35.74,
+     "text": "¡Pasado mañana abrimos!"
+    },
+    {
+     "t": 37.66,
+     "text": "¡Y no tengo parque!"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "chapter": "GANCHO",
+   "start": 40.036,
+   "dur": 2.2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 8,
+   "chapter": "LA ESCENA DEL CRIMEN",
+   "start": 41.969,
+   "dur": 24.629,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 42.17,
+     "text": "Aquí estaba, Demi."
+    },
+    {
+     "t": 43.86,
+     "text": "El primero de todos."
+    },
+    {
+     "t": 45.6,
+     "text": "Abrió el *17 de julio de 1955*."
+    },
+    {
+     "t": 50.16,
+     "text": "¿Y qué había?"
+    },
+    {
+     "t": 51.95,
+     "text": "Un castillo. Montañas rusas."
+    },
+    {
+     "t": 54.87,
+     "text": "Un tren. Un barco de vapor."
+    },
+    {
+     "t": 57.62,
+     "text": "¡Hasta una montaña con nieve!"
+    },
+    {
+     "t": 60.34,
+     "text": "¿Nieve? ¿En California?"
+    },
+    {
+     "t": 63.07,
+     "text": "De mentira. Pero muy bien hecha."
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "chapter": "LA ESCENA DEL CRIMEN",
+   "start": 66.332,
+   "dur": 26.529,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 66.53,
+     "text": "El ladrón se dejó dos cosas."
+    },
+    {
+     "t": 68.81,
+     "text": "Una: una *nota*."
+    },
+    {
+     "t": 71.07,
+     "text": "¿Siglos? ¿Qué quiere decir eso?"
+    },
+    {
+     "t": 74.13,
+     "text": "Que alguien se siente muy viejo."
+    },
+    {
+     "t": 77.02,
+     "text": "¡Pues que se compre una crema!"
+    },
+    {
+     "t": 79.45,
+     "text": "Dos: un *palillo* de madera."
+    },
+    {
+     "t": 82.32,
+     "text": "¿Un palillo? ¿Se comió algo?"
+    },
+    {
+     "t": 85.37,
+     "text": "Tiene un papelito pegado."
+    },
+    {
+     "t": 87.21,
+     "text": "Pero está quemado. No se ve nada."
+    },
+    {
+     "t": 90.3,
+     "text": "Lo mando al laboratorio."
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "chapter": "LA ESCENA DEL CRIMEN",
+   "start": 92.594,
+   "dur": 65.03,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 92.79,
+     "text": "Miau. Por fin llega alguien."
+    },
+    {
+     "t": 96.01,
+     "text": "¿Usted es...?"
+    },
+    {
+     "t": 97.79,
+     "text": "Gato del parque. Turno de noche."
+    },
+    {
+     "t": 100.58,
+     "text": "Aquí vivimos muchos gatos, panda."
+    },
+    {
+     "t": 103.16,
+     "text": "De día dormimos."
+    },
+    {
+     "t": 104.78,
+     "text": "De noche cazamos ratones."
+    },
+    {
+     "t": 107.43,
+     "text": "Es verdad. Desde hace décadas."
+    },
+    {
+     "t": 110.05,
+     "text": "Son mis trabajadores más baratos."
+    },
+    {
+     "t": 112.93,
+     "text": "Nos pagan en comida."
+    },
+    {
+     "t": 114.65,
+     "text": "Y queremos aumento."
+    },
+    {
+     "t": 116.83,
+     "text": "¿Qué vio anoche?"
+    },
+    {
+     "t": 118.73,
+     "text": "A las tres de la mañana,"
+    },
+    {
+     "t": 120.16,
+     "text": "un barco enorme."
+    },
+    {
+     "t": 121.91,
+     "text": "Tiró un ancla."
+    },
+    {
+     "t": 123.39,
+     "text": "Se enganchó en el castillo."
+    },
+    {
+     "t": 125.4,
+     "text": "Y tiró del parque..."
+    },
+    {
+     "t": 126.79,
+     "text": "...como de un mantel."
+    },
+    {
+     "t": 128.47,
+     "text": "Yo iba encima de la montaña rusa."
+    },
+    {
+     "t": 130.91,
+     "text": "Salté justo a tiempo."
+    },
+    {
+     "t": 133.34,
+     "text": "¿Y hacia dónde se fue el barco?"
+    },
+    {
+     "t": 135.83,
+     "text": "Al mar. Mar adentro."
+    },
+    {
+     "t": 138.06,
+     "text": "Y llevaba una bandera."
+    },
+    {
+     "t": 140.25,
+     "text": "¿Qué bandera?"
+    },
+    {
+     "t": 141.98,
+     "text": "Era de noche. Solo vi la forma."
+    },
+    {
+     "t": 144.54,
+     "text": "Los gatos vemos bien..."
+    },
+    {
+     "t": 146.05,
+     "text": "...en la oscuridad..."
+    },
+    {
+     "t": 147.24,
+     "text": "...pero los colores, no tanto."
+    },
+    {
+     "t": 150.11,
+     "text": "¿Y qué forma tenía?"
+    },
+    {
+     "t": 152.16,
+     "text": "Eso se lo digo luego."
+    },
+    {
+     "t": 153.8,
+     "text": "Ahora tengo sueño."
+    },
+    {
+     "t": 155.45,
+     "text": "Es mi hora de dormir."
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "chapter": "LA ESCENA DEL CRIMEN",
+   "start": 157.357,
+   "dur": 2.2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 12,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 159.29,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 13,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 161.023,
+   "dur": 12.409,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 161.22,
+     "text": "El gato lo vio clarito."
+    },
+    {
+     "t": 163.31,
+     "text": "El parque se fue en *barco*."
+    },
+    {
+     "t": 165.41,
+     "text": "Y un barco, para llegar a casa..."
+    },
+    {
+     "t": 167.44,
+     "text": "...necesita un *puerto*."
+    },
+    {
+     "t": 169.36,
+     "text": "O sea,"
+    },
+    {
+     "t": 170.05,
+     "text": "el país del ladrón tiene *costa*."
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 173.165,
+   "dur": 37.041,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 173.37,
+     "text": "Detective,"
+    },
+    {
+     "t": 174.24,
+     "text": "quiero poner una denuncia."
+    },
+    {
+     "t": 176.56,
+     "text": "¿Usted también?"
+    },
+    {
+     "t": 178.41,
+     "text": "Ese parque tiene mi montaña."
+    },
+    {
+     "t": 180.68,
+     "text": "El Matterhorn. Copiado."
+    },
+    {
+     "t": 183.11,
+     "text": "Cien veces más pequeño."
+    },
+    {
+     "t": 185.51,
+     "text": "¡Es un homenaje!"
+    },
+    {
+     "t": 187.42,
+     "text": "¡Es una copia de yeso!"
+    },
+    {
+     "t": 189.83,
+     "text": "¡Con una montaña rusa dentro!"
+    },
+    {
+     "t": 192.31,
+     "text": "¡La primera del mundo..."
+    },
+    {
+     "t": 193.94,
+     "text": "...con rieles de tubo de acero!"
+    },
+    {
+     "t": 196.61,
+     "text": "Eso no lo hace menos copia."
+    },
+    {
+     "t": 199.16,
+     "text": "¿Tienes mar, Suiza?"
+    },
+    {
+     "t": 201.33,
+     "text": "No. Tengo lagos. Muy limpios."
+    },
+    {
+     "t": 204.94,
+     "text": "Fuera."
+    },
+    {
+     "t": 206.38,
+     "text": "Pues que conste en acta..."
+    },
+    {
+     "t": 207.89,
+     "text": "...lo de mi montaña."
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 209.557,
+   "dur": 17.758,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 211.78,
+     "text": "Yo tampoco tengo mar."
+    },
+    {
+     "t": 213.67,
+     "text": "Pero tengo una noria..."
+    },
+    {
+     "t": 215.3,
+     "text": "...famosa en Viena."
+    },
+    {
+     "t": 217.09,
+     "text": "Del siglo diecinueve."
+    },
+    {
+     "t": 219.52,
+     "text": "¿Y barco?"
+    },
+    {
+     "t": 221.11,
+     "text": "Barcos en el Danubio."
+    },
+    {
+     "t": 223.03,
+     "text": "No llegan a California."
+    },
+    {
+     "t": 225.49,
+     "text": "Fuera."
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 226.665,
+   "dur": 25.327,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 229.66,
+     "text": "¡Yo tengo mar! ¡El Caspio!"
+    },
+    {
+     "t": 232.62,
+     "text": "El Caspio no tiene..."
+    },
+    {
+     "t": 234.23,
+     "text": "...salida al océano."
+    },
+    {
+     "t": 236.08,
+     "text": "Muchos lo llaman el lago..."
+    },
+    {
+     "t": 237.67,
+     "text": "...más grande del mundo."
+    },
+    {
+     "t": 240.04,
+     "text": "¡Pero es salado!"
+    },
+    {
+     "t": 242.16,
+     "text": "Salado y cerrado."
+    },
+    {
+     "t": 244,
+     "text": "Un barco desde..."
+    },
+    {
+     "t": 245.17,
+     "text": "...California no llega."
+    },
+    {
+     "t": 247.47,
+     "text": "¡Pues mi lago es muy grande!"
+    },
+    {
+     "t": 250.2,
+     "text": "Fuera."
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 251.342,
+   "dur": 16.972,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 254.21,
+     "text": "Yo tengo marina de guerra."
+    },
+    {
+     "t": 256.6,
+     "text": "¿Sin mar?"
+    },
+    {
+     "t": 258.23,
+     "text": "En el lago Titicaca."
+    },
+    {
+     "t": 259.94,
+     "text": "Perdí mi costa en una guerra,"
+    },
+    {
+     "t": 261.56,
+     "text": "hace muchísimo."
+    },
+    {
+     "t": 263.11,
+     "text": "Pero los barcos los conservo."
+    },
+    {
+     "t": 265.59,
+     "text": "Muy digno. Pero fuera."
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 267.664,
+   "dur": 11.522,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 270.2,
+     "text": "Yo tengo el Everest."
+    },
+    {
+     "t": 271.95,
+     "text": "Pero playa, ni una."
+    },
+    {
+     "t": 274.62,
+     "text": "Yo, mucho café. Pero ni una ola."
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 278.92,
+   "dur": 13.888,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 279.12,
+     "text": "Y los eliminados... al *vagón*."
+    },
+    {
+     "t": 282.35,
+     "text": "¿Al vagón? ¿Para qué?"
+    },
+    {
+     "t": 285.03,
+     "text": "Para que no se vayan."
+    },
+    {
+     "t": 286.06,
+     "text": "Y para que opinen."
+    },
+    {
+     "t": 288.09,
+     "text": "¡Mi violín!"
+    },
+    {
+     "t": 290.01,
+     "text": "¡Yo me mareo en las bajadas!"
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 292.541,
+   "dur": 3,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 21,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 295.275,
+   "dur": 2.4,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 22,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 297.408,
+   "dur": 9.592,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 297.61,
+     "text": "Quedan *150*."
+    },
+    {
+     "t": 299.59,
+     "text": "Y casi todo el mapa..."
+    },
+    {
+     "t": 301.06,
+     "text": "...sigue encendido."
+    },
+    {
+     "t": 302.71,
+     "text": "Pausa si quieres. ¿Sigue tu país?"
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "chapter": "PISTA 1 · EL BARCO",
+   "start": 306.35,
+   "dur": 2,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 24,
+   "chapter": "EL DOMINGO NEGRO",
+   "start": 308.083,
+   "dur": 22.066,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 308.28,
+     "text": "Estados Unidos, una pregunta."
+    },
+    {
+     "t": 310.53,
+     "text": "¿Alguien odia tu parque?"
+    },
+    {
+     "t": 312.75,
+     "text": "¡Nadie!"
+    },
+    {
+     "t": 313.88,
+     "text": "¡Es el lugar más feliz del mundo!"
+    },
+    {
+     "t": 316.77,
+     "text": "¿Siempre lo fue?"
+    },
+    {
+     "t": 318.62,
+     "text": "Eh... casi siempre."
+    },
+    {
+     "t": 321.11,
+     "text": "El día que abrió."
+    },
+    {
+     "t": 322.56,
+     "text": "En el propio parque..."
+    },
+    {
+     "t": 323.96,
+     "text": "...lo llamaron *Domingo Negro*."
+    },
+    {
+     "t": 326.72,
+     "text": "¿Domingo Negro? Cuéntelo todo."
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "chapter": "EL DOMINGO NEGRO",
+   "start": 329.883,
+   "dur": 47.744,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 330.08,
+     "text": "Bueno... hizo un calor horrible."
+    },
+    {
+     "t": 332.76,
+     "text": "Casi cuarenta grados."
+    },
+    {
+     "t": 334.74,
+     "text": "Y el asfalto..."
+    },
+    {
+     "t": 336.03,
+     "text": "...de la calle principal..."
+    },
+    {
+     "t": 337.59,
+     "text": "...lo habían puesto..."
+    },
+    {
+     "t": 338.92,
+     "text": "...el día anterior."
+    },
+    {
+     "t": 341.01,
+     "text": "¿Y qué pasó?"
+    },
+    {
+     "t": 342.68,
+     "text": "Se derritió."
+    },
+    {
+     "t": 344.91,
+     "text": "A las señoras se les..."
+    },
+    {
+     "t": 346.46,
+     "text": "...quedaban los tacones pegados."
+    },
+    {
+     "t": 349.17,
+     "text": "¡Ay, no!"
+    },
+    {
+     "t": 350.95,
+     "text": "Y las fuentes de agua..."
+    },
+    {
+     "t": 352.59,
+     "text": "...no funcionaban."
+    },
+    {
+     "t": 354.62,
+     "text": "¿Por qué?"
+    },
+    {
+     "t": 356.12,
+     "text": "Hubo una huelga de fontaneros."
+    },
+    {
+     "t": 358.26,
+     "text": "Les dio tiempo..."
+    },
+    {
+     "t": 359.56,
+     "text": "...a terminar los baños..."
+    },
+    {
+     "t": 361.24,
+     "text": "...o las fuentes."
+    },
+    {
+     "t": 362.65,
+     "text": "No las dos cosas."
+    },
+    {
+     "t": 364.79,
+     "text": "¿Y qué eligió el dueño?"
+    },
+    {
+     "t": 367.01,
+     "text": "Los baños."
+    },
+    {
+     "t": 368.28,
+     "text": "Dijo que la gente podía..."
+    },
+    {
+     "t": 370.06,
+     "text": "...comprar refrescos..."
+    },
+    {
+     "t": 371.78,
+     "text": "...pero no podía..."
+    },
+    {
+     "t": 373,
+     "text": "...hacer pis en la calle."
+    },
+    {
+     "t": 375.25,
+     "text": "¡Hombre sabio!"
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "chapter": "EL DOMINGO NEGRO",
+   "start": 377.36,
+   "dur": 52.44,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 377.56,
+     "text": "Y encima, miles de personas..."
+    },
+    {
+     "t": 379.84,
+     "text": "...entraron con *entradas falsas*."
+    },
+    {
+     "t": 382.62,
+     "text": "¿Falsas?"
+    },
+    {
+     "t": 384.37,
+     "text": "Y otros saltaron la valla."
+    },
+    {
+     "t": 386.37,
+     "text": "Uno puso una escalera..."
+    },
+    {
+     "t": 387.85,
+     "text": "...y cobraba por subir."
+    },
+    {
+     "t": 390.08,
+     "text": "Muy emprendedor."
+    },
+    {
+     "t": 392.16,
+     "text": "¡Muy tramposo!"
+    },
+    {
+     "t": 394.2,
+     "text": "Entonces, a lo mejor..."
+    },
+    {
+     "t": 395.9,
+     "text": "...alguien de aquel..."
+    },
+    {
+     "t": 396.75,
+     "text": "...día quiere venganza."
+    },
+    {
+     "t": 399.12,
+     "text": "¡Han pasado más de setenta años!"
+    },
+    {
+     "t": 401.73,
+     "text": "¡Ya nadie se acuerda..."
+    },
+    {
+     "t": 403.37,
+     "text": "...de los tacones!"
+    },
+    {
+     "t": 405.51,
+     "text": "La nota decía: \"Yo cumplo siglos\"."
+    },
+    {
+     "t": 408.65,
+     "text": "Setenta años no es un siglo."
+    },
+    {
+     "t": 411.82,
+     "text": "¡Exacto!"
+    },
+    {
+     "t": 413.18,
+     "text": "No fue nadie de aquel día."
+    },
+    {
+     "t": 415.65,
+     "text": "Y por cierto,"
+    },
+    {
+     "t": 416.62,
+     "text": "¿cuánto tardaron en construirlo?"
+    },
+    {
+     "t": 419.23,
+     "text": "Un año. Más o menos."
+    },
+    {
+     "t": 421.28,
+     "text": "Empezaron en julio del 54."
+    },
+    {
+     "t": 424.41,
+     "text": "Un parque entero en un año."
+    },
+    {
+     "t": 426.99,
+     "text": "Y nos lo robaron en una noche."
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "chapter": "EL DOMINGO NEGRO",
+   "start": 429.533,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 28,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 431.266,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 29,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 432.999,
+   "dur": 28.711,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 433.2,
+     "text": "El ladrón me manda una foto."
+    },
+    {
+     "t": 435.62,
+     "text": "¿De mi parque? ¡Enséñamela!"
+    },
+    {
+     "t": 438.15,
+     "text": "Solo estrellas. Ni un castillo."
+    },
+    {
+     "t": 441.38,
+     "text": "Desde su capital. Mira bien."
+    },
+    {
+     "t": 443.7,
+     "text": "Ese cazo es la *Osa Mayor*."
+    },
+    {
+     "t": 445.94,
+     "text": "Y esa estrella sola..."
+    },
+    {
+     "t": 447.5,
+     "text": "...es la *Estrella Polar*."
+    },
+    {
+     "t": 449.79,
+     "text": "¿Y qué tiene de especial?"
+    },
+    {
+     "t": 452,
+     "text": "Que está casi encima..."
+    },
+    {
+     "t": 453.2,
+     "text": "...del Polo Norte."
+    },
+    {
+     "t": 454.8,
+     "text": "Y solo se ve desde..."
+    },
+    {
+     "t": 456.2,
+     "text": "...el *hemisferio norte*."
+    },
+    {
+     "t": 457.95,
+     "text": "Desde el sur,"
+    },
+    {
+     "t": 458.87,
+     "text": "se esconde bajo el horizonte."
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 461.444,
+   "dur": 30.246,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 461.64,
+     "text": "Yo en mi cielo tengo otra."
+    },
+    {
+     "t": 463.67,
+     "text": "La Cruz del Sur."
+    },
+    {
+     "t": 465.33,
+     "text": "Está hasta en mi bandera."
+    },
+    {
+     "t": 467.17,
+     "text": "Desde Canberra,"
+    },
+    {
+     "t": 468.24,
+     "text": "la Polar no la veo nunca."
+    },
+    {
+     "t": 470.7,
+     "text": "Fuera, Australia."
+    },
+    {
+     "t": 472.79,
+     "text": "Me voy al vagón."
+    },
+    {
+     "t": 474.21,
+     "text": "Con mis estrellas."
+    },
+    {
+     "t": 476.34,
+     "text": "Yo también tengo la Cruz..."
+    },
+    {
+     "t": 478.17,
+     "text": "...del Sur en la bandera."
+    },
+    {
+     "t": 480.45,
+     "text": "¡Me la copiaste!"
+    },
+    {
+     "t": 482.59,
+     "text": "¡La cruz está en el cielo!"
+    },
+    {
+     "t": 484.68,
+     "text": "¡Es de todos!"
+    },
+    {
+     "t": 486.7,
+     "text": "Fuera los dos. Y no discutan."
+    },
+    {
+     "t": 489.55,
+     "text": "Empezó él."
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 491.04,
+   "dur": 18.748,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 493.96,
+     "text": "Mi bandera tiene..."
+    },
+    {
+     "t": 495.31,
+     "text": "...veintisiete estrellas."
+    },
+    {
+     "t": 497.46,
+     "text": "Una por cada estado."
+    },
+    {
+     "t": 499.21,
+     "text": "Y el Distrito Federal."
+    },
+    {
+     "t": 501.4,
+     "text": "¿Y la Polar?"
+    },
+    {
+     "t": 503.1,
+     "text": "Esa no. Brasilia está en el sur."
+    },
+    {
+     "t": 506.06,
+     "text": "Fuera."
+    },
+    {
+     "t": 507.34,
+     "text": "¡Pero me llevo la pelota!"
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 509.138,
+   "dur": 13.67,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 511.34,
+     "text": "Ciudad del Cabo,"
+    },
+    {
+     "t": 512.68,
+     "text": "Pretoria... todas en el sur."
+    },
+    {
+     "t": 515.61,
+     "text": "Yakarta está un poquito..."
+    },
+    {
+     "t": 517.63,
+     "text": "...al sur del ecuador."
+    },
+    {
+     "t": 519.89,
+     "text": "Un poquito cuenta igual. Fuera."
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 522.158,
+   "dur": 2.6,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 34,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 524.491,
+   "dur": 5.408,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 524.79,
+     "text": "¡Mira, sin manos!"
+    },
+    {
+     "t": 527.03,
+     "text": "¡Agárrese a la barra, por favor!"
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "chapter": "PISTA 2 · LA ESTRELLA POLAR",
+   "start": 529.633,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 36,
+   "chapter": "EL VAGÓN OPINA",
+   "start": 531.366,
+   "dur": 39.889,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 531.57,
+     "text": "A ver. Teorías. Mientras suben."
+    },
+    {
+     "t": 534.94,
+     "text": "Para mí fue alguien con montañas."
+    },
+    {
+     "t": 537.44,
+     "text": "Porque el parque..."
+    },
+    {
+     "t": 538.56,
+     "text": "...tiene una montaña."
+    },
+    {
+     "t": 540.69,
+     "text": "¡Pues para mí fue..."
+    },
+    {
+     "t": 542.15,
+     "text": "...alguien sin montañas!"
+    },
+    {
+     "t": 544.01,
+     "text": "Para tener por fin una."
+    },
+    {
+     "t": 546.44,
+     "text": "Yo creo que fue un amante..."
+    },
+    {
+     "t": 548.52,
+     "text": "...de los castillos."
+    },
+    {
+     "t": 550.3,
+     "text": "El castillo del parque..."
+    },
+    {
+     "t": 551.97,
+     "text": "...es pequeñito."
+    },
+    {
+     "t": 553.47,
+     "text": "Solo veintitrés metros."
+    },
+    {
+     "t": 556.13,
+     "text": "¡Lo hicieron pequeño a propósito!"
+    },
+    {
+     "t": 558.54,
+     "text": "Para que pareciera amable."
+    },
+    {
+     "t": 560.4,
+     "text": "No un castillo que da miedo."
+    },
+    {
+     "t": 562.42,
+     "text": "Y las piedras de arriba..."
+    },
+    {
+     "t": 564.04,
+     "text": "...son más pequeñas..."
+    },
+    {
+     "t": 565.36,
+     "text": "...para que parezca más alto."
+    },
+    {
+     "t": 567.77,
+     "text": "¡Trampa!"
+    },
+    {
+     "t": 569.43,
+     "text": "¡Arte!"
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "chapter": "EL VAGÓN OPINA",
+   "start": 570.988,
+   "dur": 38.323,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 571.19,
+     "text": "Yo tengo otra teoría."
+    },
+    {
+     "t": 572.9,
+     "text": "Fue el gato."
+    },
+    {
+     "t": 574.65,
+     "text": "Miau. Estoy dormido,"
+    },
+    {
+     "t": 576.62,
+     "text": "pero te escucho."
+    },
+    {
+     "t": 578.45,
+     "text": "¡Vivía allí!"
+    },
+    {
+     "t": 579.78,
+     "text": "¡Conocía todos los rincones!"
+    },
+    {
+     "t": 582.57,
+     "text": "¿Y dónde iba a esconder un parque?"
+    },
+    {
+     "t": 584.69,
+     "text": "Yo solo escondo ratones."
+    },
+    {
+     "t": 587.13,
+     "text": "¡Fue alguien que quería..."
+    },
+    {
+     "t": 588.52,
+     "text": "...un parque gratis!"
+    },
+    {
+     "t": 590.27,
+     "text": "¡Sin colas!"
+    },
+    {
+     "t": 592.17,
+     "text": "Las colas son parte..."
+    },
+    {
+     "t": 593.75,
+     "text": "...de la experiencia."
+    },
+    {
+     "t": 595.87,
+     "text": "¡Las colas son una tortura!"
+    },
+    {
+     "t": 598.49,
+     "text": "Ay, no."
+    },
+    {
+     "t": 600.2,
+     "text": "Ninguna teoría sirve."
+    },
+    {
+     "t": 602.43,
+     "text": "Lo mío de la montaña sí."
+    },
+    {
+     "t": 604.85,
+     "text": "Tú no tienes mar, Suiza."
+    },
+    {
+     "t": 607.28,
+     "text": "Detalles."
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "chapter": "EL VAGÓN OPINA",
+   "start": 609.045,
+   "dur": 1.6,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 39,
+   "chapter": "EL VAGÓN OPINA",
+   "start": 610.378,
+   "dur": 2.4,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 40,
+   "chapter": "GIRO 2 · ¿TOKIO?",
+   "start": 612.511,
+   "dur": 2.2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 41,
+   "chapter": "GIRO 2 · ¿TOKIO?",
+   "start": 614.445,
+   "dur": 49.443,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 614.64,
+     "text": "¡Lo encontraron! ¡En Japón!"
+    },
+    {
+     "t": 617.24,
+     "text": "¿En Tokio?"
+    },
+    {
+     "t": 618.87,
+     "text": "¡Ese es! ¡Ese es mi parque!"
+    },
+    {
+     "t": 621.78,
+     "text": "Disculpe. Ese parque es mío."
+    },
+    {
+     "t": 624.43,
+     "text": "El de Tokio. Abrió en 1983."
+    },
+    {
+     "t": 628.76,
+     "text": "¡Pero se parece muchísimo!"
+    },
+    {
+     "t": 631.31,
+     "text": "Porque lo diseñaron..."
+    },
+    {
+     "t": 632.7,
+     "text": "...sus ingenieros."
+    },
+    {
+     "t": 634.25,
+     "text": "Pero lo construyó y lo lleva..."
+    },
+    {
+     "t": 636.24,
+     "text": "...una empresa japonesa."
+    },
+    {
+     "t": 638.01,
+     "text": "La Oriental Land."
+    },
+    {
+     "t": 639.59,
+     "text": "Paga una licencia."
+    },
+    {
+     "t": 641.65,
+     "text": "O sea, no es robado."
+    },
+    {
+     "t": 643.81,
+     "text": "Es alquilado. Con contrato y todo."
+    },
+    {
+     "t": 646.93,
+     "text": "Y el castillo es distinto."
+    },
+    {
+     "t": 648.78,
+     "text": "El tuyo es más grande."
+    },
+    {
+     "t": 650.94,
+     "text": "Y fue el primer..."
+    },
+    {
+     "t": 652.14,
+     "text": "...parque de este tipo..."
+    },
+    {
+     "t": 653.44,
+     "text": "...fuera de Estados Unidos."
+    },
+    {
+     "t": 655.79,
+     "text": "Bueno. Falsa alarma."
+    },
+    {
+     "t": 658.25,
+     "text": "¿Quiere un recuerdo?"
+    },
+    {
+     "t": 659.59,
+     "text": "Tenemos tiendas."
+    },
+    {
+     "t": 661.55,
+     "text": "¡Quiero MI parque!"
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "chapter": "GIRO 2 · ¿TOKIO?",
+   "start": 663.237,
+   "dur": 18.67,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 665.73,
+     "text": "Y antes de que pregunten:..."
+    },
+    {
+     "t": 667.62,
+     "text": "...el de París también es mío."
+    },
+    {
+     "t": 670.33,
+     "text": "Abrió en 1992."
+    },
+    {
+     "t": 673.41,
+     "text": "Y su castillo tiene..."
+    },
+    {
+     "t": 675.25,
+     "text": "...nombre francés."
+    },
+    {
+     "t": 677.43,
+     "text": "Nadie te ha preguntado, Francia."
+    },
+    {
+     "t": 680.05,
+     "text": "Por si acaso."
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "chapter": "GIRO 2 · ¿TOKIO?",
+   "start": 681.257,
+   "dur": 2,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 44,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 682.991,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 45,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 684.724,
+   "dur": 37.667,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 684.92,
+     "text": "Detective, la foto dice algo más."
+    },
+    {
+     "t": 688.2,
+     "text": "¿Qué cosa?"
+    },
+    {
+     "t": 689.88,
+     "text": "Mire dónde está la Polar."
+    },
+    {
+     "t": 691.72,
+     "text": "No está cerca del suelo."
+    },
+    {
+     "t": 693.63,
+     "text": "Está muy *alta*."
+    },
+    {
+     "t": 695.74,
+     "text": "¿Y eso qué importa?"
+    },
+    {
+     "t": 697.75,
+     "text": "Es un truco..."
+    },
+    {
+     "t": 698.93,
+     "text": "...de los marineros de antes."
+    },
+    {
+     "t": 700.93,
+     "text": "La altura de la Polar..."
+    },
+    {
+     "t": 702.32,
+     "text": "...sobre el horizonte..."
+    },
+    {
+     "t": 703.63,
+     "text": "...es casi igual a tu *latitud*."
+    },
+    {
+     "t": 705.92,
+     "text": "Si estás en el ecuador,"
+    },
+    {
+     "t": 707.33,
+     "text": "la Polar toca el suelo."
+    },
+    {
+     "t": 709.28,
+     "text": "Si estás en el Polo Norte,"
+    },
+    {
+     "t": 710.89,
+     "text": "la tienes encima."
+    },
+    {
+     "t": 713.08,
+     "text": "¿Y en la foto?"
+    },
+    {
+     "t": 714.79,
+     "text": "Más de *cincuenta* grados."
+    },
+    {
+     "t": 717.49,
+     "text": "Entonces su capital está..."
+    },
+    {
+     "t": 719.14,
+     "text": "...al norte del paralelo *50*."
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 722.124,
+   "dur": 19.396,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 722.32,
+     "text": "¡París está a cuarenta y ocho!"
+    },
+    {
+     "t": 724.93,
+     "text": "¡Por dos grados!"
+    },
+    {
+     "t": 727.25,
+     "text": "Dos grados son..."
+    },
+    {
+     "t": 728.69,
+     "text": "...más de doscientos kilómetros."
+    },
+    {
+     "t": 731.52,
+     "text": "¡Me pongo de puntillas!"
+    },
+    {
+     "t": 734.19,
+     "text": "Fuera, Francia."
+    },
+    {
+     "t": 735.9,
+     "text": "Mi parque tampoco..."
+    },
+    {
+     "t": 737.65,
+     "text": "...lo habría robado."
+    },
+    {
+     "t": 739.29,
+     "text": "Ya tengo uno."
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 740.871,
+   "dur": 15.363,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 743.3,
+     "text": "Yo también tengo parque."
+    },
+    {
+     "t": 745.04,
+     "text": "En Shanghái."
+    },
+    {
+     "t": 746.27,
+     "text": "Con el castillo más alto de todos."
+    },
+    {
+     "t": 749.19,
+     "text": "Pekín está muy al sur de la línea."
+    },
+    {
+     "t": 752.02,
+     "text": "Pues fuera. Pero el castillo,"
+    },
+    {
+     "t": 754,
+     "text": "el más alto."
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 755.584,
+   "dur": 19.717,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 758.35,
+     "text": "Detective,"
+    },
+    {
+     "t": 759.19,
+     "text": "el cuento del muñeco de madera..."
+    },
+    {
+     "t": 760.98,
+     "text": "...que miente y le..."
+    },
+    {
+     "t": 762.28,
+     "text": "...crece la nariz..."
+    },
+    {
+     "t": 763.49,
+     "text": "...¡es italiano! De Carlo Collodi."
+    },
+    {
+     "t": 766.72,
+     "text": "Muy bien. ¿Y Roma?"
+    },
+    {
+     "t": 768.94,
+     "text": "Roma, a cuarenta y uno."
+    },
+    {
+     "t": 771.4,
+     "text": "Fuera."
+    },
+    {
+     "t": 772.91,
+     "text": "¡Juro que no miento!"
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 774.651,
+   "dur": 15.301,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 776.8,
+     "text": "Yo también quiero..."
+    },
+    {
+     "t": 778.23,
+     "text": "...quejarme de algo."
+    },
+    {
+     "t": 780.23,
+     "text": "¿De qué?"
+    },
+    {
+     "t": 781.72,
+     "text": "De nada."
+    },
+    {
+     "t": 782.77,
+     "text": "Pero todos se quejan..."
+    },
+    {
+     "t": 784.39,
+     "text": "...y yo no quiero ser menos."
+    },
+    {
+     "t": 786.71,
+     "text": "Madrid, a cuarenta. Fuera."
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 789.303,
+   "dur": 15.568,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 791.88,
+     "text": "Mi país llega casi..."
+    },
+    {
+     "t": 793.51,
+     "text": "...hasta el Polo Norte."
+    },
+    {
+     "t": 795.75,
+     "text": "Pero tu capital, Ottawa,"
+    },
+    {
+     "t": 797.3,
+     "text": "está a cuarenta y cinco."
+    },
+    {
+     "t": 799.7,
+     "text": "Siempre me pasa."
+    },
+    {
+     "t": 801.21,
+     "text": "Tanto norte..."
+    },
+    {
+     "t": 802.32,
+     "text": "...y la capital en el sur."
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 804.604,
+   "dur": 5.956,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 804.9,
+     "text": "Disculpen. ¿Hay sitio?"
+    },
+    {
+     "t": 807.31,
+     "text": "¡Siéntate en el de atrás,"
+    },
+    {
+     "t": 808.39,
+     "text": "que se mueve más!"
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 810.293,
+   "dur": 3,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 53,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 813.293,
+   "dur": 16.485,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 814.05,
+     "text": "Quedan *16*."
+    },
+    {
+     "t": 816.17,
+     "text": "Todos en el norte de Europa."
+    },
+    {
+     "t": 818.72,
+     "text": "Kiev está a cincuenta y medio."
+    },
+    {
+     "t": 821.15,
+     "text": "Por los pelos."
+    },
+    {
+     "t": 823.21,
+     "text": "Y Bruselas, a cincuenta coma ocho."
+    },
+    {
+     "t": 825.84,
+     "text": "También por los pelos."
+    },
+    {
+     "t": 827.57,
+     "text": "Y con chocolate."
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "chapter": "PISTA 3 · EL PARALELO 50",
+   "start": 829.128,
+   "dur": 2,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 55,
+   "chapter": "INTERROGATORIO",
+   "start": 830.862,
+   "dur": 40.287,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 831.06,
+     "text": "Rápido. Uno por uno."
+    },
+    {
+     "t": 833.15,
+     "text": "Alemania."
+    },
+    {
+     "t": 834.96,
+     "text": "Ese castillo del parque..."
+    },
+    {
+     "t": 836.82,
+     "text": "...se parece mucho a uno mío."
+    },
+    {
+     "t": 839.07,
+     "text": "*Neuschwanstein*. En Baviera."
+    },
+    {
+     "t": 841.57,
+     "text": "Lo tomaron como inspiración."
+    },
+    {
+     "t": 843.65,
+     "text": "Y el mío es mucho más alto."
+    },
+    {
+     "t": 846.43,
+     "text": "¿Eso es un motivo?"
+    },
+    {
+     "t": 848.42,
+     "text": "Es un dato. Y otra cosa."
+    },
+    {
+     "t": 850.75,
+     "text": "El cuento de la manzana..."
+    },
+    {
+     "t": 852.43,
+     "text": "...y el del zapato de cristal..."
+    },
+    {
+     "t": 854.26,
+     "text": "...los recogieron los *Grimm*."
+    },
+    {
+     "t": 856.25,
+     "text": "Dos hermanos alemanes."
+    },
+    {
+     "t": 858.68,
+     "text": "¡El del zapato lo publicó..."
+    },
+    {
+     "t": 860.78,
+     "text": "...antes Perrault!"
+    },
+    {
+     "t": 862.33,
+     "text": "¡Francés!"
+    },
+    {
+     "t": 864.2,
+     "text": "Francia, tú estás en el vagón."
+    },
+    {
+     "t": 867.01,
+     "text": "Desde el vagón también..."
+    },
+    {
+     "t": 868.68,
+     "text": "...se puede opinar."
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "chapter": "INTERROGATORIO",
+   "start": 870.882,
+   "dur": 25.393,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 871.08,
+     "text": "Países Bajos."
+    },
+    {
+     "t": 873.08,
+     "text": "Yo también tengo..."
+    },
+    {
+     "t": 874.5,
+     "text": "...un parque de cuentos."
+    },
+    {
+     "t": 876.25,
+     "text": "El *Efteling*. Abrió en 1952."
+    },
+    {
+     "t": 880.03,
+     "text": "Tres años antes..."
+    },
+    {
+     "t": 881.07,
+     "text": "...que el de California."
+    },
+    {
+     "t": 883.02,
+     "text": "¿Tres años antes?"
+    },
+    {
+     "t": 885.21,
+     "text": "Con un bosque de cuentos."
+    },
+    {
+     "t": 887.18,
+     "text": "Y una papelera que habla."
+    },
+    {
+     "t": 889.62,
+     "text": "¿Una papelera que habla?"
+    },
+    {
+     "t": 891.92,
+     "text": "Dice \"papel aquí\"."
+    },
+    {
+     "t": 893.78,
+     "text": "Los niños la aman."
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "chapter": "INTERROGATORIO",
+   "start": 896.008,
+   "dur": 13.586,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 896.21,
+     "text": "Reino Unido."
+    },
+    {
+     "t": 898.1,
+     "text": "Yo estaba tomando el té."
+    },
+    {
+     "t": 899.87,
+     "text": "A las tres de la mañana no,"
+    },
+    {
+     "t": 901.52,
+     "text": "obviamente."
+    },
+    {
+     "t": 902.73,
+     "text": "A las tres de la mañana..."
+    },
+    {
+     "t": 904.39,
+     "text": "...estaba durmiendo."
+    },
+    {
+     "t": 905.86,
+     "text": "Con mi té en la mesilla."
+    },
+    {
+     "t": 907.61,
+     "text": "Por si acaso."
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "chapter": "INTERROGATORIO",
+   "start": 909.328,
+   "dur": 14.561,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 909.53,
+     "text": "Irlanda."
+    },
+    {
+     "t": 911.21,
+     "text": "Yo estaba buscando..."
+    },
+    {
+     "t": 912.82,
+     "text": "...un trébol de cuatro hojas."
+    },
+    {
+     "t": 914.85,
+     "text": "Para tener suerte..."
+    },
+    {
+     "t": 916.07,
+     "text": "...con el interrogatorio."
+    },
+    {
+     "t": 918.21,
+     "text": "¿Lo encontraste?"
+    },
+    {
+     "t": 920.08,
+     "text": "Tres hojas. Así que, sigo aquí."
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "chapter": "INTERROGATORIO",
+   "start": 923.622,
+   "dur": 12.243,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 923.82,
+     "text": "Rusia."
+    },
+    {
+     "t": 925.41,
+     "text": "Yo tengo muchas montañas rusas."
+    },
+    {
+     "t": 928.17,
+     "text": "¿Ah, sí?"
+    },
+    {
+     "t": 929.68,
+     "text": "No. Es broma."
+    },
+    {
+     "t": 931.13,
+     "text": "Pero así las llaman en español."
+    },
+    {
+     "t": 933.02,
+     "text": "Y nadie me ha pedido permiso."
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "chapter": "INTERROGATORIO",
+   "start": 935.598,
+   "dur": 13.788,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 935.8,
+     "text": "Polonia."
+    },
+    {
+     "t": 937.43,
+     "text": "Yo construí a mano un castillo..."
+    },
+    {
+     "t": 939.88,
+     "text": "...de ladrillo gigante."
+    },
+    {
+     "t": 942.12,
+     "text": "Malbork."
+    },
+    {
+     "t": 943.38,
+     "text": "Uno de los más grandes del mundo."
+    },
+    {
+     "t": 945.94,
+     "text": "No necesito el pequeñito de nadie."
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "chapter": "INTERROGATORIO",
+   "start": 949.119,
+   "dur": 10.092,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 949.32,
+     "text": "Lituania, Letonia, Estonia."
+    },
+    {
+     "t": 952.53,
+     "text": "Somos tres."
+    },
+    {
+     "t": 954.32,
+     "text": "Siempre nos confunden."
+    },
+    {
+     "t": 956.72,
+     "text": "Yo soy la de arriba."
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "chapter": "INTERROGATORIO",
+   "start": 958.944,
+   "dur": 14.521,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 959.14,
+     "text": "Islandia."
+    },
+    {
+     "t": 960.87,
+     "text": "En mi país no hay ni un tren."
+    },
+    {
+     "t": 963.38,
+     "text": "Ni uno."
+    },
+    {
+     "t": 964.74,
+     "text": "Así que el trenecito..."
+    },
+    {
+     "t": 966.3,
+     "text": "...del parque me interesa mucho."
+    },
+    {
+     "t": 969.1,
+     "text": "¿Eso es una confesión?"
+    },
+    {
+     "t": 971.23,
+     "text": "Es una envidia."
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "chapter": "INTERROGATORIO",
+   "start": 973.198,
+   "dur": 16.203,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 973.4,
+     "text": "Noruega."
+    },
+    {
+     "t": 975.11,
+     "text": "Yo inventé el cortador de queso."
+    },
+    {
+     "t": 977.45,
+     "text": "Esa paleta con una ranura."
+    },
+    {
+     "t": 979.6,
+     "text": "Un señor noruego, en 1925."
+    },
+    {
+     "t": 983.52,
+     "text": "¿Y qué tiene que ver con el caso?"
+    },
+    {
+     "t": 986.06,
+     "text": "Nada. Pero quería que se supiera."
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "chapter": "INTERROGATORIO",
+   "start": 989.134,
+   "dur": 9.538,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 989.33,
+     "text": "Finlandia."
+    },
+    {
+     "t": 991.17,
+     "text": "En mi Laponia vive Papá Noel."
+    },
+    {
+     "t": 993.47,
+     "text": "Eso dicen en Rovaniemi."
+    },
+    {
+     "t": 995.37,
+     "text": "Él tiene renos. No barcos."
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "chapter": "INTERROGATORIO",
+   "start": 998.406,
+   "dur": 14.865,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 998.61,
+     "text": "Ucrania, Bélgica. Rápido."
+    },
+    {
+     "t": 1001.89,
+     "text": "Yo tengo girasoles."
+    },
+    {
+     "t": 1003.64,
+     "text": "Campos enteros."
+    },
+    {
+     "t": 1005.84,
+     "text": "Y yo patatas fritas."
+    },
+    {
+     "t": 1007.62,
+     "text": "Que son mías, no francesas."
+    },
+    {
+     "t": 1010.28,
+     "text": "¡Desde el vagón lo niego!"
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "chapter": "INTERROGATORIO",
+   "start": 1013.004,
+   "dur": 27.23,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1013.2,
+     "text": "Suecia. Dinamarca."
+    },
+    {
+     "t": 1015.78,
+     "text": "Yo tengo los muebles."
+    },
+    {
+     "t": 1017.54,
+     "text": "Para armar en casa."
+    },
+    {
+     "t": 1019.62,
+     "text": "Y yo, las piececitas..."
+    },
+    {
+     "t": 1021.32,
+     "text": "...de plástico para construir."
+    },
+    {
+     "t": 1024.23,
+     "text": "Mis muebles se arman..."
+    },
+    {
+     "t": 1025.7,
+     "text": "...con una llave pequeñita."
+    },
+    {
+     "t": 1028.09,
+     "text": "Mis piezas, con las manos."
+    },
+    {
+     "t": 1031.32,
+     "text": "Las mías son más útiles."
+    },
+    {
+     "t": 1033.88,
+     "text": "Las mías duelen más si las pisas."
+    },
+    {
+     "t": 1037.34,
+     "text": "Basta. Ninguno confiesa."
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "chapter": "INTERROGATORIO",
+   "start": 1039.968,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 68,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1041.701,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 69,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1043.434,
+   "dur": 28.712,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 1043.63,
+     "text": "Miau. Ya dormí. Ahora hablo."
+    },
+    {
+     "t": 1047.07,
+     "text": "La bandera del barco."
+    },
+    {
+     "t": 1048.78,
+     "text": "¿Qué forma tenía?"
+    },
+    {
+     "t": 1050.77,
+     "text": "Tenía una *cruz*."
+    },
+    {
+     "t": 1052.74,
+     "text": "¿Una cruz?"
+    },
+    {
+     "t": 1053.98,
+     "text": "Hay muchas banderas con cruz."
+    },
+    {
+     "t": 1056.52,
+     "text": "Una cruz rara."
+    },
+    {
+     "t": 1058.09,
+     "text": "Llegaba de borde a borde."
+    },
+    {
+     "t": 1060.08,
+     "text": "Pero no estaba en el centro."
+    },
+    {
+     "t": 1061.95,
+     "text": "La raya de pie estaba corrida..."
+    },
+    {
+     "t": 1064.02,
+     "text": "...hacia el lado del *mástil*."
+    },
+    {
+     "t": 1066.34,
+     "text": "Una cruz corrida hacia un lado."
+    },
+    {
+     "t": 1068.59,
+     "text": "Eso tiene nombre. *Cruz nórdica*."
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1071.88,
+   "dur": 19.1,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 1072.08,
+     "text": "Yo tengo cruces. Tres, nada menos."
+    },
+    {
+     "t": 1075.06,
+     "text": "La de Inglaterra,"
+    },
+    {
+     "t": 1076.16,
+     "text": "la de Escocia y la de Irlanda."
+    },
+    {
+     "t": 1078.88,
+     "text": "Todas en el centro. No me sirven."
+    },
+    {
+     "t": 1081.8,
+     "text": "¡Pero son muchas!"
+    },
+    {
+     "t": 1083.83,
+     "text": "Muchas, pero centradas. Fuera."
+    },
+    {
+     "t": 1086.87,
+     "text": "¿Me echa un gato?"
+    },
+    {
+     "t": 1088.64,
+     "text": "Te echa un testigo."
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1090.713,
+   "dur": 17.728,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1090.91,
+     "text": "Yo, tres franjas. Ni una cruz."
+    },
+    {
+     "t": 1094.52,
+     "text": "Yo, dos franjas. Blanco y rojo."
+    },
+    {
+     "t": 1098.73,
+     "text": "Yo, tres franjas. Muy ordenadas."
+    },
+    {
+     "t": 1102.19,
+     "text": "Y yo, tres franjas."
+    },
+    {
+     "t": 1104.2,
+     "text": "Al revés que otros."
+    },
+    {
+     "t": 1106.27,
+     "text": "Fuera todos."
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1107.791,
+   "dur": 14.312,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1110.76,
+     "text": "Franjas de pie. Verde,"
+    },
+    {
+     "t": 1112.66,
+     "text": "blanco, naranja."
+    },
+    {
+     "t": 1115.03,
+     "text": "Negro, amarillo, rojo."
+    },
+    {
+     "t": 1117.39,
+     "text": "Como unas patatas fritas quemadas."
+    },
+    {
+     "t": 1120.28,
+     "text": "Fuera."
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1121.453,
+   "dur": 14.015,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1123.89,
+     "text": "Yo, cielo azul y campo de trigo."
+    },
+    {
+     "t": 1127.63,
+     "text": "Ni una cruz."
+    },
+    {
+     "t": 1129.52,
+     "text": "Ni media."
+    },
+    {
+     "t": 1131.37,
+     "text": "Y yo con tres colores."
+    },
+    {
+     "t": 1133.22,
+     "text": "Ninguno en cruz."
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1134.818,
+   "dur": 2.6,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 75,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1137.152,
+   "dur": 21.105,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 1137.35,
+     "text": "Quedan *cinco*. Los países *nórdicos*."
+    },
+    {
+     "t": 1141.25,
+     "text": "Todos con su cruz corrida."
+    },
+    {
+     "t": 1143.72,
+     "text": "Somos como una familia."
+    },
+    {
+     "t": 1146.13,
+     "text": "Una familia que discute mucho."
+    },
+    {
+     "t": 1148.89,
+     "text": "Yo no discuto. Yo miro."
+    },
+    {
+     "t": 1151.65,
+     "text": "Yo estoy lejos. En mi isla."
+    },
+    {
+     "t": 1154.7,
+     "text": "Y yo, en el medio de todos."
+    }
+   ]
+  },
+  {
+   "i": 76,
+   "chapter": "PISTA 4 · LA BANDERA",
+   "start": 1157.99,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 77,
+   "chapter": "ELIGE A TU LADRÓN",
+   "start": 1159.723,
+   "dur": 46.239,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1159.92,
+     "text": "Quedan cinco."
+    },
+    {
+     "t": 1161.37,
+     "text": "Elige *ahora* a tu ladrón."
+    },
+    {
+     "t": 1163.31,
+     "text": "Escríbelo abajo, antes de seguir."
+    },
+    {
+     "t": 1166.35,
+     "text": "Elíjanme a mí, que tengo fiordos."
+    },
+    {
+     "t": 1168.9,
+     "text": "En un fiordo cabe..."
+    },
+    {
+     "t": 1170.47,
+     "text": "...un parque entero."
+    },
+    {
+     "t": 1172.17,
+     "text": "Lo digo como dato."
+    },
+    {
+     "t": 1174.26,
+     "text": "Yo tengo miles de lagos."
+    },
+    {
+     "t": 1176.36,
+     "text": "Pero lagos con lagos..."
+    },
+    {
+     "t": 1178.2,
+     "text": "...no se roban parques."
+    },
+    {
+     "t": 1180.42,
+     "text": "Yo tengo volcanes y géiseres."
+    },
+    {
+     "t": 1182.99,
+     "text": "Si escondo un parque,"
+    },
+    {
+     "t": 1184.38,
+     "text": "sale disparado por un géiser."
+    },
+    {
+     "t": 1187.25,
+     "text": "Yo podría armarlo en casa."
+    },
+    {
+     "t": 1189.29,
+     "text": "Vendría desmontado,"
+    },
+    {
+     "t": 1190.63,
+     "text": "en cajas planas."
+    },
+    {
+     "t": 1192.21,
+     "text": "Con instrucciones."
+    },
+    {
+     "t": 1194.22,
+     "text": "Yo solo quiero decir..."
+    },
+    {
+     "t": 1195.87,
+     "text": "...que soy muy simpático."
+    },
+    {
+     "t": 1198.76,
+     "text": "Eso no es una coartada."
+    },
+    {
+     "t": 1201.21,
+     "text": "Pero es verdad."
+    },
+    {
+     "t": 1203.27,
+     "text": "Haz tu apuesta, detective."
+    }
+   ]
+  },
+  {
+   "i": 78,
+   "chapter": "ELIGE A TU LADRÓN",
+   "start": 1205.696,
+   "dur": 3,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 79,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1208.429,
+   "dur": 11.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1208.63,
+     "text": "Mientras esperamos al satélite,"
+    },
+    {
+     "t": 1210.48,
+     "text": "un juego."
+    },
+    {
+     "t": 1211.53,
+     "text": "Se llama *¿Real o de cartón?*"
+    },
+    {
+     "t": 1214.01,
+     "text": "Yo digo un dato."
+    },
+    {
+     "t": 1215.45,
+     "text": "Ustedes dicen si es real..."
+    },
+    {
+     "t": 1217.17,
+     "text": "...o falso..."
+    },
+    {
+     "t": 1217.97,
+     "text": "...como un decorado de cartón."
+    }
+   ]
+  },
+  {
+   "i": 80,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1219.962,
+   "dur": 5.305,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1220.16,
+     "text": "En el parque de California..."
+    },
+    {
+     "t": 1221.76,
+     "text": "...hay gatos trabajando..."
+    },
+    {
+     "t": 1223.25,
+     "text": "...por la noche."
+    }
+   ]
+  },
+  {
+   "i": 81,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1225,
+   "dur": 2.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 82,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1227.534,
+   "dur": 12,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1227.73,
+     "text": "De cartón. Los gatos no trabajan."
+    },
+    {
+     "t": 1231.26,
+     "text": "Miau. *Real*. Turno de noche."
+    },
+    {
+     "t": 1234.6,
+     "text": "Y sin vacaciones."
+    },
+    {
+     "t": 1237.09,
+     "text": "Perdón, señor gato."
+    }
+   ]
+  },
+  {
+   "i": 83,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1239.267,
+   "dur": 7.559,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1239.47,
+     "text": "La montaña de nieve del parque..."
+    },
+    {
+     "t": 1241.63,
+     "text": "...mide exactamente cien..."
+    },
+    {
+     "t": 1243.81,
+     "text": "...veces menos que la de Suiza."
+    }
+   ]
+  },
+  {
+   "i": 84,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1246.559,
+   "dur": 2.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 85,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1249.092,
+   "dur": 13.283,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1249.29,
+     "text": "Real. Seguro."
+    },
+    {
+     "t": 1251.71,
+     "text": "*Real*. Cuarenta y cinco metros..."
+    },
+    {
+     "t": 1254.9,
+     "text": "...contra cuatro mil y pico."
+    },
+    {
+     "t": 1257.52,
+     "text": "Lo calcularon a propósito."
+    },
+    {
+     "t": 1259.83,
+     "text": "Y aún me molesta."
+    }
+   ]
+  },
+  {
+   "i": 86,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1262.109,
+   "dur": 6.537,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1262.31,
+     "text": "El primer día del parque..."
+    },
+    {
+     "t": 1263.92,
+     "text": "...el barco de vapor casi..."
+    },
+    {
+     "t": 1265.65,
+     "text": "...se hunde de tanta gente."
+    }
+   ]
+  },
+  {
+   "i": 87,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1268.379,
+   "dur": 2.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 88,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1270.912,
+   "dur": 11.98,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1271.11,
+     "text": "De cartón. Exageración."
+    },
+    {
+     "t": 1274.18,
+     "text": "*Real*. Subió muchísima gente."
+    },
+    {
+     "t": 1277.59,
+     "text": "El agua llegó hasta la cubierta."
+    },
+    {
+     "t": 1280.25,
+     "text": "Hoy no acierto ni una."
+    }
+   ]
+  },
+  {
+   "i": 89,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1282.626,
+   "dur": 8.945,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1282.83,
+     "text": "El parque de diversiones..."
+    },
+    {
+     "t": 1284.38,
+     "text": "...más antiguo del mundo..."
+    },
+    {
+     "t": 1286.04,
+     "text": "...que sigue abierto..."
+    },
+    {
+     "t": 1287.27,
+     "text": "...abrió hace..."
+    },
+    {
+     "t": 1288.42,
+     "text": "...más de cuatrocientos años."
+    }
+   ]
+  },
+  {
+   "i": 90,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1291.304,
+   "dur": 2.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 91,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1293.837,
+   "dur": 23.244,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1294.04,
+     "text": "De cartón."
+    },
+    {
+     "t": 1295.37,
+     "text": "En esa época no..."
+    },
+    {
+     "t": 1297.02,
+     "text": "...había montañas rusas."
+    },
+    {
+     "t": 1299.55,
+     "text": "*Real*. Abrió en *1583*."
+    },
+    {
+     "t": 1303.79,
+     "text": "Empezó junto a unos manantiales,"
+    },
+    {
+     "t": 1305.78,
+     "text": "con feria y espectáculos."
+    },
+    {
+     "t": 1307.87,
+     "text": "Las montañas rusas..."
+    },
+    {
+     "t": 1309.03,
+     "text": "...llegaron mucho después."
+    },
+    {
+     "t": 1311.46,
+     "text": "¿Y dónde está?"
+    },
+    {
+     "t": 1313.3,
+     "text": "Eso no lo digo."
+    },
+    {
+     "t": 1314.67,
+     "text": "Que es el juego, no el caso."
+    }
+   ]
+  },
+  {
+   "i": 92,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1316.814,
+   "dur": 8.317,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1317.01,
+     "text": "La última."
+    },
+    {
+     "t": 1318.31,
+     "text": "En el parque de California..."
+    },
+    {
+     "t": 1319.96,
+     "text": "...hay una cancha de baloncesto..."
+    },
+    {
+     "t": 1321.89,
+     "text": "...escondida dentro de la montaña."
+    }
+   ]
+  },
+  {
+   "i": 93,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1324.864,
+   "dur": 2.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 94,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1327.398,
+   "dur": 18.719,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1327.6,
+     "text": "De cartón."
+    },
+    {
+     "t": 1328.87,
+     "text": "¡Esta sí que es de cartón!"
+    },
+    {
+     "t": 1331.36,
+     "text": "*Real*. Arriba,"
+    },
+    {
+     "t": 1333.04,
+     "text": "dentro de la montaña."
+    },
+    {
+     "t": 1334.7,
+     "text": "Una pequeñita,"
+    },
+    {
+     "t": 1335.66,
+     "text": "para los trabajadores."
+    },
+    {
+     "t": 1337.73,
+     "text": "¡Me rindo!"
+    },
+    {
+     "t": 1339.44,
+     "text": "Cuenten sus aciertos..."
+    },
+    {
+     "t": 1340.73,
+     "text": "...en los comentarios."
+    },
+    {
+     "t": 1342.27,
+     "text": "Si sacaron cinco,"
+    },
+    {
+     "t": 1343.57,
+     "text": "son medio noruegos."
+    }
+   ]
+  },
+  {
+   "i": 95,
+   "chapter": "¿REAL O DE CARTÓN?",
+   "start": 1345.85,
+   "dur": 2.2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 96,
+   "chapter": "PISTA 5 · EL ESTRECHO",
+   "start": 1347.783,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 97,
+   "chapter": "PISTA 5 · EL ESTRECHO",
+   "start": 1349.516,
+   "dur": 25.834,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1349.72,
+     "text": "El satélite siguió al barco."
+    },
+    {
+     "t": 1351.95,
+     "text": "Cruzó el Atlántico."
+    },
+    {
+     "t": 1353.71,
+     "text": "Subió por el mar del Norte."
+    },
+    {
+     "t": 1355.79,
+     "text": "Y entró en un estrecho."
+    },
+    {
+     "t": 1357.71,
+     "text": "El de *Øresund*."
+    },
+    {
+     "t": 1359.82,
+     "text": "¿Ø qué?"
+    },
+    {
+     "t": 1361.13,
+     "text": "Øresund. Con una o tachada."
+    },
+    {
+     "t": 1363.91,
+     "text": "Ahí el barco paró. Y descargó."
+    },
+    {
+     "t": 1366.49,
+     "text": "Pero unas nubes..."
+    },
+    {
+     "t": 1367.66,
+     "text": "...taparon de qué lado."
+    },
+    {
+     "t": 1369.4,
+     "text": "Y en un lado del estrecho..."
+    },
+    {
+     "t": 1370.95,
+     "text": "...está *Dinamarca*."
+    },
+    {
+     "t": 1372.52,
+     "text": "Y en el otro, *Suecia*."
+    }
+   ]
+  },
+  {
+   "i": 98,
+   "chapter": "PISTA 5 · EL ESTRECHO",
+   "start": 1374.7,
+   "dur": 22.402,
+   "enter": "cut",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1377.31,
+     "text": "Mi costa es enorme."
+    },
+    {
+     "t": 1379.35,
+     "text": "Pero ahí no llega."
+    },
+    {
+     "t": 1380.78,
+     "text": "Fuera, lo sé."
+    },
+    {
+     "t": 1382.82,
+     "text": "Yo estoy más arriba."
+    },
+    {
+     "t": 1384.53,
+     "text": "Muy lejos de ese estrecho."
+    },
+    {
+     "t": 1386.58,
+     "text": "Me voy con Papá Noel."
+    },
+    {
+     "t": 1388.78,
+     "text": "¡Yo estoy en medio del océano!"
+    },
+    {
+     "t": 1391.11,
+     "text": "Ni estrecho, ni puente, ni tren."
+    },
+    {
+     "t": 1394.79,
+     "text": "Fuera los tres."
+    }
+   ]
+  },
+  {
+   "i": 99,
+   "chapter": "PISTA 5 · EL ESTRECHO",
+   "start": 1396.836,
+   "dur": 7.678,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1397.14,
+     "text": "¡Por fin me subo a un tren!"
+    },
+    {
+     "t": 1399.8,
+     "text": "¡Es una montaña rusa!"
+    },
+    {
+     "t": 1402.13,
+     "text": "¡Para mí cuenta!"
+    }
+   ]
+  },
+  {
+   "i": 100,
+   "chapter": "PISTA 5 · EL ESTRECHO",
+   "start": 1404.247,
+   "dur": 14.791,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1404.45,
+     "text": "Y quedan *dos*."
+    },
+    {
+     "t": 1406.53,
+     "text": "*Dinamarca*. Y *Suecia*."
+    },
+    {
+     "t": 1409.59,
+     "text": "Vecinos."
+    },
+    {
+     "t": 1411.27,
+     "text": "Con un puente en medio."
+    },
+    {
+     "t": 1413.85,
+     "text": "Que hicimos juntos."
+    },
+    {
+     "t": 1415.98,
+     "text": "Y que pagamos a medias."
+    }
+   ]
+  },
+  {
+   "i": 101,
+   "chapter": "PISTA 5 · EL ESTRECHO",
+   "start": 1418.772,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 102,
+   "chapter": "EL DUELO",
+   "start": 1420.505,
+   "dur": 61.871,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1420.71,
+     "text": "Empiezo contigo, Suecia."
+    },
+    {
+     "t": 1423.18,
+     "text": "Pregunte."
+    },
+    {
+     "t": 1424.8,
+     "text": "¿Tienes parque de atracciones?"
+    },
+    {
+     "t": 1427.23,
+     "text": "Claro. *Gröna Lund*. En Estocolmo."
+    },
+    {
+     "t": 1430.25,
+     "text": "Abrió en *1883*."
+    },
+    {
+     "t": 1433.46,
+     "text": "Más de un siglo."
+    },
+    {
+     "t": 1435.58,
+     "text": "Ciento cuarenta y tantos años."
+    },
+    {
+     "t": 1438.46,
+     "text": "¡Uuuuh! ¡Un siglo!"
+    },
+    {
+     "t": 1441.39,
+     "text": "La nota decía \"yo cumplo siglos\"."
+    },
+    {
+     "t": 1444.87,
+     "text": "Un siglo. Uno. No \"siglos\"."
+    },
+    {
+     "t": 1447.82,
+     "text": "Y además,"
+    },
+    {
+     "t": 1448.6,
+     "text": "¿para qué quiero yo otro parque?"
+    },
+    {
+     "t": 1450.66,
+     "text": "El mío está en una isla."
+    },
+    {
+     "t": 1452.55,
+     "text": "No cabe nada más."
+    },
+    {
+     "t": 1454.69,
+     "text": "Hmm. Ahora tú, Dinamarca."
+    },
+    {
+     "t": 1457.68,
+     "text": "Estoy aquí. Sonriendo."
+    },
+    {
+     "t": 1460.94,
+     "text": "¿Tienes parque?"
+    },
+    {
+     "t": 1462.72,
+     "text": "Tengo dos muy famosos."
+    },
+    {
+     "t": 1465.27,
+     "text": "*Tivoli*, en Copenhague, de *1843*."
+    },
+    {
+     "t": 1470.26,
+     "text": "Y uno más viejo todavía,"
+    },
+    {
+     "t": 1472.34,
+     "text": "a las afueras."
+    },
+    {
+     "t": 1474.49,
+     "text": "Y tú ya tienes los dos."
+    },
+    {
+     "t": 1476.37,
+     "text": "¿Para qué querrías un tercero?"
+    },
+    {
+     "t": 1478.87,
+     "text": "Exacto. Para nada."
+    }
+   ]
+  },
+  {
+   "i": 103,
+   "chapter": "EL DUELO",
+   "start": 1482.11,
+   "dur": 67.706,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1482.31,
+     "text": "¡Pues yo tengo algo que decir!"
+    },
+    {
+     "t": 1484.52,
+     "text": "Dinamarca siempre..."
+    },
+    {
+     "t": 1486.32,
+     "text": "...se cree la mayor."
+    },
+    {
+     "t": 1488.46,
+     "text": "Es que lo soy."
+    },
+    {
+     "t": 1490.57,
+     "text": "¡Hasta que me quitaste el sur!"
+    },
+    {
+     "t": 1493.1,
+     "text": "¿Yo? ¡Tú me quitaste Escania!"
+    },
+    {
+     "t": 1496.78,
+     "text": "¿Escania?"
+    },
+    {
+     "t": 1498.41,
+     "text": "El sur de mi país."
+    },
+    {
+     "t": 1500.7,
+     "text": "¡Que fue mío! ¡Hasta 1658!"
+    },
+    {
+     "t": 1505.57,
+     "text": "¡Y ahora es mío! ¡Desde 1658!"
+    },
+    {
+     "t": 1510.21,
+     "text": "Eso fue hace más de trescientos..."
+    },
+    {
+     "t": 1512.4,
+     "text": "...sesenta años."
+    },
+    {
+     "t": 1514.67,
+     "text": "Y todavía me acuerdo."
+    },
+    {
+     "t": 1517.85,
+     "text": "¡Y tus albóndigas son..."
+    },
+    {
+     "t": 1519.58,
+     "text": "...una copia de las mías!"
+    },
+    {
+     "t": 1522.21,
+     "text": "¡Las mías son..."
+    },
+    {
+     "t": 1523.81,
+     "text": "...más grandes y más planas!"
+    },
+    {
+     "t": 1527.48,
+     "text": "¡Las mías vienen con mermelada!"
+    },
+    {
+     "t": 1530.25,
+     "text": "¡Eso es raro!"
+    },
+    {
+     "t": 1532.49,
+     "text": "¡Es delicioso!"
+    },
+    {
+     "t": 1534.62,
+     "text": "Siempre igual estos dos."
+    },
+    {
+     "t": 1537.06,
+     "text": "Siempre."
+    },
+    {
+     "t": 1538.7,
+     "text": "Bueno. Dos sospechosos."
+    },
+    {
+     "t": 1540.96,
+     "text": "Los dos con parques antiguos."
+    },
+    {
+     "t": 1543.26,
+     "text": "Los dos con cruz en la bandera."
+    },
+    {
+     "t": 1545.53,
+     "text": "Y los dos en el Øresund."
+    },
+    {
+     "t": 1547.74,
+     "text": "Al laboratorio."
+    }
+   ]
+  },
+  {
+   "i": 104,
+   "chapter": "EL DUELO",
+   "start": 1549.549,
+   "dur": 2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 105,
+   "chapter": "EL LABORATORIO",
+   "start": 1551.283,
+   "dur": 4.462,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1551.48,
+     "text": "¿Dinamarca o Suecia?"
+    },
+    {
+     "t": 1553.52,
+     "text": "Dilo en voz alta. Ya."
+    }
+   ]
+  },
+  {
+   "i": 106,
+   "chapter": "EL LABORATORIO",
+   "start": 1555.478,
+   "dur": 4.8,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 107,
+   "chapter": "EL LABORATORIO",
+   "start": 1560.011,
+   "dur": 37.511,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1560.21,
+     "text": "Primero, el *palillo*."
+    },
+    {
+     "t": 1562.53,
+     "text": "Debajo de lo quemado,"
+    },
+    {
+     "t": 1563.8,
+     "text": "se ve el color."
+    },
+    {
+     "t": 1565.26,
+     "text": "El papel era *rojo*."
+    },
+    {
+     "t": 1567.51,
+     "text": "¡Mi bandera es azul y amarilla!"
+    },
+    {
+     "t": 1569.79,
+     "text": "¡Ni un poquito de rojo!"
+    },
+    {
+     "t": 1572.19,
+     "text": "Y tiene una cruz *blanca*."
+    },
+    {
+     "t": 1573.99,
+     "text": "Corrida hacia el palillo."
+    },
+    {
+     "t": 1575.81,
+     "text": "Una banderita de papel."
+    },
+    {
+     "t": 1578.3,
+     "text": "De las que se ponen..."
+    },
+    {
+     "t": 1579.51,
+     "text": "...en las tartas de cumpleaños."
+    },
+    {
+     "t": 1582,
+     "text": "Ay."
+    },
+    {
+     "t": 1583.5,
+     "text": "¿Y quién pone banderitas..."
+    },
+    {
+     "t": 1585.25,
+     "text": "...en las tartas,"
+    },
+    {
+     "t": 1586.38,
+     "text": "Dinamarca?"
+    },
+    {
+     "t": 1588.14,
+     "text": "...Yo. En los cumpleaños."
+    },
+    {
+     "t": 1591.19,
+     "text": "En Navidad. En todo."
+    },
+    {
+     "t": 1593.84,
+     "text": "Es una tradición muy bonita."
+    }
+   ]
+  },
+  {
+   "i": 108,
+   "chapter": "EL LABORATORIO",
+   "start": 1597.255,
+   "dur": 30.18,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1597.46,
+     "text": "Y segundo, la *nota*."
+    },
+    {
+     "t": 1599.38,
+     "text": "\"Yo cumplo siglos\". En *plural*."
+    },
+    {
+     "t": 1602.23,
+     "text": "Suecia tiene un siglo y pico."
+    },
+    {
+     "t": 1604.49,
+     "text": "Pero en el juego, Noruega..."
+    },
+    {
+     "t": 1606.02,
+     "text": "...habló de un parque..."
+    },
+    {
+     "t": 1607.31,
+     "text": "...de más de cuatrocientos años."
+    },
+    {
+     "t": 1610.45,
+     "text": "Yo no dije dónde estaba."
+    },
+    {
+     "t": 1612.75,
+     "text": "Pero yo lo busqué."
+    },
+    {
+     "t": 1614.23,
+     "text": "*Bakken*. Al norte de Copenhague."
+    },
+    {
+     "t": 1617.3,
+     "text": "El parque más antiguo..."
+    },
+    {
+     "t": 1619.04,
+     "text": "...del mundo que sigue abierto."
+    },
+    {
+     "t": 1621.23,
+     "text": "Cuatrocientos cuarenta..."
+    },
+    {
+     "t": 1623.12,
+     "text": "...y tres años."
+    },
+    {
+     "t": 1624.79,
+     "text": "Eso sí son siglos."
+    }
+   ]
+  },
+  {
+   "i": 109,
+   "chapter": "EL LABORATORIO",
+   "start": 1627.169,
+   "dur": 15.333,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1627.37,
+     "text": "El ladrón de Disneyland..."
+    },
+    {
+     "t": 1628.97,
+     "text": "...es..."
+    },
+    {
+     "t": 1631.33,
+     "text": "¡*Dinamarca*!"
+    },
+    {
+     "t": 1634.12,
+     "text": "¡Inocente! ¡Lo sabía!"
+    },
+    {
+     "t": 1636.83,
+     "text": "¡Y Escania sigue siendo mía!"
+    },
+    {
+     "t": 1639.61,
+     "text": "Eso ya lo hablaremos."
+    }
+   ]
+  },
+  {
+   "i": 110,
+   "chapter": "EL LABORATORIO",
+   "start": 1642.235,
+   "dur": 3.6,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1642.54,
+     "text": "Se acabó la función."
+    }
+   ]
+  },
+  {
+   "i": 111,
+   "chapter": "EL LABORATORIO",
+   "start": 1645.569,
+   "dur": 4.227,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1645.87,
+     "text": "Bueno... sí. Fui yo."
+    }
+   ]
+  },
+  {
+   "i": 112,
+   "chapter": "LA CONFESIÓN",
+   "start": 1649.529,
+   "dur": 56.395,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 1649.73,
+     "text": "¿¡Por qué!?"
+    },
+    {
+     "t": 1651.24,
+     "text": "Te cuento una historia."
+    },
+    {
+     "t": 1653.33,
+     "text": "En el verano de *1951*..."
+    },
+    {
+     "t": 1656.94,
+     "text": "...un señor de California..."
+    },
+    {
+     "t": 1658.9,
+     "text": "...vino a mi Tivoli."
+    },
+    {
+     "t": 1660.82,
+     "text": "Con su esposa..."
+    },
+    {
+     "t": 1662.13,
+     "text": "...y un amigo de la tele."
+    },
+    {
+     "t": 1664.24,
+     "text": "Paseó por todo el parque."
+    },
+    {
+     "t": 1666.67,
+     "text": "Y apuntaba cosas en una libretita."
+    },
+    {
+     "t": 1669.62,
+     "text": "Los bancos. Los jardines."
+    },
+    {
+     "t": 1672.56,
+     "text": "Las luces. La comida."
+    },
+    {
+     "t": 1675.74,
+     "text": "¿Y qué?"
+    },
+    {
+     "t": 1677.2,
+     "text": "Cuatro años después,"
+    },
+    {
+     "t": 1678.97,
+     "text": "abrió su parque."
+    },
+    {
+     "t": 1680.99,
+     "text": "Limpio. Con jardines."
+    },
+    {
+     "t": 1683.94,
+     "text": "Con luces por la noche."
+    },
+    {
+     "t": 1686.24,
+     "text": "¿Te suena?"
+    },
+    {
+     "t": 1688.43,
+     "text": "...Me suena."
+    },
+    {
+     "t": 1690.09,
+     "text": "Y cada año,"
+    },
+    {
+     "t": 1691.29,
+     "text": "tú celebras tu cumpleaños."
+    },
+    {
+     "t": 1693.64,
+     "text": "Con fuegos artificiales."
+    },
+    {
+     "t": 1696.11,
+     "text": "Con tarta."
+    },
+    {
+     "t": 1697.64,
+     "text": "Y todo el mundo te felicita."
+    },
+    {
+     "t": 1700.24,
+     "text": "Y yo cumplo siglos."
+    },
+    {
+     "t": 1702.61,
+     "text": "Y nadie me dice nada."
+    }
+   ]
+  },
+  {
+   "i": 113,
+   "chapter": "LA CONFESIÓN",
+   "start": 1705.657,
+   "dur": 70.663,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": "winter",
+   "caps": [
+    {
+     "t": 1705.86,
+     "text": "¿Y por eso te lo llevaste?"
+    },
+    {
+     "t": 1708.16,
+     "text": "Quería ver mis parques..."
+    },
+    {
+     "t": 1710.21,
+     "text": "...y el tuyo juntos."
+    },
+    {
+     "t": 1712.33,
+     "text": "Como una foto de familia."
+    },
+    {
+     "t": 1714.72,
+     "text": "El abuelo, el padre... y el nieto."
+    },
+    {
+     "t": 1719.01,
+     "text": "¿Yo soy el nieto?"
+    },
+    {
+     "t": 1721.01,
+     "text": "Y además, muchos de tus cuentos..."
+    },
+    {
+     "t": 1723.35,
+     "text": "...los escribió un danés."
+    },
+    {
+     "t": 1725.49,
+     "text": "*Hans Christian Andersen*."
+    },
+    {
+     "t": 1728.01,
+     "text": "La sirenita que quiere..."
+    },
+    {
+     "t": 1729.75,
+     "text": "...tener piernas."
+    },
+    {
+     "t": 1731.51,
+     "text": "Es suya."
+    },
+    {
+     "t": 1732.89,
+     "text": "De 1837."
+    },
+    {
+     "t": 1735.88,
+     "text": "Y en mi puerto tiene una estatua."
+    },
+    {
+     "t": 1739.06,
+     "text": "Bueno, bueno. Ya entendí."
+    },
+    {
+     "t": 1741.36,
+     "text": "Te debo una visita."
+    },
+    {
+     "t": 1743.37,
+     "text": "Te lo devuelvo."
+    },
+    {
+     "t": 1744.94,
+     "text": "Con una condición."
+    },
+    {
+     "t": 1747.42,
+     "text": "¿Cuál?"
+    },
+    {
+     "t": 1748.8,
+     "text": "Que en la entrada de tu parque..."
+    },
+    {
+     "t": 1750.95,
+     "text": "...pongas un cartelito."
+    },
+    {
+     "t": 1753.08,
+     "text": "Pequeño. Muy pequeño."
+    },
+    {
+     "t": 1755.87,
+     "text": "\"Gracias, Tivoli. 1951.\""
+    },
+    {
+     "t": 1761.34,
+     "text": "...Trato hecho."
+    },
+    {
+     "t": 1763,
+     "text": "¡Y a mí que me pongan otro!"
+    },
+    {
+     "t": 1765.41,
+     "text": "¿Y tú por qué?"
+    },
+    {
+     "t": 1767.13,
+     "text": "Por haber sido..."
+    },
+    {
+     "t": 1768.37,
+     "text": "...sospechosa sin motivo."
+    },
+    {
+     "t": 1770.89,
+     "text": "Eso no es un motivo, Suecia."
+    },
+    {
+     "t": 1773.52,
+     "text": "Valía la pena intentarlo."
+    }
+   ]
+  },
+  {
+   "i": 114,
+   "chapter": "FINAL",
+   "start": 1776.054,
+   "dur": 2.4,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 115,
+   "chapter": "FINAL",
+   "start": 1778.187,
+   "dur": 3.2,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": []
+  },
+  {
+   "i": 116,
+   "chapter": "FINAL",
+   "start": 1781.12,
+   "dur": 6.037,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1781.32,
+     "text": "¡Justo a tiempo!"
+    },
+    {
+     "t": 1783.28,
+     "text": "Y yo me voy a dormir."
+    },
+    {
+     "t": 1785.03,
+     "text": "Que es de día."
+    }
+   ]
+  },
+  {
+   "i": 117,
+   "chapter": "FINAL",
+   "start": 1786.891,
+   "dur": 21.01,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1787.09,
+     "text": "Repaso en veinte segundos."
+    },
+    {
+     "t": 1789.36,
+     "text": "Un barco: su país tiene costa."
+    },
+    {
+     "t": 1791.93,
+     "text": "La Estrella Polar:..."
+    },
+    {
+     "t": 1793.27,
+     "text": "...hemisferio norte."
+    },
+    {
+     "t": 1794.97,
+     "text": "Y muy alta: al norte..."
+    },
+    {
+     "t": 1796.64,
+     "text": "...del paralelo 50."
+    },
+    {
+     "t": 1798.7,
+     "text": "Una cruz nórdica."
+    },
+    {
+     "t": 1800.46,
+     "text": "El estrecho de Øresund."
+    },
+    {
+     "t": 1802.47,
+     "text": "Y en el laboratorio,"
+    },
+    {
+     "t": 1803.73,
+     "text": "una banderita..."
+    },
+    {
+     "t": 1804.89,
+     "text": "...y un parque de cuatro siglos."
+    }
+   ]
+  },
+  {
+   "i": 118,
+   "chapter": "FINAL",
+   "start": 1807.634,
+   "dur": 15.312,
+   "enter": "dissolve",
+   "set": "custom",
+   "ambience": null,
+   "caps": [
+    {
+     "t": 1807.83,
+     "text": "¿Acertaste cuando quedaban cinco?"
+    },
+    {
+     "t": 1810.11,
+     "text": "¿Y cuántos cubos..."
+    },
+    {
+     "t": 1811.17,
+     "text": "...de palomitas contaste?"
+    },
+    {
+     "t": 1813.57,
+     "text": "Yo me comí uno. Réstenle uno."
+    },
+    {
+     "t": 1816.59,
+     "text": "Pon el número abajo."
+    },
+    {
+     "t": 1818.29,
+     "text": "Soy Demi, el detective."
+    },
+    {
+     "t": 1820.52,
+     "text": "Y este caso queda *cerrado*."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2427 @@
+{
+"L367": {
+"next": "L368",
+"mode": "pause",
+"gap": 0.442,
+"pause": 0.442
+},
+"L368": {
+"next": "L369",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.584
+},
+"L369": {
+"next": "L370",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.482
+},
+"L370": {
+"next": "L371",
+"mode": "pause",
+"gap": 0.343,
+"pause": 0.343
+},
+"L373": {
+"next": "L374",
+"mode": "pause",
+"gap": 0.433,
+"pause": 0.433
+},
+"L374": {
+"next": "L375",
+"mode": "pause",
+"gap": 0.264,
+"pause": 0.264
+},
+"L375": {
+"next": "L376",
+"mode": "pause",
+"gap": 0.281,
+"pause": 0.281
+},
+"L376": {
+"next": "L377",
+"mode": "pause",
+"gap": 0.403,
+"pause": 0.403
+},
+"L300": {
+"next": "L301",
+"mode": "pause",
+"gap": 0.359,
+"pause": 0.359
+},
+"L301": {
+"next": "L302",
+"mode": "pause",
+"gap": 0.276,
+"pause": 0.276
+},
+"L304": {
+"next": "L305",
+"mode": "pause",
+"gap": 0.333,
+"pause": 0.333
+},
+"L305": {
+"next": "L306",
+"mode": "pause",
+"gap": 0.355,
+"pause": 0.355
+},
+"L306": {
+"next": "L307",
+"mode": "pause",
+"gap": 0.181,
+"pause": 0.181
+},
+"L307": {
+"next": "L308",
+"mode": "pause",
+"gap": 0.237,
+"pause": 0.237
+},
+"L308": {
+"next": "L309",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.464
+},
+"L309": {
+"next": "L310",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.221
+},
+"L310": {
+"next": "L311",
+"mode": "pause",
+"gap": 0.357,
+"pause": 0.357
+},
+"L311": {
+"next": "L312",
+"mode": "pause",
+"gap": 0.159,
+"pause": 0.159
+},
+"L199": {
+"next": "L200",
+"mode": "pause",
+"gap": 0.366,
+"pause": 0.366
+},
+"L200": {
+"next": "L201",
+"mode": "pause",
+"gap": 0.417,
+"pause": 0.417
+},
+"L201": {
+"next": "L202",
+"mode": "pause",
+"gap": 0.433,
+"pause": 0.433
+},
+"L202": {
+"next": "L203",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.198
+},
+"L205": {
+"next": "L206",
+"mode": "pause",
+"gap": 0.275,
+"pause": 0.275
+},
+"L249": {
+"next": "L250",
+"mode": "pause",
+"gap": 0.308,
+"pause": 0.308
+},
+"L253": {
+"next": "L254",
+"mode": "pause",
+"gap": 0.264,
+"pause": 0.264
+},
+"L086": {
+"next": "L087",
+"mode": "pause",
+"gap": 0.396,
+"pause": 0.396
+},
+"L087": {
+"next": "L088",
+"mode": "pause",
+"gap": 0.316,
+"pause": 0.316
+},
+"L088": {
+"next": "L089",
+"mode": "pause",
+"gap": 0.287,
+"pause": 0.287
+},
+"L091": {
+"next": "L092",
+"mode": "pause",
+"gap": 0.268,
+"pause": 0.268
+},
+"L236": {
+"next": "L237",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.476
+},
+"L237": {
+"next": "L238",
+"mode": "pause",
+"gap": 0.372,
+"pause": 0.372
+},
+"L238": {
+"next": "L239",
+"mode": "pause",
+"gap": 0.327,
+"pause": 0.327
+},
+"L239": {
+"next": "L240",
+"mode": "pause",
+"gap": 0.313,
+"pause": 0.313
+},
+"L107": {
+"next": "L108",
+"mode": "pause",
+"gap": 0.44,
+"pause": 0.44
+},
+"L108": {
+"next": "L109",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.204
+},
+"L109": {
+"next": "L110",
+"mode": "pause",
+"gap": 0.37,
+"pause": 0.37
+},
+"L233": {
+"next": "L234",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.484
+},
+"L234": {
+"next": "L235",
+"mode": "pause",
+"gap": 0.295,
+"pause": 0.295
+},
+"L214": {
+"next": "L215",
+"mode": "pause",
+"gap": 0.3,
+"pause": 0.3
+},
+"L215": {
+"next": "L216",
+"mode": "pause",
+"gap": 0.381,
+"pause": 0.381
+},
+"L216": {
+"next": "L217",
+"mode": "pause",
+"gap": 0.286,
+"pause": 0.286
+},
+"L257": {
+"next": "L258",
+"mode": "pause",
+"gap": 0.284,
+"pause": 0.284
+},
+"L258": {
+"next": "L259",
+"mode": "pause",
+"gap": 0.169,
+"pause": 0.169
+},
+"L356": {
+"next": "L357",
+"mode": "flow",
+"gap": -0.02
+},
+"L362": {
+"next": "L363",
+"mode": "pause",
+"gap": 0.33,
+"pause": 0.33
+},
+"L363": {
+"next": "L364",
+"mode": "pause",
+"gap": 0.312,
+"pause": 0.312
+},
+"L447": {
+"next": "L448",
+"mode": "pause",
+"gap": 0.215,
+"pause": 0.215
+},
+"L490": {
+"next": "L491",
+"mode": "pause",
+"gap": 0.326,
+"pause": 0.326
+},
+"L348": {
+"next": "L349",
+"mode": "pause",
+"gap": 0.34,
+"pause": 0.34
+},
+"L352": {
+"next": "L353",
+"mode": "pause",
+"gap": 0.365,
+"pause": 0.365
+},
+"L353": {
+"next": "L354",
+"mode": "pause",
+"gap": 0.269,
+"pause": 0.269
+},
+"L326": {
+"next": "L327",
+"mode": "pause",
+"gap": 0.258,
+"pause": 0.258
+},
+"L327": {
+"next": "L328",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L330": {
+"next": "L331",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.214
+},
+"L672": {
+"next": "L673",
+"mode": "pause",
+"gap": 0.143,
+"pause": 0.143
+},
+"L673": {
+"next": "L674",
+"mode": "pause",
+"gap": 0.366,
+"pause": 0.366
+},
+"L677": {
+"next": "L678",
+"mode": "pause",
+"gap": 0.282,
+"pause": 0.282
+},
+"L678": {
+"next": "L679",
+"mode": "pause",
+"gap": 0.365,
+"pause": 0.365
+},
+"L679": {
+"next": "L680",
+"mode": "pause",
+"gap": 0.249,
+"pause": 0.249
+},
+"L680": {
+"next": "L681",
+"mode": "pause",
+"gap": 0.286,
+"pause": 0.286
+},
+"L003": {
+"next": "L004",
+"mode": "pause",
+"gap": 0.421,
+"pause": 0.421
+},
+"L004": {
+"next": "L005",
+"mode": "pause",
+"gap": 0.343,
+"pause": 0.343
+},
+"L007": {
+"next": "L008",
+"mode": "pause",
+"gap": 0.424,
+"pause": 0.424
+},
+"L008": {
+"next": "L009",
+"mode": "pause",
+"gap": 0.345,
+"pause": 0.345
+},
+"L009": {
+"next": "L010",
+"mode": "pause",
+"gap": 0.226,
+"pause": 0.226
+},
+"L022": {
+"next": "L023",
+"mode": "pause",
+"gap": 0.274,
+"pause": 0.274
+},
+"L029": {
+"next": "L030",
+"mode": "pause",
+"gap": 0.182,
+"pause": 0.182
+},
+"L030": {
+"next": "L031",
+"mode": "pause",
+"gap": 0.373,
+"pause": 0.373
+},
+"L063": {
+"next": "L064",
+"mode": "pause",
+"gap": 0.276,
+"pause": 0.276
+},
+"L064": {
+"next": "L065",
+"mode": "pause",
+"gap": 0.262,
+"pause": 0.262
+},
+"L065": {
+"next": "L066",
+"mode": "pause",
+"gap": 0.242,
+"pause": 0.242
+},
+"L066": {
+"next": "L067",
+"mode": "pause",
+"gap": 0.262,
+"pause": 0.262
+},
+"L067": {
+"next": "L068",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.242
+},
+"L095": {
+"next": "L096",
+"mode": "pause",
+"gap": 0.424,
+"pause": 0.424
+},
+"L096": {
+"next": "L097",
+"mode": "pause",
+"gap": 0.214,
+"pause": 0.214
+},
+"L097": {
+"next": "L098",
+"mode": "pause",
+"gap": 0.285,
+"pause": 0.285
+},
+"L100": {
+"next": "L101",
+"mode": "pause",
+"gap": 0.18,
+"pause": 0.18
+},
+"L101": {
+"next": "L102",
+"mode": "pause",
+"gap": 0.261,
+"pause": 0.261
+},
+"L117": {
+"next": "L118",
+"mode": "flow",
+"gap": -0.02
+},
+"L121": {
+"next": "L122",
+"mode": "pause",
+"gap": 0.201,
+"pause": 0.201
+},
+"L122": {
+"next": "L123",
+"mode": "pause",
+"gap": 0.131,
+"pause": 0.131
+},
+"L123": {
+"next": "L124",
+"mode": "pause",
+"gap": 0.282,
+"pause": 0.282
+},
+"L124": {
+"next": "L125",
+"mode": "pause",
+"gap": 0.317,
+"pause": 0.317
+},
+"L125": {
+"next": "L126",
+"mode": "pause",
+"gap": 0.303,
+"pause": 0.303
+},
+"L131": {
+"next": "L132",
+"mode": "pause",
+"gap": 0.249,
+"pause": 0.249
+},
+"L132": {
+"next": "L133",
+"mode": "pause",
+"gap": 0.234,
+"pause": 0.234
+},
+"L169": {
+"next": "L170",
+"mode": "pause",
+"gap": 0.322,
+"pause": 0.322
+},
+"L170": {
+"next": "L171",
+"mode": "flow",
+"gap": -0.02
+},
+"L175": {
+"next": "L176",
+"mode": "pause",
+"gap": 0.273,
+"pause": 0.273
+},
+"L179": {
+"next": "L180",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.35
+},
+"L188": {
+"next": "L189",
+"mode": "pause",
+"gap": 0.257,
+"pause": 0.257
+},
+"L189": {
+"next": "L190",
+"mode": "pause",
+"gap": 0.233,
+"pause": 0.233
+},
+"L190": {
+"next": "L191",
+"mode": "pause",
+"gap": 0.334,
+"pause": 0.334
+},
+"L193": {
+"next": "L194",
+"mode": "flow",
+"gap": -0.02
+},
+"L194": {
+"next": "L195",
+"mode": "pause",
+"gap": 0.25,
+"pause": 0.25
+},
+"L195": {
+"next": "L196",
+"mode": "pause",
+"gap": 0.26,
+"pause": 0.26
+},
+"L196": {
+"next": "L197",
+"mode": "pause",
+"gap": 0.301,
+"pause": 0.301
+},
+"L197": {
+"next": "L198",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.181
+},
+"L282": {
+"next": "L283",
+"mode": "pause",
+"gap": 0.208,
+"pause": 0.208
+},
+"L319": {
+"next": "L320",
+"mode": "pause",
+"gap": 0.384,
+"pause": 0.384
+},
+"L350": {
+"next": "L351",
+"mode": "pause",
+"gap": 0.132,
+"pause": 0.132
+},
+"L358": {
+"next": "L359",
+"mode": "pause",
+"gap": 0.214,
+"pause": 0.214
+},
+"L365": {
+"next": "L366",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L462": {
+"next": "L463",
+"mode": "pause",
+"gap": 0.123,
+"pause": 0.123
+},
+"L472": {
+"next": "L473",
+"mode": "pause",
+"gap": 0.264,
+"pause": 0.264
+},
+"L498": {
+"next": "L499",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L505": {
+"next": "L506",
+"mode": "pause",
+"gap": 0.222,
+"pause": 0.222
+},
+"L506": {
+"next": "L507",
+"mode": "pause",
+"gap": 0.213,
+"pause": 0.213
+},
+"L587": {
+"next": "L588",
+"mode": "pause",
+"gap": 0.195,
+"pause": 0.195
+},
+"L588": {
+"next": "L589",
+"mode": "pause",
+"gap": 0.164,
+"pause": 0.164
+},
+"L589": {
+"next": "L590",
+"mode": "pause",
+"gap": 0.141,
+"pause": 0.141
+},
+"L590": {
+"next": "L591",
+"mode": "pause",
+"gap": 0.222,
+"pause": 0.222
+},
+"L593": {
+"next": "L594",
+"mode": "pause",
+"gap": 0.39,
+"pause": 0.39
+},
+"L594": {
+"next": "L595",
+"mode": "pause",
+"gap": 0.311,
+"pause": 0.311
+},
+"L595": {
+"next": "L596",
+"mode": "pause",
+"gap": 0.167,
+"pause": 0.167
+},
+"L596": {
+"next": "L597",
+"mode": "pause",
+"gap": 0.293,
+"pause": 0.293
+},
+"L597": {
+"next": "L598",
+"mode": "pause",
+"gap": 0.204,
+"pause": 0.204
+},
+"L598": {
+"next": "L599",
+"mode": "pause",
+"gap": 0.275,
+"pause": 0.275
+},
+"L612": {
+"next": "L613",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L639": {
+"next": "L640",
+"mode": "pause",
+"gap": 0.238,
+"pause": 0.238
+},
+"L652": {
+"next": "L653",
+"mode": "pause",
+"gap": 0.231,
+"pause": 0.231
+},
+"L664": {
+"next": "L665",
+"mode": "pause",
+"gap": 0.248,
+"pause": 0.248
+},
+"L665": {
+"next": "L666",
+"mode": "pause",
+"gap": 0.164,
+"pause": 0.164
+},
+"L666": {
+"next": "L667",
+"mode": "pause",
+"gap": 0.23,
+"pause": 0.23
+},
+"L667": {
+"next": "L668",
+"mode": "pause",
+"gap": 0.256,
+"pause": 0.256
+},
+"L668": {
+"next": "L669",
+"mode": "pause",
+"gap": 0.297,
+"pause": 0.297
+},
+"L669": {
+"next": "L670",
+"mode": "pause",
+"gap": 0.253,
+"pause": 0.253
+},
+"L670": {
+"next": "L671",
+"mode": "pause",
+"gap": 0.324,
+"pause": 0.324
+},
+"L683": {
+"next": "L684",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L684": {
+"next": "L685",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.32
+},
+"L689": {
+"next": "L690",
+"mode": "pause",
+"gap": 0.326,
+"pause": 0.326
+},
+"L690": {
+"next": "L691",
+"mode": "pause",
+"gap": 0.312,
+"pause": 0.312
+},
+"L691": {
+"next": "L692",
+"mode": "pause",
+"gap": 0.168,
+"pause": 0.168
+},
+"L692": {
+"next": "L693",
+"mode": "flow",
+"gap": -0.02
+},
+"L693": {
+"next": "L694",
+"mode": "pause",
+"gap": 0.149,
+"pause": 0.149
+},
+"L696": {
+"next": "L697",
+"mode": "pause",
+"gap": 0.34,
+"pause": 0.34
+},
+"L697": {
+"next": "L698",
+"mode": "pause",
+"gap": 0.176,
+"pause": 0.176
+},
+"L698": {
+"next": "L699",
+"mode": "pause",
+"gap": 0.316,
+"pause": 0.316
+},
+"L699": {
+"next": "L700",
+"mode": "pause",
+"gap": 0.277,
+"pause": 0.277
+},
+"L700": {
+"next": "L701",
+"mode": "pause",
+"gap": 0.317,
+"pause": 0.317
+},
+"L701": {
+"next": "L702",
+"mode": "pause",
+"gap": 0.323,
+"pause": 0.323
+},
+"L702": {
+"next": "L703",
+"mode": "pause",
+"gap": 0.278,
+"pause": 0.278
+},
+"L703": {
+"next": "L704",
+"mode": "pause",
+"gap": 0.254,
+"pause": 0.254
+},
+"L704": {
+"next": "L705",
+"mode": "pause",
+"gap": 0.319,
+"pause": 0.319
+},
+"L769": {
+"next": "L770",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L770": {
+"next": "L771",
+"mode": "pause",
+"gap": 0.261,
+"pause": 0.261
+},
+"L771": {
+"next": "L772",
+"mode": "pause",
+"gap": 0.226,
+"pause": 0.226
+},
+"L772": {
+"next": "L773",
+"mode": "pause",
+"gap": 0.267,
+"pause": 0.267
+},
+"L773": {
+"next": "L774",
+"mode": "flow",
+"gap": -0.02
+},
+"L774": {
+"next": "L775",
+"mode": "pause",
+"gap": 0.263,
+"pause": 0.263
+},
+"L775": {
+"next": "L776",
+"mode": "pause",
+"gap": 0.223,
+"pause": 0.223
+},
+"L776": {
+"next": "L777",
+"mode": "pause",
+"gap": 0.219,
+"pause": 0.219
+},
+"L777": {
+"next": "L778",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.254
+},
+"L778": {
+"next": "L779",
+"mode": "pause",
+"gap": 0.23,
+"pause": 0.23
+},
+"L779": {
+"next": "L780",
+"mode": "pause",
+"gap": 0.241,
+"pause": 0.241
+},
+"L780": {
+"next": "L781",
+"mode": "pause",
+"gap": 0.216,
+"pause": 0.216
+},
+"L781": {
+"next": "L782",
+"mode": "flow",
+"gap": -0.02
+},
+"L784": {
+"next": "L785",
+"mode": "pause",
+"gap": 0.248,
+"pause": 0.248
+},
+"L785": {
+"next": "L786",
+"mode": "pause",
+"gap": 0.183,
+"pause": 0.183
+},
+"L453": {
+"next": "L454",
+"mode": "flow",
+"gap": -0.02
+},
+"L522": {
+"next": "L523",
+"mode": "pause",
+"gap": 0.26,
+"pause": 0.26
+},
+"L635": {
+"next": "L636",
+"mode": "pause",
+"gap": 0.331,
+"pause": 0.331
+},
+"L636": {
+"next": "L637",
+"mode": "pause",
+"gap": 0.357,
+"pause": 0.357
+},
+"L637": {
+"next": "L638",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.202
+},
+"L657": {
+"next": "L658",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.641
+},
+"L686": {
+"next": "L687",
+"mode": "pause",
+"gap": 0.234,
+"pause": 0.234
+},
+"L687": {
+"next": "L688",
+"mode": "pause",
+"gap": 0.425,
+"pause": 0.425
+},
+"L712": {
+"next": "L713",
+"mode": "pause",
+"gap": 0.389,
+"pause": 0.389
+},
+"L713": {
+"next": "L714",
+"mode": "pause",
+"gap": 0.38,
+"pause": 0.38
+},
+"L714": {
+"next": "L715",
+"mode": "pause",
+"gap": 0.181,
+"pause": 0.181
+},
+"L715": {
+"next": "L716",
+"mode": "pause",
+"gap": 0.307,
+"pause": 0.307
+},
+"L716": {
+"next": "L717",
+"mode": "pause",
+"gap": 0.122,
+"pause": 0.122
+},
+"L717": {
+"next": "L718",
+"mode": "pause",
+"gap": 0.445,
+"pause": 0.445
+},
+"L718": {
+"next": "L719",
+"mode": "pause",
+"gap": 0.219,
+"pause": 0.219
+},
+"L719": {
+"next": "L720",
+"mode": "pause",
+"gap": 0.415,
+"pause": 0.415
+},
+"L720": {
+"next": "L721",
+"mode": "pause",
+"gap": 0.216,
+"pause": 0.216
+},
+"L723": {
+"next": "L724",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.368
+},
+"L724": {
+"next": "L725",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L725": {
+"next": "L726",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L726": {
+"next": "L727",
+"mode": "pause",
+"gap": 0.361,
+"pause": 0.361
+},
+"L729": {
+"next": "L730",
+"mode": "pause",
+"gap": 0.125,
+"pause": 0.125
+},
+"L730": {
+"next": "L731",
+"mode": "pause",
+"gap": 0.202,
+"pause": 0.202
+},
+"L731": {
+"next": "L732",
+"mode": "pause",
+"gap": 0.145,
+"pause": 0.145
+},
+"L732": {
+"next": "L733",
+"mode": "pause",
+"gap": 0.182,
+"pause": 0.182
+},
+"L733": {
+"next": "L734",
+"mode": "pause",
+"gap": 0.403,
+"pause": 0.403
+},
+"L734": {
+"next": "L735",
+"mode": "pause",
+"gap": 0.183,
+"pause": 0.183
+},
+"L737": {
+"next": "L738",
+"mode": "pause",
+"gap": 0.4,
+"pause": 0.4
+},
+"L738": {
+"next": "L739",
+"mode": "pause",
+"gap": 0.36,
+"pause": 0.36
+},
+"L739": {
+"next": "L740",
+"mode": "pause",
+"gap": 0.21,
+"pause": 0.21
+},
+"L742": {
+"next": "L743",
+"mode": "flow",
+"gap": -0.02
+},
+"L743": {
+"next": "L744",
+"mode": "pause",
+"gap": 0.377,
+"pause": 0.377
+},
+"L744": {
+"next": "L745",
+"mode": "pause",
+"gap": 0.398,
+"pause": 0.398
+},
+"L745": {
+"next": "L746",
+"mode": "pause",
+"gap": 0.203,
+"pause": 0.203
+},
+"L746": {
+"next": "L747",
+"mode": "pause",
+"gap": 0.309,
+"pause": 0.309
+},
+"L747": {
+"next": "L748",
+"mode": "pause",
+"gap": 0.284,
+"pause": 0.284
+},
+"L748": {
+"next": "L749",
+"mode": "pause",
+"gap": 0.325,
+"pause": 0.325
+},
+"L752": {
+"next": "L753",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L755": {
+"next": "L756",
+"mode": "pause",
+"gap": 0.265,
+"pause": 0.265
+},
+"L756": {
+"next": "L757",
+"mode": "pause",
+"gap": 0.287,
+"pause": 0.287
+},
+"L757": {
+"next": "L758",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.53
+},
+"L341": {
+"next": "L342",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.507
+},
+"L344": {
+"next": "L345",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.621
+},
+"L345": {
+"next": "L346",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.559
+},
+"L011": {
+"next": "L012",
+"mode": "pause",
+"gap": 0.349,
+"pause": 0.349
+},
+"L012": {
+"next": "L013",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.605
+},
+"L013": {
+"next": "L014",
+"mode": "pause",
+"gap": 0.346,
+"pause": 0.346
+},
+"L014": {
+"next": "L015",
+"mode": "pause",
+"gap": 0.432,
+"pause": 0.432
+},
+"L017": {
+"next": "L018",
+"mode": "pause",
+"gap": 0.291,
+"pause": 0.291
+},
+"L018": {
+"next": "L019",
+"mode": "pause",
+"gap": 0.352,
+"pause": 0.352
+},
+"L038": {
+"next": "L039",
+"mode": "pause",
+"gap": 0.395,
+"pause": 0.395
+},
+"L077": {
+"next": "L078",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L078": {
+"next": "L079",
+"mode": "pause",
+"gap": 0.386,
+"pause": 0.386
+},
+"L127": {
+"next": "L128",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.482
+},
+"L135": {
+"next": "L136",
+"mode": "pause",
+"gap": 0.384,
+"pause": 0.384
+},
+"L136": {
+"next": "L137",
+"mode": "pause",
+"gap": 0.364,
+"pause": 0.364
+},
+"L137": {
+"next": "L138",
+"mode": "pause",
+"gap": 0.405,
+"pause": 0.405
+},
+"L138": {
+"next": "L139",
+"mode": "pause",
+"gap": 0.345,
+"pause": 0.345
+},
+"L139": {
+"next": "L140",
+"mode": "pause",
+"gap": 0.386,
+"pause": 0.386
+},
+"L142": {
+"next": "L143",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.621
+},
+"L143": {
+"next": "L144",
+"mode": "pause",
+"gap": 0.342,
+"pause": 0.342
+},
+"L146": {
+"next": "L147",
+"mode": "pause",
+"gap": 0.423,
+"pause": 0.423
+},
+"L149": {
+"next": "L150",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.484
+},
+"L150": {
+"next": "L151",
+"mode": "pause",
+"gap": 0.365,
+"pause": 0.365
+},
+"L151": {
+"next": "L152",
+"mode": "pause",
+"gap": 0.39,
+"pause": 0.39
+},
+"L152": {
+"next": "L153",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.471
+},
+"L155": {
+"next": "L156",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L156": {
+"next": "L157",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.621
+},
+"L157": {
+"next": "L158",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.523
+},
+"L158": {
+"next": "L159",
+"mode": "pause",
+"gap": 0.343,
+"pause": 0.343
+},
+"L161": {
+"next": "L162",
+"mode": "pause",
+"gap": 0.241,
+"pause": 0.241
+},
+"L164": {
+"next": "L165",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.494
+},
+"L165": {
+"next": "L166",
+"mode": "pause",
+"gap": 0.165,
+"pause": 0.165
+},
+"L172": {
+"next": "L173",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.479
+},
+"L173": {
+"next": "L174",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.685
+},
+"L177": {
+"next": "L178",
+"mode": "pause",
+"gap": 0.442,
+"pause": 0.442
+},
+"L181": {
+"next": "L182",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.495
+},
+"L186": {
+"next": "L187",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L241": {
+"next": "L242",
+"mode": "pause",
+"gap": 0.285,
+"pause": 0.285
+},
+"L242": {
+"next": "L243",
+"mode": "pause",
+"gap": 0.406,
+"pause": 0.406
+},
+"L243": {
+"next": "L244",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.487
+},
+"L244": {
+"next": "L245",
+"mode": "pause",
+"gap": 0.384,
+"pause": 0.384
+},
+"L245": {
+"next": "L246",
+"mode": "pause",
+"gap": 0.255,
+"pause": 0.255
+},
+"L260": {
+"next": "L261",
+"mode": "pause",
+"gap": 0.292,
+"pause": 0.292
+},
+"L465": {
+"next": "L466",
+"mode": "pause",
+"gap": 0.377,
+"pause": 0.377
+},
+"L553": {
+"next": "L554",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L578": {
+"next": "L579",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.339
+},
+"L579": {
+"next": "L580",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.481
+},
+"L580": {
+"next": "L581",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.3
+},
+"L750": {
+"next": "L751",
+"mode": "pause",
+"gap": 0.433,
+"pause": 0.433
+},
+"L441": {
+"next": "L442",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.476
+},
+"L442": {
+"next": "L443",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.547
+},
+"L512": {
+"next": "L513",
+"mode": "pause",
+"gap": 0.385,
+"pause": 0.385
+},
+"L513": {
+"next": "L514",
+"mode": "pause",
+"gap": 0.406,
+"pause": 0.406
+},
+"L576": {
+"next": "L577",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.542
+},
+"L603": {
+"next": "L604",
+"mode": "pause",
+"gap": 0.374,
+"pause": 0.374
+},
+"L604": {
+"next": "L605",
+"mode": "pause",
+"gap": 0.39,
+"pause": 0.39
+},
+"L291": {
+"next": "L292",
+"mode": "pause",
+"gap": 0.421,
+"pause": 0.421
+},
+"L292": {
+"next": "L293",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.518
+},
+"L293": {
+"next": "L294",
+"mode": "pause",
+"gap": 0.315,
+"pause": 0.315
+},
+"L294": {
+"next": "L295",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.502
+},
+"L317": {
+"next": "L318",
+"mode": "pause",
+"gap": 0.28,
+"pause": 0.28
+},
+"L323": {
+"next": "L324",
+"mode": "pause",
+"gap": 0.324,
+"pause": 0.324
+},
+"L324": {
+"next": "L325",
+"mode": "pause",
+"gap": 0.41,
+"pause": 0.41
+},
+"L378": {
+"next": "L379",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.483
+},
+"L379": {
+"next": "L380",
+"mode": "pause",
+"gap": 0.31,
+"pause": 0.31
+},
+"L382": {
+"next": "L383",
+"mode": "pause",
+"gap": 0.266,
+"pause": 0.266
+},
+"L034": {
+"next": "L035",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.584
+},
+"L035": {
+"next": "L036",
+"mode": "pause",
+"gap": 0.431,
+"pause": 0.431
+},
+"L036": {
+"next": "L037",
+"mode": "pause",
+"gap": 0.296,
+"pause": 0.296
+},
+"L040": {
+"next": "L041",
+"mode": "pause",
+"gap": 0.294,
+"pause": 0.294
+},
+"L043": {
+"next": "L044",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.286
+},
+"L044": {
+"next": "L045",
+"mode": "pause",
+"gap": 0.277,
+"pause": 0.277
+},
+"L045": {
+"next": "L046",
+"mode": "pause",
+"gap": 0.263,
+"pause": 0.263
+},
+"L046": {
+"next": "L047",
+"mode": "pause",
+"gap": 0.374,
+"pause": 0.374
+},
+"L047": {
+"next": "L048",
+"mode": "pause",
+"gap": 0.325,
+"pause": 0.325
+},
+"L048": {
+"next": "L049",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.561
+},
+"L049": {
+"next": "L050",
+"mode": "pause",
+"gap": 0.363,
+"pause": 0.363
+},
+"L052": {
+"next": "L053",
+"mode": "pause",
+"gap": 0.38,
+"pause": 0.38
+},
+"L055": {
+"next": "L056",
+"mode": "pause",
+"gap": 0.393,
+"pause": 0.393
+},
+"L056": {
+"next": "L057",
+"mode": "pause",
+"gap": 0.259,
+"pause": 0.259
+},
+"L057": {
+"next": "L058",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L060": {
+"next": "L061",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.587
+},
+"L061": {
+"next": "L062",
+"mode": "pause",
+"gap": 0.342,
+"pause": 0.342
+},
+"L251": {
+"next": "L252",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.294
+},
+"L255": {
+"next": "L256",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.465
+},
+"L467": {
+"next": "L468",
+"mode": "pause",
+"gap": 0.408,
+"pause": 0.408
+},
+"L468": {
+"next": "L469",
+"mode": "pause",
+"gap": 0.354,
+"pause": 0.354
+},
+"L469": {
+"next": "L470",
+"mode": "pause",
+"gap": 0.405,
+"pause": 0.405
+},
+"L470": {
+"next": "L471",
+"mode": "pause",
+"gap": 0.315,
+"pause": 0.315
+},
+"L538": {
+"next": "L539",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L767": {
+"next": "L768",
+"mode": "pause",
+"gap": 0.431,
+"pause": 0.431
+},
+"L224": {
+"next": "L225",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.524
+},
+"L405": {
+"next": "L406",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.702
+},
+"L406": {
+"next": "L407",
+"mode": "pause",
+"gap": 0.389,
+"pause": 0.389
+},
+"L407": {
+"next": "L408",
+"mode": "pause",
+"gap": 0.236,
+"pause": 0.236
+},
+"L488": {
+"next": "L489",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.273
+},
+"L428": {
+"next": "L429",
+"mode": "pause",
+"gap": 0.246,
+"pause": 0.246
+},
+"L429": {
+"next": "L430",
+"mode": "pause",
+"gap": 0.401,
+"pause": 0.401
+},
+"L430": {
+"next": "L431",
+"mode": "pause",
+"gap": 0.242,
+"pause": 0.242
+},
+"L515": {
+"next": "L516",
+"mode": "pause",
+"gap": 0.325,
+"pause": 0.325
+},
+"L516": {
+"next": "L517",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.2
+},
+"L561": {
+"next": "L562",
+"mode": "pause",
+"gap": 0.407,
+"pause": 0.407
+},
+"L562": {
+"next": "L563",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.602
+},
+"L606": {
+"next": "L607",
+"mode": "pause",
+"gap": 0.294,
+"pause": 0.294
+},
+"L332": {
+"next": "L333",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.301
+},
+"L333": {
+"next": "L334",
+"mode": "pause",
+"gap": 0.228,
+"pause": 0.228
+},
+"L334": {
+"next": "L335",
+"mode": "pause",
+"gap": 0.284,
+"pause": 0.284
+},
+"L335": {
+"next": "L336",
+"mode": "pause",
+"gap": 0.28,
+"pause": 0.28
+},
+"L271": {
+"next": "L272",
+"mode": "pause",
+"gap": 0.322,
+"pause": 0.322
+},
+"L274": {
+"next": "L275",
+"mode": "pause",
+"gap": 0.312,
+"pause": 0.312
+},
+"L275": {
+"next": "L276",
+"mode": "pause",
+"gap": 0.393,
+"pause": 0.393
+},
+"L276": {
+"next": "L277",
+"mode": "pause",
+"gap": 0.31,
+"pause": 0.31
+},
+"L277": {
+"next": "L278",
+"mode": "pause",
+"gap": 0.412,
+"pause": 0.412
+},
+"L278": {
+"next": "L279",
+"mode": "pause",
+"gap": 0.448,
+"pause": 0.448
+},
+"L284": {
+"next": "L285",
+"mode": "pause",
+"gap": 0.338,
+"pause": 0.338
+},
+"L285": {
+"next": "L286",
+"mode": "pause",
+"gap": 0.194,
+"pause": 0.194
+},
+"L288": {
+"next": "L289",
+"mode": "pause",
+"gap": 0.296,
+"pause": 0.296
+},
+"L496": {
+"next": "L497",
+"mode": "pause",
+"gap": 0.279,
+"pause": 0.279
+},
+"L112": {
+"next": "L113",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.473
+},
+"L435": {
+"next": "L436",
+"mode": "pause",
+"gap": 0.411,
+"pause": 0.411
+},
+"L436": {
+"next": "L437",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.513
+},
+"L508": {
+"next": "L509",
+"mode": "pause",
+"gap": 0.409,
+"pause": 0.409
+},
+"L509": {
+"next": "L510",
+"mode": "pause",
+"gap": 0.384,
+"pause": 0.384
+},
+"L510": {
+"next": "L511",
+"mode": "pause",
+"gap": 0.26,
+"pause": 0.26
+},
+"L527": {
+"next": "L528",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.312
+},
+"L528": {
+"next": "L529",
+"mode": "pause",
+"gap": 0.443,
+"pause": 0.443
+},
+"L529": {
+"next": "L530",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.509
+},
+"L530": {
+"next": "L531",
+"mode": "pause",
+"gap": 0.32,
+"pause": 0.32
+},
+"L531": {
+"next": "L532",
+"mode": "pause",
+"gap": 0.291,
+"pause": 0.291
+},
+"L532": {
+"next": "L533",
+"mode": "pause",
+"gap": 0.271,
+"pause": 0.271
+},
+"L533": {
+"next": "L534",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.528
+},
+"L534": {
+"next": "L535",
+"mode": "pause",
+"gap": 0.259,
+"pause": 0.259
+},
+"L535": {
+"next": "L536",
+"mode": "pause",
+"gap": 0.239,
+"pause": 0.239
+},
+"L541": {
+"next": "L542",
+"mode": "pause",
+"gap": 0.371,
+"pause": 0.371
+},
+"L542": {
+"next": "L543",
+"mode": "pause",
+"gap": 0.211,
+"pause": 0.211
+},
+"L549": {
+"next": "L550",
+"mode": "pause",
+"gap": 0.272,
+"pause": 0.272
+},
+"L550": {
+"next": "L551",
+"mode": "pause",
+"gap": 0.148,
+"pause": 0.148
+},
+"L556": {
+"next": "L557",
+"mode": "pause",
+"gap": 0.244,
+"pause": 0.244
+},
+"L557": {
+"next": "L558",
+"mode": "pause",
+"gap": 0.274,
+"pause": 0.274
+},
+"L558": {
+"next": "L559",
+"mode": "pause",
+"gap": 0.284,
+"pause": 0.284
+},
+"L559": {
+"next": "L560",
+"mode": "pause",
+"gap": 0.305,
+"pause": 0.305
+},
+"L564": {
+"next": "L565",
+"mode": "pause",
+"gap": 0.406,
+"pause": 0.406
+},
+"L565": {
+"next": "L566",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.192
+},
+"L566": {
+"next": "L567",
+"mode": "pause",
+"gap": 0.387,
+"pause": 0.387
+},
+"L567": {
+"next": "L568",
+"mode": "flow",
+"gap": -0.02
+},
+"L570": {
+"next": "L571",
+"mode": "pause",
+"gap": 0.248,
+"pause": 0.248
+},
+"L571": {
+"next": "L572",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L572": {
+"next": "L573",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L573": {
+"next": "L574",
+"mode": "pause",
+"gap": 0.222,
+"pause": 0.222
+},
+"L574": {
+"next": "L575",
+"mode": "pause",
+"gap": 0.305,
+"pause": 0.305
+},
+"L583": {
+"next": "L584",
+"mode": "pause",
+"gap": 0.149,
+"pause": 0.149
+},
+"L584": {
+"next": "L585",
+"mode": "pause",
+"gap": 0.311,
+"pause": 0.311
+},
+"L585": {
+"next": "L586",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.202
+},
+"L600": {
+"next": "L601",
+"mode": "pause",
+"gap": 0.276,
+"pause": 0.276
+},
+"L601": {
+"next": "L602",
+"mode": "pause",
+"gap": 0.348,
+"pause": 0.348
+},
+"L207": {
+"next": "L208",
+"mode": "pause",
+"gap": 0.402,
+"pause": 0.402
+},
+"L210": {
+"next": "L211",
+"mode": "pause",
+"gap": 0.325,
+"pause": 0.325
+},
+"L385": {
+"next": "L386",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.541
+},
+"L386": {
+"next": "L387",
+"mode": "pause",
+"gap": 0.432,
+"pause": 0.432
+},
+"L387": {
+"next": "L388",
+"mode": "pause",
+"gap": 0.42,
+"pause": 0.42
+},
+"L388": {
+"next": "L389",
+"mode": "flow",
+"gap": -0.02
+},
+"L391": {
+"next": "L392",
+"mode": "pause",
+"gap": 0.348,
+"pause": 0.348
+},
+"L394": {
+"next": "L395",
+"mode": "pause",
+"gap": 0.406,
+"pause": 0.406
+},
+"L418": {
+"next": "L419",
+"mode": "pause",
+"gap": 0.322,
+"pause": 0.322
+},
+"L419": {
+"next": "L420",
+"mode": "pause",
+"gap": 0.404,
+"pause": 0.404
+},
+"L420": {
+"next": "L421",
+"mode": "pause",
+"gap": 0.43,
+"pause": 0.43
+},
+"L421": {
+"next": "L422",
+"mode": "pause",
+"gap": 0.352,
+"pause": 0.352
+},
+"L397": {
+"next": "L398",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.591
+},
+"L398": {
+"next": "L399",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.276
+},
+"L399": {
+"next": "L400",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.622
+},
+"L400": {
+"next": "L401",
+"mode": "pause",
+"gap": 0.382,
+"pause": 0.382
+},
+"L401": {
+"next": "L402",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.468
+},
+"L402": {
+"next": "L403",
+"mode": "pause",
+"gap": 0.268,
+"pause": 0.268
+},
+"L474": {
+"next": "L475",
+"mode": "pause",
+"gap": 0.405,
+"pause": 0.405
+},
+"L475": {
+"next": "L476",
+"mode": "pause",
+"gap": 0.145,
+"pause": 0.145
+},
+"L414": {
+"next": "L415",
+"mode": "pause",
+"gap": 0.345,
+"pause": 0.345
+},
+"L415": {
+"next": "L416",
+"mode": "pause",
+"gap": 0.316,
+"pause": 0.316
+},
+"L485": {
+"next": "L486",
+"mode": "pause",
+"gap": 0.24,
+"pause": 0.24
+},
+"L222": {
+"next": "L223",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.183
+},
+"L451": {
+"next": "L452",
+"mode": "pause",
+"gap": 0.326,
+"pause": 0.326
+},
+"L455": {
+"next": "L456",
+"mode": "pause",
+"gap": 0.242,
+"pause": 0.242
+},
+"L518": {
+"next": "L519",
+"mode": "pause",
+"gap": 0.4,
+"pause": 0.4
+},
+"L519": {
+"next": "L520",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.221
+},
+"L520": {
+"next": "L521",
+"mode": "pause",
+"gap": 0.211,
+"pause": 0.211
+},
+"L621": {
+"next": "L622",
+"mode": "pause",
+"gap": 0.379,
+"pause": 0.379
+},
+"L627": {
+"next": "L628",
+"mode": "pause",
+"gap": 0.367,
+"pause": 0.367
+},
+"L628": {
+"next": "L629",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.275
+},
+"L629": {
+"next": "L630",
+"mode": "pause",
+"gap": 0.378,
+"pause": 0.378
+},
+"L630": {
+"next": "L631",
+"mode": "pause",
+"gap": 0.279,
+"pause": 0.279
+},
+"L642": {
+"next": "L643",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L643": {
+"next": "L644",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.45
+},
+"L655": {
+"next": "L656",
+"mode": "pause",
+"gap": 0.387,
+"pause": 0.387
+},
+"L675": {
+"next": "L676",
+"mode": "pause",
+"gap": 0.209,
+"pause": 0.209
+},
+"L706": {
+"next": "L707",
+"mode": "pause",
+"gap": 0.3,
+"pause": 0.3
+},
+"L762": {
+"next": "L763",
+"mode": "pause",
+"gap": 0.41,
+"pause": 0.41
+},
+"L069": {
+"next": "L070",
+"mode": "pause",
+"gap": 0.17,
+"pause": 0.385
+},
+"L072": {
+"next": "L073",
+"mode": "pause",
+"gap": 0.311,
+"pause": 0.311
+},
+"L073": {
+"next": "L074",
+"mode": "pause",
+"gap": 0.357,
+"pause": 0.357
+},
+"L084": {
+"next": "L085",
+"mode": "pause",
+"gap": 0.244,
+"pause": 0.244
+},
+"L230": {
+"next": "L231",
+"mode": "pause",
+"gap": 0.282,
+"pause": 0.282
+},
+"L231": {
+"next": "L232",
+"mode": "pause",
+"gap": 0.252,
+"pause": 0.252
+},
+"L545": {
+"next": "L546",
+"mode": "pause",
+"gap": 0.35,
+"pause": 0.35
+},
+"L546": {
+"next": "L547",
+"mode": "pause",
+"gap": 0.45,
+"pause": 0.515
+},
+"L547": {
+"next": "L548",
+"mode": "pause",
+"gap": 0.33,
+"pause": 0.33
+},
+"L360": {
+"next": "L361",
+"mode": "pause",
+"gap": 0.383,
+"pause": 0.383
+},
+"L445": {
+"next": "L446",
+"mode": "pause",
+"gap": 0.398,
+"pause": 0.398
+}
+}

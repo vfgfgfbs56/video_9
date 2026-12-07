@@ -1,0 +1,4 @@
+out/*.mp4 # skip the unfinished renders
+node_modules/
+out/*.mp4
+node_modules/
