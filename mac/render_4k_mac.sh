@@ -23,6 +23,10 @@ disk_gb() { df -g "$OUT" | awk 'NR==2 {print $4}'; }
 echo "[mac] memoria libre: $(free_mb) MB, disco libre: $(disk_gb) GB, workers: $WORKERS"
 [ "$(disk_gb)" -lt 12 ] && { echo "[mac] menos de 12 GB libres en el disco — libera espacio primero"; exit 1; }
 
+# make sure the engine has the patched files (ffmpeg pipe fix etc.)
+for f in render.mjs panda.mjs panda3d.mjs; do cmp -s "$HERE/engine/$f" "$ENG/$f" || { cp "$ENG/$f" "$ENG/$f.bak_$(date +%s)" 2>/dev/null; cp "$HERE/engine/$f" "$ENG/$f"; echo "[mac] actualizado engine/$f"; }; done
+# remove half-finished pieces from an earlier run (they restart from zero)
+rm -f "$CH"/*.tmp.mp4
 cd "$ENG"
 node render.mjs "$PRJ/disneyland.mjs" --timeline --quiet-lint --no-voice-qa > "$OUT/timeline_log.txt" 2>&1 || { echo "[mac] timeline falló, ver $OUT/timeline_log.txt"; exit 1; }
 N=$(python3 -c "import json;print(json.load(open('$OUT/timeline.json'))['frames'])")

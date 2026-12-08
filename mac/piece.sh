@@ -9,6 +9,7 @@ sleep $(( (a / STEP) % 3 * 20 ))          # stagger the start of workers
 while [ "$(free_mb)" -lt 3500 ]; do sleep 15; done
 for try in 1 2 3; do
   nice -n 10 node "$ENG/render.mjs" "$PRJ/disneyland.mjs" --worker 0 --range $a:$b --seg $f.tmp.mp4 > $CH/log_$a.txt 2>&1 \
+    && ! grep -q "Truncating" $CH/log_$a.txt \
     && mv $f.tmp.mp4 $f && echo ok > $f.ok && echo "[pieza] $a-$b lista $(date +%T)  (libre $(free_mb) MB)" && exit 0
   echo "[pieza] $a-$b FALLÓ intento $try"; rm -f $f.tmp.mp4; sleep 30
 done

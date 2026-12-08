@@ -666,7 +666,7 @@ if (flag('sheet')) {
 
 function encodeRange(f0, f1, file) {
   return new Promise((res, rej) => {
-    const ff = spawn(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', '-',
+    const ff = spawn(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(FPS), '-i', 'pipe:0',
       '-c:v', 'libx264', '-preset', preview || sample ? 'veryfast' : (process.env.PANDA_PRESET || 'faster'), '-crf', preview ? '24' : sample ? '21' : '16', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-g', '60', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', file], { stdio: ['pipe', 'inherit', 'inherit'] });
     ff.on('error', rej); ff.on('close', c => (c === 0 ? res() : rej(new Error('ffmpeg exit ' + c))));
     let f = f0;
