@@ -1,0 +1,11 @@
+{
+  "name": "panda-explainer-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-driven flat-vector explainer renderer (Skia canvas -> ffmpeg mp4) with a bipedal panda host",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "ffmpeg-static": "^5.2.0"
+  }
+}

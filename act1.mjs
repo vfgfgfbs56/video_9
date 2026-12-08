@@ -1,7 +1,8 @@
 // ACT 1 — the hook (a giant ship on the Pacific throws an anchor, it hooks the castle and the whole park slides into the sea
 // like a tablecloth), the rules (194 suspects, 5 clues, the tiny popcorn bucket, the opening clock) and the crime scene: the
 // empty lot, the note, the burnt toothpick and the witness — the park's night-shift cat. L001–L062.
-import { HK } from './heist.mjs';
+import { HK, SS } from './heist.mjs';
+const CART_SEAT = { dx: -70, dy: -78, s: 0.6 };
 import * as R3 from './picsreal.mjs';
 export default (K, X) => {
   const { W, A, S, P, E, mapScene, setScene, beatScene, chip, C, Title, robe, popBucket } = X;
@@ -26,31 +27,46 @@ export default (K, X) => {
   // 0:00 — Disneyland at night; the ship on the horizon throws an anchor; it hooks the castle; the park slides into the sea.
   // 0:00 — Disneyland at night, full of people and rides, fireworks; a giant lasso flies from the ship on the Pacific, drops
   // around the castle keep, cinches, and rips the castle out with its roots; it flies to the ship; a crater is left; panic.
+  // 0:00–3:00 the park in full swing (rides, fireworks, crowd) while a giant container ship sails in behind it; a lasso flies from
+  // its crane and closes around the castle; two seconds of strain (the castle shudders, heaves, cracks run, dust, screams);
+  // the castle tears out with its root ball, flies to the ship and slams onto the deck (camera jolt, the hull dips); it sails away.
   hook.push(beatScene({ set: S.park({ time: 'night', mode: 'heist' }), dur: HK.end, allowHold: HK.end, enter: 'cut', clock: false, _freeCam: true, camStyle: 'free', snow: false,
-    cam: [{ t: 0, x: 960, y: 500, zoom: 1.12 }, { t: HK.land, x: 960, y: 480, zoom: 1.08, ease: 'inOut' }, { t: HK.rip, x: 960, y: 500, zoom: 1.1, ease: 'inOut' }, { t: HK.fly1, x: 820, y: 480, zoom: 1.04, ease: 'inOut' }, { t: HK.end, x: 840, y: 490, zoom: 1.05, ease: 'inOut' }],
-    shake: [{ t: HK.tug, amp: 8, dur: 0.6 }, { t: HK.rip, amp: 16, dur: 0.7 }, { t: HK.fly1, amp: 5, dur: 0.3 }],
-    sfx: [{ t: 0.02, kind: 'crackle', gain: -4 }, { t: 0.1, kind: 'pop_big', gain: -6 }, { t: 0.45, kind: 'crackle', gain: -8 }, { t: 0.85, kind: 'pop', gain: -8 }, { t: 1.15, kind: 'crackle', gain: -10 },
-      { t: 0.05, kind: 'honk', gain: -6 }, { t: HK.lasso0 - 0.05, kind: 'swoosh_big', gain: 0 }, { t: HK.lasso0 + 0.35, kind: 'swish', gain: -4 }, { t: HK.lasso0 + 0.65, kind: 'swish', gain: -4 },
-      { t: HK.land, kind: 'cloth', gain: 2 }, { t: HK.land + 0.05, kind: 'swish_soft', gain: -2 }, { t: HK.cinch + 0.15, kind: 'stomp', gain: 2 }, { t: HK.land + 0.2, kind: 'emote_question', gain: -6 },
-      { t: HK.tug, kind: 'rumble', gain: 4 }, { t: HK.tug + 0.1, kind: 'ice_crack', gain: 2 }, { t: HK.rip, kind: 'exp', gain: 2 }, { t: HK.rip + 0.02, kind: 'thunder', gain: -2 }, { t: HK.rip + 0.1, kind: 'emote_alert', gain: -2 },
-      { t: HK.rip + 0.3, kind: 'angry', gain: -4 }, { t: HK.rip + 0.45, kind: 'splash', gain: -8 }, { t: HK.fly0, kind: 'swoosh_big', gain: 2 }, { t: HK.fly1, kind: 'thud', gain: 2 }, { t: HK.fly1 + 0.05, kind: 'clink', gain: -2 },
-      { t: HK.fly1 + 0.3, kind: 'honk', gain: -2 }] }));
+    cam: [{ t: 0, x: 960, y: 520, zoom: 1.06 }, { t: HK.shipIn, x: 900, y: 505, zoom: 1.04, ease: 'inOut' }, { t: HK.cinch, x: 960, y: 500, zoom: 1.08, ease: 'inOut' }, { t: HK.tug + 0.4, x: 960, y: 520, zoom: 1.24, ease: 'inOut' },
+      { t: HK.rip, x: 960, y: 520, zoom: 1.26 }, { t: HK.fly0 + 0.4, x: 820, y: 470, zoom: 1.04, ease: 'inOut' }, { t: HK.end, x: 740, y: 450, zoom: 1.0, ease: 'inOut' }],
+    shake: [{ t: HK.tug, amp: 3, dur: 2.0 }, { t: HK.rip, amp: 16, dur: 0.7 }],
+    sfx: [{ t: 0.02, kind: 'firework', gain: -6 }, { t: 0.1, kind: 'cheer', gain: -10, dur: 2.6 }, { t: 0.45, kind: 'firework', gain: -8 }, { t: 0.85, kind: 'firework', gain: -8 }, { t: 1.5, kind: 'firework', gain: -9 },
+      { t: 1.9, kind: 'firework', gain: -9 }, { t: 2.6, kind: 'firework', gain: -9 }, { t: 0.6, kind: 'honk', gain: -2, dur: 2.4 },
+      { t: HK.lasso0 - 0.05, kind: 'swoosh_big', gain: 0 }, { t: HK.lasso0 + 0.35, kind: 'swish', gain: -4 }, { t: HK.land, kind: 'cloth', gain: 2 }, { t: HK.land + 0.2, kind: 'gasp', gain: -4 },
+      { t: HK.cinch + 0.1, kind: 'stomp', gain: 2 }, { t: HK.tug, kind: 'rumble', gain: 4, dur: 2.2 }, { t: HK.tug + 0.05, kind: 'ice_crack', gain: 0, dur: 2.0 }, { t: HK.tug + 0.3, kind: 'creak', gain: -2, dur: 1.8 },
+      { t: HK.tug + 0.35, kind: 'scream', gain: -2, dur: 2.2 }, { t: HK.tug + 1.2, kind: 'ice_crack', gain: 0, dur: 0.9 },
+      { t: HK.rip, kind: 'exp', gain: 2 }, { t: HK.rip + 0.02, kind: 'crash', gain: -2 }, { t: HK.rip + 0.15, kind: 'scream', gain: 0, dur: 1.6 }, { t: HK.fly0, kind: 'swoosh_big', gain: 2 },
+      { t: HK.end - 0.4, kind: 'swish', gain: -2 }] }));
+  // the ship, close: the castle drops out of the sky onto the deck (camera jolt, the hull dips, spray), then it sails away
+  hook.push(beatScene({ set: S.shipShot({}), dur: SS.end, allowHold: SS.end, enter: 'cut', clock: false, _freeCam: true, camStyle: 'free', snow: false,
+    cam: [{ t: 0, x: 960, y: 520, zoom: 1.0 }, { t: SS.hit, x: 960, y: 540, zoom: 1.04, ease: 'in' }, { t: SS.sail0, x: 980, y: 540, zoom: 1.06, ease: 'inOut' }, { t: SS.end, x: 1040, y: 540, zoom: 1.05, ease: 'inOut' }],
+    shake: [{ t: SS.hit, amp: 22, dur: 0.8 }],
+    sfx: [{ t: 0.05, kind: 'swoosh_big', gain: 2 }, { t: SS.hit, kind: 'crash', gain: 4 }, { t: SS.hit + 0.02, kind: 'thud', gain: 4 }, { t: SS.hit + 0.1, kind: 'wave', gain: 0 }, { t: SS.hit + 0.35, kind: 'creak', gain: -4, dur: 1.2 },
+      { t: SS.sail0 - 0.2, kind: 'honk', gain: 0, dur: 2.2 }, { t: SS.sail0 + 0.5, kind: 'wave', gain: -6 }, { t: SS.end - 1.2, kind: 'angry', gain: -8 }] }));
   // the hole: a close look at the crater, people at its edge (shocked, angry, filming), water from a broken pipe, sparks
-  hook.push(beatScene({ set: S.park({ time: 'night', mode: 'crater' }), dur: 2.1, allowHold: 2.1, enter: 'cut', clock: false, _freeCam: true, camStyle: 'free', snow: false,
-    cam: [{ t: 0, x: 960, y: 540, zoom: 1.08 }, { t: 2.1, x: 960, y: 560, zoom: 1.0, ease: 'out' }],
+  hook.push(beatScene({ set: S.park({ time: 'night', mode: 'crater' }), dur: 2.6, allowHold: 2.6, enter: 'dissolve', clock: false, _freeCam: true, camStyle: 'free', snow: false,
+    cam: [{ t: 0, x: 960, y: 540, zoom: 1.08 }, { t: 2.6, x: 960, y: 560, zoom: 1.0, ease: 'out' }],
     sfx: [{ t: 0.02, kind: 'angry', gain: -2 }, { t: 0.1, kind: 'splash', gain: -6 }, { t: 0.3, kind: 'emote_anger', gain: -4 }, { t: 0.6, kind: 'emote_question', gain: -6 }, { t: 0.9, kind: 'buzz', gain: -12 }, { t: 1.3, kind: 'angry', gain: -6 }] }));
-  // "Se acabó la función." — the rest of the park slides away after the castle like a tablecloth; the crowd stays at the crater's edge
-  hook.push(setScene({ from: 'L001', to: 'L001', set: S.park({ time: 'night', mode: 'after', slide0: 0.25, slide1: 1.8 }), enter: 'cut', capStart: 0.15, clock: false, snow: false,
-    shake: [{ t: 0.3, amp: 8, dur: 1.2 }],
-    sfx: [{ t: 0.25, kind: 'slide_down', gain: 2 }, { t: 0.3, kind: 'rumble', gain: 2 }, { t: 0.6, kind: 'swoosh_big', gain: -2 }, { t: 1.4, kind: 'drop', gain: -2 }, { t: 'end-0.4', kind: 'swish_soft', gain: -10 }] }));
+  // "Se acabó la función." — the whole park is still there, only the castle is missing: a smoking crater; something blows up
+  // inside it, the crowd screams, the ferris wheel rocks and creaks
+  hook.push(setScene({ from: 'L001', to: 'L001', set: S.park({ time: 'night', mode: 'holed', wheel: 'wobble', explode: [0.9] }), enter: 'dissolve', capStart: 0.15, clock: false, snow: false,
+    shake: [{ t: 0.9, amp: 6, dur: 0.5 }],
+    sfx: [{ t: 0.9, kind: 'exp', gain: 0 }, { t: 1.0, kind: 'scream', gain: -4, dur: 1.4 }, { t: 0.3, kind: 'creak', gain: -6, dur: 1.6 }] }));
   // the USA runs out in a bathrobe with popcorn; Demi skids in on a golf cart
-  hook.push(setScene({ from: 'L002', to: 'L003', set: S.lot({ time: 'night' }), enter: 'cut', capStart: 0.1, clock: false, snow: false,
+  hook.push(setScene({ from: 'L002', to: 'L003', set: S.lot({ time: 'night', crowd: true, wheel: { fall: 4.3 }, explode: [0.75] }), enter: 'dissolve', capStart: 0.1, clock: false, snow: false,
     balls: { USA: [1560, 900, 120] }, expr: { USA: 'shock' }, props: { USA: robe }, ballIn: { USA: 'slideR' }, ballAt: { USA: 0 },
     shake: [{ t: 'c0+0.1', amp: 10 }],
-    sfx: [{ t: 'c0', kind: 'angry', gain: -2 }, { t: 'c0+0.3', kind: 'pop_soft', gain: 0 }, { t: 'c1-1.0', kind: 'swoosh_big', gain: -6 }, { t: 'c1-0.3', kind: 'brake', gain: 0 }, { t: 'c1-0.1', kind: 'slide_up', gain: 0 }],
+    sfx: [{ t: 0.75, kind: 'exp', gain: -2 }, { t: 0.85, kind: 'scream', gain: -6, dur: 1.4 }, { t: 2.6, kind: 'creak', gain: -4, dur: 1.6 }, { t: 5.65, kind: 'crash', gain: -2 }, { t: 5.75, kind: 'scream', gain: -8, dur: 1.2 }, { t: 'c0', kind: 'angry', gain: -2 }, { t: 'c0+0.3', kind: 'pop_soft', gain: 0 }, { t: 'c1-1.0', kind: 'swoosh_big', gain: -6 }, { t: 'c1-0.3', kind: 'brake', gain: 0 }, { t: 'c1-0.1', kind: 'slide_up', gain: 0 }],
     els: () => [PopBurst({ at: 'c0+0.3', x0: 1660, y0: 820 }),
+      // Demi drives in, seated behind the wheel: cart body, then Demi on the seat, then the near side panel, wheel and windshield over him
       P.GolfCart({ x: -300, y: 960, z: 9, at: 'c1-1.1', lights: true, skidAt: 'c1-0.2', moves: [{ t: 'c1-1.1', dur: 0.9, x: 760, ease: 'out' }] }),
-      K.panda({ x: 470, y: 950, s: 0.85, facing: 1, pose: 'magnify', expr: 'determined', at: 'c1-0.1', in: 'pop', z: 12, acts: [{ t: 'c1+0.3', emote: '!' }] })] }));
+      K.panda({ x: -300 + CART_SEAT.dx, y: 960 + CART_SEAT.dy, s: CART_SEAT.s, facing: 1, pose: 'sit', noChair: true, expr: 'determined', at: 'c1-1.1', in: 'none', z: 10,
+        moves: [{ t: 'c1-1.1', dur: 0.9, x: 760 + CART_SEAT.dx, ease: 'out' }], acts: [{ t: 'c1+0.1', pose: 'sitPoint', emote: '!' }, { t: 'c1+1.2', pose: 'sitTalk' }] }),
+      P.GolfCart({ x: -300, y: 960, z: 11, at: 'c1-1.1', part: 'front', moves: [{ t: 'c1-1.1', dur: 0.9, x: 760, ease: 'out' }] })] }));
   // 194 suspects, five clues; the last one standing is the thief
   hook.push(mapScene({ from: 'L004', to: 'L007', clock: false, sub: 'CINCO PISTAS',
     events: [{ t: 'c0', suspect: W.states().filter(c => c !== 'USA'), until: 'c3' }, { t: 0, spotlight: ['USA'], until: 'c0' }],
@@ -61,19 +77,19 @@ export default (K, X) => {
     els: () => [K.banner3d({ y: 205, size: 70, text: '194 SOSPECHOSOS', at: 'c0+0.15', hold: 1.25, color: C.red }), K.banner3d({ y: 205, size: 70, text: '5 PISTAS', at: 'c0+1.75', hold: 1.3, color: '#2647c8' }),
       K.banner3d({ y: 205, size: 64, text: 'EL ÚLTIMO = EL LADRÓN', at: 'c1+0.1', hold: 1.6, color: '#1c2236' })] }));
   // the tiny popcorn bucket: count them
-  hook.push(setScene({ from: 'L008', to: 'L010', set: S.lot({ time: 'night' }), clock: false, snow: false,
+  hook.push(setScene({ from: 'L008', to: 'L010', set: S.lot({ time: 'night', crowd: true }), clock: false, snow: false,
     demi: { pose: 'present', expr: 'happy', acts: [{ t: 'c1', pose: 'pointDown', expr: 'smug', emote: '!' }, { t: 'c2', pose: 'wave', expr: 'happy' }] }, demiAll: true,
     sfx: [{ t: 'c0+0.2', kind: 'slide_up', gain: -4 }, { t: 'c1', kind: 'pop_soft', gain: 0 }],
-    els: () => [P.GolfCart({ x: 1180, y: 960, z: 9, at: 0, in: 'none' }), P.Popcorn({ x: 1330, y: 962, s: 1.1, z: 8, at: 'c0', roll: 900, in: 'none' }),
+    els: () => [P.GolfCart({ x: 1180, y: 960, z: 9, at: 0, in: 'none' }),
       chip('¿CUÁNTOS CUBOS?', 1250, 330, { at: 'c1+0.2', size: 50 }), K.tag({ text: 'ESCONDIDO', x: 1450, y: 640, to: [-110, 260], at: 'c1+0.4' }),
       chip('CUÉNTALOS', 1250, 450, { at: 'c2', size: 44, color: C.red })] }));
   // the opening clock: 36 hours, nobody at the gate yet
-  hook.push(setScene({ from: 'L011', to: 'L012', set: S.lot({ time: 'night' }), clock: false, snow: false,
+  hook.push(setScene({ from: 'L011', to: 'L012', set: S.lot({ time: 'night', crowd: true, explode: [1.3] }), clock: false, snow: false,
     balls: { USA: [1000, 900, 130] }, expr: { USA: 'cry' }, props: { USA: robe }, ballIn: { USA: 'pop' },
-    sfx: [{ t: 'c0+0.3', kind: 'tick', gain: 0 }, { t: 'c0+0.9', kind: 'tick', gain: -2 }],
+    sfx: [{ t: 'c0+0.3', kind: 'tick', gain: 0 }, { t: 'c0+0.9', kind: 'tick', gain: -2 }, { t: 1.3, kind: 'exp', gain: -8 }],
     els: () => [A.Countdown({ v: 36, head: 'EL PARQUE ABRE', in: 'slideD', at: 'c0+0.2', x: 1500, y: 300, s: 1.5 }), P.Visitors({ v: 0, in: 'slideD', at: 'c0+0.7', x: 1500, y: 470, s: 1.2 }),
       K.tag({ text: '¡SIN PARQUE!', x: 640, y: 420, to: [180, 300], at: 'c1' })] }));
-  hook.push(beatScene({ set: S.park({ time: 'night', mode: 'gone' }), clock: false, sfx: [{ t: 0.15, kind: 'punch', gain: 2 }, { t: 1.2, kind: 'stamp', gain: 2 }], shake: [{ t: 0.15, amp: 10 }], snow: false,
+  hook.push(beatScene({ set: S.park({ time: 'night', mode: 'holed', wheel: 'fallen' }), clock: false, sfx: [{ t: 0.15, kind: 'punch', gain: 2 }, { t: 1.2, kind: 'stamp', gain: 2 }], shake: [{ t: 0.15, amp: 10 }], snow: false,
     els: () => [Title({ at: 0.15, y: 360 }), A.Stamp({ text: 'CASO ABIERTO', x: 1260, y: 660, size: 70, at: 1.2, rot: -0.1, color: C.red })] }));
   ch.push({ title: 'GANCHO', scenes: hook });
 

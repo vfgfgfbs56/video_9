@@ -145,5 +145,7 @@ let CC = null;
 /** draw the 3D cart with its contact point at (0, 0), ~380 px long; o.flip mirrors it */
 export function cart3d(ctx, t, o = {}) { const S = 2, W = 560 * S, Hh = 420 * S; if (!CC) CC = createCanvas(W, Hh); const g = CC.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, Hh);
   const cam = M.camera({ ...CART_CAM, f: CART_CAM.f * S / 2, cx: W / 2, cy: Hh * 0.55 }); const env = { ...(o.night ? { ...M.ENV.night, sky: [0.42, 0.45, 0.62], sunCol: [0.55, 0.6, 0.85] } : M.ENV.day), fogMax: 0 };
-  M.render(g, cam, cartModel(o.spin ?? 0), { env, shadowBlur: 3 }); const P = cam.proj([0.02, 0, 0]);
-  ctx.save(); if (o.flip) ctx.scale(-1, 1); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, 2, 210, 16, 0, 0, TAU); ctx.fill(); ctx.drawImage(CC, -P[0] / S, -P[1] / S, W / S, Hh / S); ctx.restore(); }
+  let CF = cartModel(o.spin ?? 0); if (o.part === 'front') CF = CF.filter(f => { const n = f.p.length; let x = 0, y = 0, z = 0; for (const q of f.p) { x += q[0]; y += q[1]; z += q[2]; } x /= n; y /= n; z /= n;
+    return y < -0.58 || (y < -0.5 && z > 0.9 && z < 2.0) || (x > 0.2 && x < 0.75 && z > 0.6 && z < 1.99); });
+  M.render(g, cam, CF, { env, shadowBlur: o.part === 'front' ? 0 : 3 }); const P = cam.proj([0.02, 0, 0]);
+  ctx.save(); if (o.flip) ctx.scale(-1, 1); if (o.part !== 'front') { ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(0, 2, 210, 16, 0, 0, TAU); ctx.fill(); } ctx.drawImage(CC, -P[0] / S, -P[1] / S, W / S, Hh / S); ctx.restore(); }

@@ -16,7 +16,7 @@ export default (K, X) => {
   p1.push(setScene({ from: 'L063', to: 'L068', set: S.lot({ time: 'day' }), ...ON,
     demi: { pose: 'explain', expr: 'determined', acts: [{ t: 'c1', pose: 'pointUp', expr: 'smug', emote: '!' }, { t: 'c3', pose: 'think', expr: 'thinking' }, { t: 'c5', pose: 'present', expr: 'determined' }] }, demiAll: true,
     sfx: [{ t: 'c1', kind: 'pop', gain: -2 }, { t: 'c3', kind: 'pop', gain: -2 }],
-    els: () => [P.Pic('', { x: 1100, y: 420, w: 520, h: 340, label: 'UN BARCO', labelColor: '#1e2450', at: 'c1', until: 'c2.end', out: 'pop', pic: shipPic }),
+    els: () => [P.Pic('shipDay', { x: 1100, y: 420, w: 520, h: 340, label: 'UN BARCO', labelColor: '#1e2450', at: 'c1', until: 'c2.end', out: 'pop' }),
       chip('NECESITA UN PUERTO', 1100, 300, { at: 'c3', until: 'c4.end', size: 50, color: '#2a6ad8' }),
       summaryCard('PISTA 1', 'SU PAÍS TIENE COSTA EN EL MAR', { at: 'c5', x: 1100 })] }));
   { const F = 'L069', T = 'L085';
@@ -86,7 +86,7 @@ export default (K, X) => {
     sfx: [{ t: 'c6', kind: 'paper', gain: 0 }, { t: 'c8', kind: 'bombo', gain: -2 }],
     els: () => [chip('EL ARCHIVO', 960, 130, { at: 0.2, until: 'c2', size: 40, color: '#6a4a1a' }), chip('EL LUGAR MÁS FELIZ', 1000, 300, { at: 'c3', until: 'c4.end', size: 44, color: '#2a9a4a' }),
       P.Pic('crowd55', { x: 980, y: 400, w: 600, h: 380, label: 'EL DÍA QUE ABRIÓ', labelColor: '#6a4a1a', at: 'c6', until: 'c9.end', out: 'pop' }),
-      K.headline({ text: 'DOMINGO NEGRO', x: 980, y: 680, size: 76, color: '#1c2236', at: 'c8', until: 'c9.end', in: 'slam', rot: -0.03 })] }));
+      K.headline({ text: 'DOMINGO NEGRO', x: 980, y: 680, size: 76, color: '#ffd23f', at: 'c8', until: 'c9.end', in: 'slam', rot: -0.03 })] }));
   g1.push(setScene({ from: 'L135', to: 'L160', set: S.library({}), ...G,
     balls: { USA: [1600, 900, 110] }, expr: { USA: 'nervous' },
     demi: { pose: 'think', expr: 'thinking', acts: [{ t: 'c6', pose: 'headScratch', expr: 'surprised', emote: '?' }, { t: 'c13', pose: 'think', expr: 'thinking' }, { t: 'c19', pose: 'explain', expr: 'suspicious' }] },

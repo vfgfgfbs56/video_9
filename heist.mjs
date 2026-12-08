@@ -5,13 +5,28 @@
 import * as M from './m3d.mjs';
 import * as MD from './models3d.mjs';
 import * as D from './dl3d.mjs';
+import * as SH from './ship3d.mjs';
 const { face, box, cbox, cyl, lathe, sphere, ellipsoid, rng, TAU } = M;
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const lerp = (a, b, u) => a + (b - a) * u;
 const sm = u => { u = clamp(u); return u * u * (3 - 2 * u); };
 
 /** hook timeline (seconds, scene-local) */
-export const HK = { lasso0: 0.6, land: 1.5, cinch: 1.85, tug: 2.1, rip: 2.7, fly0: 3.25, fly1: 4.6, end: 5.1 };
+export const HK = { shipIn: 2.8, lasso0: 3.0, land: 3.8, cinch: 4.15, tug: 4.35, rip: 6.35, fly0: 6.8, fly1: 8.6, sail0: 9.2, end: 7.95 };
+/** the ship close-up (scene-local): the castle drops in, lands at hit, the ship leaves at sail0 */
+export const SS = { hit: 0.95, sail0: 1.9, end: 5.0 };
+/** the old short timing (act 6 flashback, the cat's memory) keeps the old ship parked far away */
+export const HK_OLD = { lasso0: 0.6, land: 1.5, cinch: 1.85, tug: 2.1, rip: 2.7, fly0: 3.25, fly1: 4.6, end: 5.1 };
+/** the new mega ship: where it is at time t (world x, y, heave, roll) — it sails in, waits, dips when the castle lands, leaves */
+export const MEGA = { y: 486, x0: -360, x1: -112 };
+export function megaAt(t, T = HK) { if (T.shipIn === undefined) return { x: MEGA.x1, y: MEGA.y, heave: 0, roll: 0, v: 0 };
+  let x, v; if (t < T.shipIn) { const u = clamp(t / T.shipIn); x = lerp(MEGA.x0, MEGA.x1, 1 - Math.pow(1 - u, 2.2)); v = (MEGA.x1 - MEGA.x0) * 2.2 * Math.pow(1 - u, 1.2) / T.shipIn; }
+  else if (t < T.sail0) { x = MEGA.x1; v = 0; } else { const u = t - T.sail0; x = MEGA.x1 + 34 * u * u; v = 68 * u; }
+  const hit = t - T.fly1; const heave = hit > 0 ? -2.2 * Math.exp(-hit * 1.6) * Math.cos(hit * 5.5) : 0; const roll = hit > 0 ? 0.018 * Math.exp(-hit * 1.3) * Math.sin(hit * 4.2) : 0;
+  return { x, y: MEGA.y + (t > T.sail0 ? 9 * (t - T.sail0) ** 2 : 0), heave: heave + Math.sin(t * 0.9) * 0.25, roll: roll + Math.sin(t * 0.7) * 0.004, v }; }
+export function megaShip(t, T = HK, o = {}) { const m = megaAt(t, T); return { ...SH.shipFaces(m.x, m.y, { night: o.night ?? true, heave: m.heave, roll: m.roll }), m }; }
+/** the deck point where the castle's base sits once landed (world) */
+export function megaDeck(t, T = HK) { const m = megaAt(t, T); const b = SH.bayCenter(); return [m.x + b[0], m.y + b[1], SH.SHIP3.D + 4 + m.heave]; }
 export const CASTLE = [0, 175], CS = 1.4;
 export const HOOK_CAM = { pos: [0, -2, 7.5], pitch: -0.02, f: 1500, cx: 960, cy: 560 };
 export const CRATER_CAM = { pos: [6, 136, 10.5], pitch: -0.2, yaw: -0.05, f: 1400, cx: 960, cy: 520 };
@@ -19,7 +34,7 @@ export const CRATER_CAM = { pos: [6, 136, 10.5], pitch: -0.2, yaw: -0.05, f: 140
 // ------------------------------------------------------------------ the giant ship (scaled freighter)
 export const SHIP = { x: -230, y: 720, len: 260, s: 1.7 };
 export function bigShip(o = {}) { const { x, y, len, s } = { ...SHIP, ...o }; return M.scale(D.ship(x, y, { len }), s, [x, y, 0]); }
-export function craneTip(o = {}) { const { x, y, len, s } = { ...SHIP, ...o }; const p = D.shipCraneTip(x, y, { len }); return [x + (p[0] - x) * s, y, p[2] * s]; }
+export function craneTip(o = {}) { if (o.T?.shipIn !== undefined) return megaShip(o.t ?? 0, o.T).craneTip; const { x, y, len, s } = { ...SHIP, ...o }; const p = D.shipCraneTip(x, y, { len }); return [x + (p[0] - x) * s, y, p[2] * s]; }
 export const deckZ = (o = {}) => 18 * (o.s ?? SHIP.s);
 
 // ------------------------------------------------------------------ rides (faces + glows + rider sprites), animated by t
@@ -64,9 +79,46 @@ function coasterTrain(cx, cy, t, out) { const C = u => { const a = u * TAU; retu
   const u0 = (t * 0.07) % 1; for (let k = 0; k < 5; k++) { const u = (u0 - k * 0.014 + 1) % 1, p = C(u), q = C(u + 0.004); const d = M.norm(M.sub(q, p));
     out.F.push(...MD.beam(M.add(p, [0, 0, 0.5]), M.add(M.add(p, M.mul(d, 2.2)), [0, 0, 0.5]), 1.5, 1.0, k ? '#e04848' : '#f0b830', { gloss: 0.7 })); out.R.push([p[0] + d[0] * 1.1, p[1] + d[1] * 1.1, p[2] + 1.0, 0.5, 30 + k, 'cheer']); } }
 /** all rides: { F faces, G glows [x,y,z,r,col,a], R riders [x,y,z,s,seed,kind], L lights } */
+export const FERRIS = { x: -58, y: 205, z: 22, R: 18 };
+/** the ferris wheel alone; o.phi = how far it has fallen over to the left (rad, about its feet), o.spin = false to stop it */
+export function ferrisWheel(t, N, o = {}) { const out = { F: [], G: [], R: [], L: [] }; ferris(FERRIS.x, FERRIS.y, FERRIS.z, FERRIS.R, o.spin === false ? (o.spinT ?? 0) : t, N && o.lit !== false, out);
+  const phi = o.phi ?? 0; if (!phi) return out; const piv = [FERRIS.x, FERRIS.y - 3, 0];
+  const R3p = p => { const v = M.sub(p, piv), c = Math.cos(phi), s_ = Math.sin(phi); return M.add(piv, [v[0], v[1] * c - v[2] * s_, v[1] * s_ + v[2] * c]); };   // topples about the x axis, toward the viewer (-y)
+  out.F = M.mapPts(out.F, R3p); out.G = out.G.map(([x, y, z, ...r]) => [...R3p([x, y, z]), ...r]); out.R = out.R.map(([x, y, z, ...r]) => [...R3p([x, y, z]), ...r]); return out; }
+/** the wheel's fall angle: 'wobble' (rocking, creaking), { fall: t0 } (rocks, then topples left with a bounce), 'fallen' */
+export function wheelPhi(t, w) { if (!w || w === 'up') return 0; if (w === 'fallen') return 1.5;
+  if (w === 'wobble') return 0.035 * Math.sin(t * 2.1) * (0.6 + 0.4 * Math.sin(t * 0.7));
+  const t0 = w.fall; if (t < t0) return 0.04 * Math.sin(t * 2.4) * clamp((t - (t0 - 2.5)) / 2.5 + 0.3);
+  const u = (t - t0) / 1.35; if (u < 1) return 1.5 * u * u; const b = t - t0 - 1.35; return 1.5 - 0.09 * Math.exp(-b * 4) * Math.abs(Math.sin(b * 9)); }
+export const wheelHit = w => (w && w.fall !== undefined ? w.fall + 1.35 : null);
 export function rides(t, N, o = {}) { const out = { F: [], G: [], R: [], L: [] };
-  ferris(-58, 205, 22, 18, t, N, out); carousel(44, 128, t, N, out); dropTower(96, 205, t, N, out); swings(-40, 138, t, N, out); coasterTrain(-72, 230, t, out);
+  if (!o.noFerris) { const fw = ferrisWheel(t, N, { phi: o.phi }); out.F.push(...fw.F); out.G.push(...fw.G); out.R.push(...fw.R); }
+  const tt = o.frozen !== undefined ? o.frozen : t; carousel(44, 128, tt, N && o.lit !== false, out); dropTower(96, 205, tt, N && o.lit !== false, out); swings(-40, 138, tt, N && o.lit !== false, out); coasterTrain(-72, 230, tt, out);
   return out; }
+
+// ------------------------------------------------------------------ explosions out of the crater (screen space, light-weight)
+/** a fireball + black smoke column + embers rising from world point P, starting at t0 (s, scene-local) */
+export function explosion(ctx, cam, P, t0, t, o = {}) { const u = t - t0; if (u < 0 || u > (o.life ?? 4.5)) return; const C = cam.proj(P); if (C[2] < 1) return; const k = cam.F / C[2] * (o.s ?? 1), r = rng(o.seed ?? 3);
+  ctx.save();
+  // smoke column: dark puffs rising and spreading, drawn first
+  ctx.filter = `blur(${Math.max(2, k * 1.2)}px)`;
+  for (let i = 0; i < 26; i++) { const a = i / 26, ui = u - a * 0.9; if (ui < 0) continue; const life = o.life ?? 4.5; const rise = (8 + r() * 6) * ui * k * 1.4, x = C[0] + (r() - 0.5) * 10 * k + Math.sin(ui * 1.3 + i) * 3 * k, y = C[1] - rise - 4 * k;
+    const rad = (3 + ui * 4.5 + r() * 3) * k; const al = 0.5 * Math.min(1, ui * 3) * Math.max(0, 1 - ui / (life - a * 0.9));
+    ctx.fillStyle = `rgba(${28 + i % 3 * 10},${26 + i % 3 * 8},${30 + i % 3 * 8},${al})`; ctx.beginPath(); ctx.arc(x, y, rad, 0, TAU); ctx.fill(); }
+  ctx.filter = 'none'; ctx.globalCompositeOperation = 'lighter';
+  // the fireball: fast expansion, white-yellow core to orange, fading in 0.8 s
+  if (u < 1.0) { const e = 1 - Math.pow(1 - Math.min(1, u / 0.35), 2), R = (5 + 13 * e) * k, a = Math.max(0, 1 - u / 1.0);
+    for (const [ox, oy, s_] of [[0, 0, 1], [-0.5, -0.6, 0.7], [0.6, -0.4, 0.65], [0.1, -1.1, 0.6]]) { const x = C[0] + ox * R * 0.7, y = C[1] - R * 0.6 + oy * R * 0.7 - u * 6 * k; const g = ctx.createRadialGradient(x, y, 0, x, y, R * s_);
+      g.addColorStop(0, `rgba(255,250,220,${a})`); g.addColorStop(0.35, `rgba(255,190,70,${a * 0.85})`); g.addColorStop(0.75, `rgba(230,80,20,${a * 0.5})`); g.addColorStop(1, 'rgba(120,20,0,0)'); ctx.fillStyle = g; ctx.fillRect(x - R, y - R, R * 2, R * 2); } }
+  // the flash lighting the surroundings
+  if (u < 0.5) { const R = 60 * k, a = 0.35 * (1 - u / 0.5); const g = ctx.createRadialGradient(C[0], C[1], 0, C[0], C[1], R); g.addColorStop(0, `rgba(255,190,110,${a})`); g.addColorStop(1, 'rgba(255,160,80,0)'); ctx.fillStyle = g; ctx.fillRect(C[0] - R, C[1] - R, R * 2, R * 2); }
+  // embers: arcs of bright sparks
+  for (let i = 0; i < 40; i++) { const vx = (r() - 0.5) * 28, vy = -(14 + r() * 24), uu = u - r() * 0.15; if (uu < 0 || uu > 2.2) continue; const x = C[0] + vx * uu * k * 0.5, y = C[1] + (vy * uu + 9 * uu * uu) * k * 0.5 - 4 * k;
+    const a = Math.max(0, 1 - uu / 2.2); ctx.fillStyle = `rgba(255,${170 + Math.floor(r() * 70)},90,${a})`; ctx.beginPath(); ctx.arc(x, y, Math.max(0.8, 0.35 * k), 0, TAU); ctx.fill(); }
+  ctx.restore(); }
+/** a low glow of fire still burning inside the crater */
+export function craterFire(ctx, cam, P, t, a = 1) { const C = cam.proj(P); if (C[2] < 1) return; const k = cam.F / C[2]; ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  const fl = 0.75 + 0.25 * Math.sin(t * 13) * Math.sin(t * 7.7); const R = 22 * k; const g = ctx.createRadialGradient(C[0], C[1], 0, C[0], C[1], R); g.addColorStop(0, `rgba(255,150,60,${0.45 * fl * a})`); g.addColorStop(1, 'rgba(255,90,20,0)'); ctx.fillStyle = g; ctx.fillRect(C[0] - R, C[1] - R, 2 * R, 2 * R); ctx.restore(); }
 
 // ------------------------------------------------------------------ people (painted sprites)
 const SHIRTS = ['#e04848', '#2f6fd0', '#f0b830', '#3aa86a', '#f2f2f2', '#7a4ac8', '#f07a30', '#1e2a44', '#e86aa0', '#30b0c8', '#c8c0a8', '#8a2a3a'];
@@ -200,14 +252,18 @@ export function riderSprites(R, t, o = {}) { return R.map(([x, y, z, s, seed, ki
 const rot = (p, axis, a, o) => { const k = M.norm(axis), c = Math.cos(a), s = Math.sin(a), v = M.sub(p, o); const kv = M.cross(k, v), kd = M.dot(k, v);
   return M.add(o, M.add(M.add(M.mul(v, c), M.mul(kv, s)), M.mul(k, kd * (1 - c)))); };
 /** where the castle is at time t: { d: translation, axis, a: tilt, piv } */
-export function castleXf(t, T = HK, o = {}) { const tip = craneTip(o.ship), base = [CASTLE[0], CASTLE[1], 0];
-  const pull = M.norm([tip[0] - base[0], tip[1] - base[1], 0]), axis = M.cross([0, 0, 1], pull); const deck = [SHIP.x + 30 * SHIP.s, SHIP.y, deckZ() + 8.5];
+export function castleXf(t, T = HK, o = {}) { const mega = T.shipIn !== undefined; const tip = mega ? craneTip({ T, t: Math.min(t, T.fly0) }) : craneTip(o.ship), base = [CASTLE[0], CASTLE[1], 0];
+  const pull = M.norm([tip[0] - base[0], tip[1] - base[1], 0]), axis = M.cross([0, 0, 1], pull);
+  const deckAt = tt => mega ? megaDeck(tt, T) : [SHIP.x + 30 * SHIP.s, SHIP.y, deckZ() + 8.5];
   if (t < T.tug) return { d: [0, 0, 0], axis, a: 0, piv: base, lift: 0 };
-  if (t < T.rip) { const u = (t - T.tug) / (T.rip - T.tug); return { d: [Math.sin(t * 55) * 0.25 * u, 0, Math.abs(Math.sin(t * 40)) * 0.25 * u], axis, a: Math.sin(t * 30) * 0.008 * u, piv: base, lift: 0 }; }
-  if (t < T.fly0) { const u = sm((t - T.rip) / (T.fly0 - T.rip)); return { d: [Math.sin(t * 50) * 0.3 * (1 - u), 0, 9 * u], axis, a: 0.16 * u, piv: base, lift: u }; }
-  const v = clamp((t - T.fly0) / (T.fly1 - T.fly0)), e = sm(v); const p0 = [0, 0, 9]; const p1 = M.sub(deck, base);
-  if (v < 1) return { d: [lerp(p0[0], p1[0], e), lerp(p0[1], p1[1], e), lerp(p0[2], p1[2], e) + Math.sin(v * Math.PI) * 85], axis, a: 0.16 + 0.35 * Math.sin(v * Math.PI) - 0.16 * e, piv: base, lift: 1 };
-  const b = Math.max(0, 1 - (t - T.fly1) / 0.6); return { d: [p1[0], p1[1], p1[2] + Math.abs(Math.sin((t - T.fly1) * 12)) * 2.5 * b], axis, a: Math.sin((t - T.fly1) * 10) * 0.04 * b, piv: base, lift: 1 }; }
+  if (t < T.rip) { const u = (t - T.tug) / (T.rip - T.tug);
+    // the strain: the castle shudders harder and harder, heaves up a little and drops back (it is still rooted), leans toward the ship
+    const heave = mega ? Math.max(0, Math.sin(u * Math.PI * 3.2 - 0.4)) * 0.9 * u + u * u * 1.4 : 0;
+    return { d: [Math.sin(t * 55) * 0.3 * u + pull[0] * u * u * 1.2, pull[1] * u * u * 1.2, Math.abs(Math.sin(t * 40)) * 0.3 * u + heave], axis, a: Math.sin(t * 30) * 0.01 * u + (mega ? 0.05 * u * u : 0), piv: base, lift: mega ? u * 0.25 : 0 }; }
+  if (t < T.fly0) { const u = sm((t - T.rip) / (T.fly0 - T.rip)); return { d: [Math.sin(t * 50) * 0.3 * (1 - u), 0, 2 + 10 * u], axis, a: 0.05 + 0.14 * u, piv: base, lift: 1 }; }
+  const v = clamp((t - T.fly0) / (T.fly1 - T.fly0)), e = sm(v); const p0 = [0, 0, 12]; const p1 = M.sub(deckAt(T.fly1), base);
+  if (v < 1) return { d: [lerp(p0[0], p1[0], e), lerp(p0[1], p1[1], e), lerp(p0[2], p1[2], e) + Math.sin(v * Math.PI) * (mega ? 38 : 85)], axis, a: 0.19 + 0.35 * Math.sin(v * Math.PI) - 0.19 * e, piv: base, lift: 1 };
+  const dk = M.sub(deckAt(t), base); const b = Math.max(0, 1 - (t - T.fly1) / 0.6); return { d: [dk[0], dk[1], dk[2] + Math.abs(Math.sin((t - T.fly1) * 12)) * 2.5 * b], axis, a: Math.sin((t - T.fly1) * 10) * 0.04 * b, piv: base, lift: 1 }; }
 export const xfPoint = (p, X) => M.add(rot(p, X.axis, X.a, X.piv), X.d);
 export const xfFaces = (F, X) => (X.a === 0 && !X.d[0] && !X.d[1] && !X.d[2]) ? F : M.mapPts(F, p => xfPoint(p, X));
 
@@ -248,7 +304,7 @@ export function crater(o = {}) { const [cx, cy] = CASTLE, k = o.k ?? 1, r = rng(
 
 /** the lasso rope as faces: ring around the keep + the line to the ship's crane */
 export function lasso(t, T = HK, o = {}) { if (t < T.lasso0) return { F: [], honda: null };
-  const tip = craneTip(o.ship), X = castleXf(t, T, o), F = [], cols = ['#e2c48a', '#b8925a']; const RM = i => ({ emit: i % 2 ? 0.62 : 0.78, noShadow: true });
+  const tip = T.shipIn !== undefined ? craneTip({ T, t }) : craneTip(o.ship), X = castleXf(t, T, o), F = [], cols = ['#e2c48a', '#b8925a']; const RM = i => ({ emit: i % 2 ? 0.62 : 0.78, noShadow: true });
   let ring = [], honda;
   const tgt = [CASTLE[0], CASTLE[1] - 1, 36];
   if (t < T.land) { const v = (t - T.lasso0) / (T.land - T.lasso0), e = 1 - Math.pow(1 - v, 1.6); const c = [lerp(tip[0], tgt[0], e), lerp(tip[1], tgt[1], e), lerp(tip[2], tgt[2], e) + Math.sin(v * Math.PI) * 70];
@@ -278,7 +334,8 @@ export function fireworks(ctx, cam, t, bursts) { ctx.save(); ctx.globalComposite
       ctx.fillStyle = `rgba(255,250,235,${a * tw})`; ctx.beginPath(); ctx.arc(x, y, Math.max(1.2, 2.6 * a), 0, TAU); ctx.fill(); } }
   ctx.restore(); }
 export const BURSTS = [{ t: -0.35, P: [-30, 230, 70], col: '#ff5a8a', seed: 1 }, { t: 0.05, P: [35, 250, 82], col: '#ffd23f', seed: 2, R: 26 }, { t: 0.4, P: [5, 210, 60], col: '#5ac8ff', seed: 3 },
-  { t: 0.8, P: [-55, 260, 88], col: '#a8ff7a', seed: 4 }, { t: 1.1, P: [60, 220, 66], col: '#ff8a3a', seed: 5 }, { t: 1.45, P: [-10, 270, 95], col: '#e07aff', seed: 6, R: 28 }];
+  { t: 0.8, P: [-55, 260, 88], col: '#a8ff7a', seed: 4 }, { t: 1.1, P: [60, 220, 66], col: '#ff8a3a', seed: 5 }, { t: 1.45, P: [-10, 270, 95], col: '#e07aff', seed: 6, R: 28 },
+  { t: 1.85, P: [40, 240, 78], col: '#ffd23f', seed: 7 }, { t: 2.2, P: [-40, 250, 70], col: '#5ac8ff', seed: 8, R: 24 }, { t: 2.55, P: [15, 280, 100], col: '#ff5a8a', seed: 9, R: 30 }, { t: 2.9, P: [-60, 230, 64], col: '#ffffff', seed: 10 }];
 /** cracks spreading from the castle base before the rip (screen space, along the ground) */
 export function cracks(ctx, cam, u, dy = 0) { if (u <= 0) return; const r = rng(8); ctx.save(); ctx.strokeStyle = 'rgba(20,12,8,0.85)'; ctx.lineCap = 'round';
   for (let i = 0; i < 16; i++) { const a = r() * TAU; let p = [CASTLE[0] + Math.cos(a) * 25, CASTLE[1] + dy + Math.sin(a) * 18, 0.07]; const L = (8 + r() * 26) * u; ctx.lineWidth = 2.6; ctx.beginPath(); let S = cam.proj(p); ctx.moveTo(S[0], S[1]);

@@ -144,9 +144,15 @@ export default (K, X) => {
   fn.push(beatScene({ _map: true, set: W.map({ relief: false, depth: 7, outline: 2.4 }), dur: 2.4, enter: 'dip', clockV: 0, clockVals: [{ t: 0, v: 1, label: 'FALTAN 10 MIN' }], visV: 31000, cam: [{ t: 0, ...W.fit(['DNK', 'USA', 'BRA'], 0.05) }],
     sfx: [{ t: 0.1, kind: 'swoosh_big', gain: 2 }, { t: 0.2, kind: 'tick', gain: -2 }, { t: 0.8, kind: 'tick', gain: -2 }, { t: 1.4, kind: 'tick', gain: -2 }],
     els: () => [route(0.05, 2.2, true)] }));
-  fn.push(beatScene({ set: S.park({ time: 'night', mode: 'return', back0: 0.2, backDur: 1.6 }), dur: 3.2, allowHold: 3.2, clockV: 0, clockVals: [{ t: 0, v: 1, label: 'FALTAN 10 MIN' }, { t: 2.0, v: 0 }], visV: 31000, visVals: [{ t: 2.2, v: 32500 }], snow: false,
-    shake: [{ t: 1.7, amp: 10 }], sfx: [{ t: 0.2, kind: 'slide_up', gain: 4 }, { t: 0.3, kind: 'swoosh_big', gain: 2 }, { t: 1.7, kind: 'thud', gain: 4 }, { t: 2.0, kind: 'bell', gain: 0 }, { t: 2.2, kind: 'clap', gain: 0 }],
-    els: () => [K.headline({ text: '¡FSSSHHH!', x: 960, y: 260, size: 100, color: '#ffffff', at: 0.4, until: 1.7, in: 'slam' }), P.ThanksSign({ x: 1240, y: 1000, s: 0.7, at: 2.2, z: 20 }), chip('GRACIAS, TIVOLI. 1951', 1240, 690, { at: 2.4, size: 30 })] }));
+  // the castle comes home: it lifts off the ship's deck, arcs back over the park and drops into its own hole (2.55 s); the crowd cheers, fireworks
+  { const LND = 0.3 + 1.8 + 0.45;
+  fn.push(beatScene({ set: S.park({ time: 'night', mode: 'return', back0: 0.3, backDur: 1.8 }), dur: 5.6, allowHold: 5.6, clockV: 0, clockVals: [{ t: 0, v: 1, label: 'FALTAN 10 MIN' }, { t: LND, v: 0 }], visV: 31000, visVals: [{ t: LND + 0.3, v: 32500 }], snow: false, _freeCam: true, camStyle: 'free',
+    cam: [{ t: 0, x: 820, y: 470, zoom: 1.02 }, { t: 1.2, x: 900, y: 480, zoom: 1.04, ease: 'inOut' }, { t: LND, x: 960, y: 520, zoom: 1.18, ease: 'inOut' }, { t: 5.6, x: 960, y: 500, zoom: 1.06, ease: 'inOut' }],
+    shake: [{ t: LND, amp: 16, dur: 0.7 }],
+    sfx: [{ t: 0.25, kind: 'honk', gain: -2, dur: 1.6 }, { t: 0.3, kind: 'swoosh_big', gain: 2 }, { t: 1.4, kind: 'swish', gain: 0 }, { t: LND, kind: 'thud', gain: 4 }, { t: LND + 0.02, kind: 'crash', gain: -2 },
+      { t: LND + 0.2, kind: 'cheer', gain: 0, dur: 3.0 }, { t: LND + 0.3, kind: 'bell', gain: -2 }, { t: LND + 0.15, kind: 'firework', gain: -4 }, { t: LND + 0.6, kind: 'firework', gain: -6 }, { t: LND + 1.0, kind: 'firework', gain: -6 },
+      { t: LND + 1.6, kind: 'firework', gain: -6 }, { t: LND + 2.2, kind: 'firework', gain: -6 }, { t: LND + 0.4, kind: 'clap', gain: -2 }],
+    els: () => [P.ThanksSign({ x: 1240, y: 1000, s: 0.7, at: LND + 0.6, z: 20 }), chip('GRACIAS, TIVOLI. 1951', 1240, 690, { at: LND + 0.8, size: 30 })] })); }
   fn.push(setScene({ from: 'L766', to: 'L768', set: S.park({ time: 'night', mode: 'static' }), ...{ clockV: 0, visV: 32500 }, snow: false, balls: { USA: [1500, 898, 110] }, expr: { USA: 'laugh' },
     sfx: [{ t: 0.2, kind: 'clap', gain: -4 }],
     els: () => [P.Gato({ x: 700, y: 958, s: 0.85, at: 0.1, z: 11, acts: [{ t: at('L766', 'L768', '.end'), state: 'sleep' }] }), A2.Fireworks({ x: 960, y: 0, at: 0, z: -30 })] }));

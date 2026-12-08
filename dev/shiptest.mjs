@@ -1,0 +1,18 @@
+import * as M from '../m3d.mjs';
+import * as SH from '../ship3d.mjs';
+import { createCanvas } from '@napi-rs/canvas';
+import fs from 'fs';
+const out = process.argv[2], mode = process.argv[3] ?? 'night';
+const W = 1920, H = 1080, c = createCanvas(W, H), g = c.getContext('2d');
+const N = mode === 'night';
+const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, N ? '#05081e' : '#3a7ccc'); sky.addColorStop(0.55, N ? '#1a2350' : '#a8c8e8'); sky.addColorStop(1, N ? '#0a1028' : '#d8e4ee'); g.fillStyle = sky; g.fillRect(0, 0, W, H);
+const views = { side: { pos: [-30, -230, 16], pitch: 0.06, yaw: 0, f: 1300, cx: 960, cy: 600 }, far: { pos: [-60, -470, 8], pitch: 0.0, f: 1500, cx: 960, cy: 560 }, q: { pos: [150, -200, 40], yaw: -0.55, pitch: -0.08, f: 1200, cx: 960, cy: 560 } };
+const cam = M.camera(views[process.argv[4] ?? 'side']);
+const env = { ...(N ? M.ENV.night : M.ENV.day) };
+const S = SH.shipFaces(0, 0, { night: N });
+env.lights = S.lights;
+const sea = [M.face([[-3000, -60, 0], [3000, -60, 0], [3000, 4000, 0], [-3000, 4000, 0]], N ? '#1c3456' : '#2c5a80', { sky: 0.6, gloss: 0.95, tex: 'water', texSize: 8, patchA: 0.5, two: true })];
+console.time('render'); M.render(g, cam, S.F, { env, ground: sea, shadowBlur: 1.5 }); console.timeEnd('render');
+for (const [x, y, z, r, col, a] of S.glows) M.glowAt(g, cam, [x, y, z], r, col, a);
+SH.reflections(g, cam, S.glows, 0); SH.wake(g, cam, 0, 0, 12, 0);
+fs.writeFileSync(out, c.toBuffer('image/jpeg'));

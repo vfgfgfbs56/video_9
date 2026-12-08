@@ -150,7 +150,7 @@ export function park(o = {}) { const N = !!o.night, S = [], r = rng(31);
 
 /** the empty ground left behind: bare earth with the ghost outline of the paths, the parking lot in front */
 export function lot(o = {}) { const G = [], S = [], r = rng(5), N = !!o.night;
-  G.push(plane(-3000, -200, 3000, 56, 0, PAL.asphalt, { tex: 'asphalt', texSize: 3 }), plane(-3000, 56, 3000, 700, 0, '#9a9a72', { tex: 'grass', texSize: 4 }), plane(-3000, 640, 3000, 712, 0.005, '#e8d8b0', { tex: 'salt', texSize: 4 }));
+  const SH0 = o.shore ?? 462; G.push(plane(-3000, -200, 3000, 56, 0, PAL.asphalt, { tex: 'asphalt', texSize: 3 }), plane(-3000, 56, 3000, SH0 - 8, 0, '#9a9a72', { tex: 'grass', texSize: 4 }), plane(-3000, SH0 - 60, 3000, SH0 + 4, 0.005, '#e8d8b0', { tex: 'salt', texSize: 4 }));
   G.push(plane(-140, 58, 140, 305, 0.01, PAL.earth, { tex: 'earth', texSize: 2.5 }));
   for (let k = 0; k < 16; k++) G.push(plane(-60 + k * 7.5, 14, -59.6 + k * 7.5, 26, 0.012, '#d8d8cc', { ao: false }));   // parking lines
   for (let k = 0; k < 16; k++) G.push(plane(-60 + k * 7.5, 34, -59.6 + k * 7.5, 46, 0.012, '#d8d8cc', { ao: false }));
@@ -160,7 +160,7 @@ export function lot(o = {}) { const G = [], S = [], r = rng(5), N = !!o.night;
     G.push(face([P(a, R0), P(b, R0), P(b, R1), P(a, R1)], ghost, { ao: false })); }
   if (o.crater) { G.push(...o.crater.under); S.push(...o.crater.solids); }
   // a few lost things: a lamp post knocked over, some cones, a "CLOSED" barrier, a sea far behind
-  if (o.sea !== false) G.push(plane(-6000, 708, 6000, 9000, 0, PAL.sea, { sky: 0.55, gloss: 0.9, tex: 'water', texSize: 8, patchA: 0.5 }));
+  if (o.sea !== false) G.push(plane(-6000, SH0, 6000, 9000, 0, PAL.sea, { sky: 0.55, gloss: 0.9, tex: 'water', texSize: 8, patchA: 0.5 }));
   for (const [x, y, h, s] of [[-150, 40, 14, 1], [-170, 90, 13, 2], [160, 50, 15, 3], [190, 110, 12, 4], [-210, 160, 14, 5], [230, 170, 13, 6]]) S.push(...palm(x, y, h, s));
   if (o.cars !== false) for (let i = 0; i < 8; i++) S.push(...MD.car(-70 + i * 18 + r() * 4, 20 + (i % 2) * 20, { seed: i + 2, night: N }));
   for (let i = 0; i < 6; i++) S.push(...lamp2(-90 + i * 36, 8, N));

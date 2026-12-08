@@ -9,6 +9,8 @@ import * as M3 from './m3d.mjs';
 import * as D from './dl3d.mjs';
 import { HT, parkSlide } from './dlsets.mjs';
 import * as P3 from './pics3d.mjs';
+import { drawCat } from './cat.mjs';
+import * as PH from './photos.mjs';
 
 export function makeDLProps(K, A, A2, B) {
   const { rr, circ, ell, rgba, shade, mix, rng, TAU, clamp, lerp } = K; const E = A.E; const soft = A.soft; const C = { ink: '#1c2236', navy: '#16264f', red: '#e8323c', gold: '#e8b84a' };
@@ -74,10 +76,10 @@ export function makeDLProps(K, A, A2, B) {
   /** o: { s, state: 'sit'|'sleep', acts: [{ t, state, t0, oneEye, lid }], name } */
   const Gato = (o = {}) => E({ h: 330 * (o.s ?? 1), in: o.in ?? 'arrive', character: true, ...o, onBake: (me, S, T) => { me._acts = (o.acts || []).map(a => ({ ...a, t: T(a.t), t0: T(a.t) })).sort((a, b) => a.t - b.t); } },
     (ctx, t, me, st, S) => { const s = stateAt(me._acts, t, { state: o.state ?? 'sit', oneEye: 0, lid: o.lid }); const tk = talkOf(S, t, 'gato');
-      gato(ctx, t, { ...o, ...s, oneEye: s.oneEye ? clamp((t - (s.t0 ?? 0)) / 0.3) : 0 }, tk); if (o.name !== false) nameTag(ctx, 'GATO', -(s.state === 'sleep' ? 230 : 390) * (o.s ?? 1), clamp(speakingOf(S, t, 'gato') * 1.6)); });
+      drawCat(ctx, t, { ...o, ...s, oneEye: s.oneEye ? clamp((t - (s.t0 ?? 0)) / 0.3) : 0 }, tk); if (o.name !== false) nameTag(ctx, 'GATO', -(s.state === 'sleep' ? 230 : 390) * (o.s ?? 1), clamp(speakingOf(S, t, 'gato') * 1.6)); });
 
   // ======================================================================= GOLF CART (side view, faces right; origin = ground under the middle)
-  function cart(ctx, t, o = {}) { const sp = o.spin ?? 0; R3.cart3d(ctx, t, { spin: -sp, flip: o.flip, night: o.night ?? true }); ctx.save(); if (o.flip) ctx.scale(-1, 1);
+  function cart(ctx, t, o = {}) { const sp = o.spin ?? 0; R3.cart3d(ctx, t, { spin: -sp, flip: o.flip, night: o.night ?? true, part: o.part }); if (o.part === 'front') return; ctx.save(); if (o.flip) ctx.scale(-1, 1);
     if (o.lights) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = rad(ctx, 196, -95, 0, 260, [[0, 'rgba(255,240,190,.45)'], [1, 'rgba(255,240,190,0)']]); ctx.beginPath(); ctx.moveTo(196, -95); ctx.lineTo(480, -170); ctx.lineTo(480, 10); ctx.fill(); ctx.restore(); }
     if (o.skid) { ctx.save(); ctx.globalAlpha *= o.skid; ctx.filter = 'blur(6px)'; for (let k = 0; k < 7; k++) { const r = rng(k + 2); circ(ctx, -190 - k * 30 - r() * 20, -20 - r() * 30, 18 + k * 6); ctx.fillStyle = 'rgba(200,190,180,.35)'; ctx.fill(); } ctx.restore(); }
     ctx.restore(); }
@@ -121,19 +123,44 @@ export function makeDLProps(K, A, A2, B) {
   const Note = (o = {}) => E({ in: 'popCard', h: 330 * (o.s ?? 1), ...o, onBake: (me, S, T) => { me._c = o.circleAt !== undefined ? T(o.circleAt) : 1e9; } }, (ctx, t, me) => { ctx.scale(o.s ?? 1, o.s ?? 1); note(ctx, t, { ...o, circle: t >= me._c, reveal: o.write ? clamp((t - (me._w ??= t)) / 1.0) : 1 }); });
 
   // ======================================================================= THE TOOTHPICK (burnt paper → UV → Danish cake flag)
-  function dannebrog(ctx, x, y, w, h, wave = 0, t = 0) { const N = 10; for (let i = 0; i < N; i++) { const x0 = x + i * w / N, x1 = x + (i + 1) * w / N, d0 = Math.sin(t * 4 + i * 0.7) * wave * i / N, d1 = Math.sin(t * 4 + (i + 1) * 0.7) * wave * (i + 1) / N;
-      ctx.beginPath(); ctx.moveTo(x0, y + d0); ctx.lineTo(x1 + 0.6, y + d1); ctx.lineTo(x1 + 0.6, y + h + d1); ctx.lineTo(x0, y + h + d0); ctx.closePath(); ctx.fillStyle = shade('#c8102e', Math.sin(t * 4 + i * 0.7) * 0.06 * (wave ? 1 : 0)); ctx.fill();
-      const cx0 = x + w * 0.33, cw = w * 0.11, cy0 = y + h * 0.44, ch = h * 0.13; if (x1 > cx0 && x0 < cx0 + cw) { ctx.fillStyle = '#ffffff'; ctx.fillRect(Math.max(x0, cx0), y + Math.min(d0, d1), Math.min(x1, cx0 + cw) - Math.max(x0, cx0) + 0.6, h); }
-      ctx.fillStyle = '#ffffff'; ctx.fillRect(x0, cy0 + (d0 + d1) / 2, x1 - x0 + 0.6, ch); } }
+  function dannebrog(ctx, x, y, w, h, wave = 0, t = 0) { const N = 28; const D = i => Math.sin(t * 4 + i * 0.7 * 10 / N) * wave * i / N;
+    // static folds + wave slope → light and shade across the cloth (no outlines: a real fabric flag)
+    const sh = i => { const u = i / N; return Math.sin(u * 9.4 + 0.6) * 0.09 + Math.sin(u * 3.1) * 0.05 + (wave ? Math.cos(t * 4 + i * 0.7 * 10 / N) * 0.12 * u : 0); };
+    ctx.save(); ctx.filter = 'blur(4px)'; ctx.fillStyle = 'rgba(0,0,0,0.22)'; ctx.fillRect(x + 4, y + 5, w, h); ctx.restore();
+    for (let i = 0; i < N; i++) { const x0 = x + i * w / N, x1 = x + (i + 1) * w / N, d0 = D(i), d1 = D(i + 1);
+      const quad = (ya, yb) => { ctx.beginPath(); ctx.moveTo(x0, ya + d0); ctx.lineTo(x1 + 0.6, ya + d1); ctx.lineTo(x1 + 0.6, yb + d1); ctx.lineTo(x0, yb + d0); ctx.closePath(); };
+      quad(y, y + h); ctx.fillStyle = '#c8102e'; ctx.fill();
+      const cx0 = x + w * 0.33, cw = w * 0.11, cy0 = y + h * 0.44, ch = h * 0.13; ctx.fillStyle = '#f6f4f0';
+      if (x1 > cx0 && x0 < cx0 + cw) { const a = Math.max(x0, cx0), b = Math.min(x1, cx0 + cw); ctx.beginPath(); ctx.moveTo(a, y + d0); ctx.lineTo(b + 0.6, y + d1); ctx.lineTo(b + 0.6, y + h + d1); ctx.lineTo(a, y + h + d0); ctx.fill(); }
+      quad(cy0, cy0 + ch); ctx.fill();
+      const k = sh(i); quad(y, y + h); ctx.fillStyle = k > 0 ? `rgba(255,255,255,${k * 1.6})` : `rgba(40,0,10,${-k * 2.2})`; ctx.fill(); }
+    // fabric weave and a soft top highlight
+    ctx.save(); ctx.globalAlpha *= 0.07; ctx.fillStyle = '#000'; for (let yy = 0; yy < h; yy += 3) ctx.fillRect(x, y + yy, w, 1); ctx.restore();
+    ctx.fillStyle = lin(ctx, 0, y, 0, y + h, [[0, 'rgba(255,255,255,0.12)'], [0.5, 'rgba(255,255,255,0)'], [1, 'rgba(0,0,0,0.12)']]); ctx.fillRect(x, y + Math.min(D(0), 0), w, h); }
   function pick(ctx, t, o = {}) { const L = 420, burn = clamp(o.burn ?? 1), uv = clamp(o.uv ?? 0), full = clamp(o.full ?? 0); ctx.save(); ctx.rotate(o.rot ?? -0.2);
-    ctx.beginPath(); ctx.moveTo(-L / 2, 0); ctx.lineTo(L / 2 - 20, -5); ctx.lineTo(L / 2, 0); ctx.lineTo(L / 2 - 20, 5); ctx.closePath(); ctx.fillStyle = lin(ctx, 0, -6, 0, 6, [[0, '#f0d8a8'], [1, '#c8a070']]); ctx.fill(); ink(ctx, 3);
+    // the toothpick: birch wood, rounded, with grain and a soft shadow
+    ctx.save(); ctx.filter = 'blur(5px)'; ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath(); ctx.moveTo(-L / 2 + 6, 10); ctx.lineTo(L / 2 + 6, 10); ctx.lineTo(L / 2 - 14, 18); ctx.lineTo(-L / 2 + 6, 18); ctx.fill(); ctx.restore();
+    ctx.beginPath(); ctx.moveTo(-L / 2, -4); ctx.lineTo(L / 2 - 26, -5); ctx.quadraticCurveTo(L / 2 - 8, -2, L / 2, 0); ctx.quadraticCurveTo(L / 2 - 8, 2, L / 2 - 26, 5); ctx.lineTo(-L / 2, 4); ctx.quadraticCurveTo(-L / 2 - 3, 0, -L / 2, -4); ctx.closePath();
+    ctx.fillStyle = lin(ctx, 0, -5, 0, 5, [[0, '#f8e6c0'], [0.35, '#e8c890'], [1, '#a87a48']]); ctx.fill(); ctx.save(); ctx.clip(); const rg = rng(9); for (let k = 0; k < 14; k++) { ctx.strokeStyle = `rgba(120,80,40,${0.15 + rg() * 0.2})`; ctx.lineWidth = 0.8; ctx.beginPath(); const yy = -4 + rg() * 8; ctx.moveTo(-L / 2, yy); ctx.lineTo(L / 2, yy + (rg() - 0.5) * 2); ctx.stroke(); } ctx.restore();
     ctx.save(); ctx.translate(-L / 2 + 30, -8); const w = 150, h = 100;
     // the paper: clean flag under, the burnt crust on top fading with uv
     if (uv > 0 || full > 0) dannebrog(ctx, 0, -h, w, h, 3 * full, t);
-    if (burn * (1 - Math.max(uv * 0.85, full)) > 0.01) { ctx.save(); ctx.globalAlpha *= burn * (1 - Math.max(uv * 0.85, full)); const r = rng(5); ctx.beginPath(); ctx.moveTo(0, 0); for (let k = 0; k <= 10; k++) ctx.lineTo(k * w / 10, -h + (k % 2 ? 8 : -4) + r() * 10); ctx.lineTo(w, 0); ctx.closePath();
-      ctx.fillStyle = lin(ctx, 0, -h, w, 0, [[0, '#1a1410'], [0.6, '#3a2a20'], [1, '#120c08']]); ctx.fill(); ctx.strokeStyle = 'rgba(255,120,40,.4)'; ctx.lineWidth = 2; ctx.stroke(); ctx.restore(); }
-    ctx.beginPath(); ctx.rect(0, -h, w, h); if (full > 0.5) ink(ctx, 3); ctx.restore();
-    if (uv > 0) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = rad(ctx, -L / 2 + 100, -60, 0, 320, [[0, rgba('#9a5aff', 0.45 * uv)], [1, rgba('#6a2aff', 0)]]); ctx.fillRect(-400, -400, 800, 800); ctx.restore(); }
+    const ba = burn * (1 - Math.max(uv * 0.85, full));
+    if (ba > 0.01) { ctx.save(); ctx.globalAlpha *= ba; const r = rng(5); const edge = []; for (let k = 0; k <= 16; k++) edge.push([k * w / 16, -h + (r() - 0.3) * 16 + (k % 3 === 0 ? 10 : 0)]); const rEdge = []; for (let k = 0; k <= 8; k++) rEdge.push([w + (r() - 0.5) * 12 - (k % 2) * 8, -h + k * h / 8]);
+      const path = () => { ctx.beginPath(); ctx.moveTo(0, 0); for (const p of edge) ctx.lineTo(...p); for (const p of rEdge) ctx.lineTo(p[0], p[1]); ctx.lineTo(w * 0.9, 0); ctx.closePath(); };
+      ctx.save(); ctx.filter = 'blur(5px)'; ctx.translate(5, 6); path(); ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fill(); ctx.restore();
+      path(); ctx.fillStyle = rad(ctx, w * 0.35, -h * 0.55, 4, w * 0.9, [[0, '#2a1c12'], [0.45, '#18100a'], [0.8, '#3a2414'], [1, '#6a4020']]); ctx.fill();
+      ctx.save(); path(); ctx.clip();
+      // charred texture: blotches, cracks, grey ash, a brown scorched band near the stick where the paper survived
+      for (let k = 0; k < 60; k++) { const x = r() * w, y = -r() * h, R = 3 + r() * 12; ctx.fillStyle = r() < 0.5 ? `rgba(0,0,0,${0.2 + r() * 0.3})` : `rgba(120,110,100,${0.08 + r() * 0.15})`; ctx.beginPath(); ctx.ellipse(x, y, R, R * 0.6, r() * 3, 0, TAU); ctx.fill(); }
+      ctx.strokeStyle = 'rgba(0,0,0,0.5)'; ctx.lineWidth = 1; for (let k = 0; k < 10; k++) { let x = r() * w, y = -r() * h; ctx.beginPath(); ctx.moveTo(x, y); for (let q = 0; q < 4; q++) { x += (r() - 0.5) * 24; y += (r() - 0.5) * 18; ctx.lineTo(x, y); } ctx.stroke(); }
+      ctx.fillStyle = lin(ctx, 0, 0, 0, -26, [[0, 'rgba(150,96,50,0.85)'], [1, 'rgba(150,96,50,0)']]); ctx.fillRect(0, -30, w, 30);
+      ctx.restore();
+      // the still-glowing rim
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.filter = 'blur(2px)'; ctx.strokeStyle = `rgba(255,110,30,${0.45 + 0.2 * Math.sin(t * 7)})`; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(...edge[0]); for (const p of edge) ctx.lineTo(...p); for (const p of rEdge) ctx.lineTo(...p); ctx.stroke(); ctx.restore();
+      ctx.restore(); }
+    if (full > 0.5) { ctx.save(); ctx.filter = 'blur(3px)'; ctx.strokeStyle = 'rgba(0,0,0,0.15)'; ctx.lineWidth = 3; ctx.strokeRect(0, -h, w, h); ctx.restore(); } ctx.restore();
+    if (uv > 0) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = rad(ctx, -L / 2 + 100, -60, 0, 320, [[0, rgba('#9a5aff', 0.16 * uv * (1 - 0.9 * full))], [1, rgba('#6a2aff', 0)]]); ctx.fillRect(-400, -400, 800, 800); ctx.restore(); }
     ctx.restore(); }
   const Pick = (o = {}) => E({ in: 'popCard', h: 260 * (o.s ?? 1), ...o, onBake: (me, S, T) => { me._uv = o.uvAt !== undefined ? T(o.uvAt) : 1e9; me._full = o.fullAt !== undefined ? T(o.fullAt) : 1e9; } },
     (ctx, t, me) => { ctx.scale(o.s ?? 1, o.s ?? 1); pick(ctx, t, { ...o, uv: clamp((t - me._uv) / 1.2), full: clamp((t - me._full) / 0.8) }); });
@@ -319,17 +346,31 @@ export function makeDLProps(K, A, A2, B) {
     ctx.fillStyle = '#3a3040'; ctx.beginPath(); ctx.moveTo(-12, 0); ctx.lineTo(-12, -24); ctx.quadraticCurveTo(0, -36, 12, -24); ctx.lineTo(12, 0); ctx.fill(); ctx.restore(); }
   const REAL = new Set(['matterhorn', 'castles', 'lakes', 'crowd55', 'heels', 'ladder']);
   Object.assign(PICS, { matterhorn: R3.matterhorn, castles: R3.castles, lakes: R3.lakes }); delete PICS._real;
+  // v2: every flat picture card is replaced by a real 3D photo render (photos.mjs)
+  for (const [k, f] of Object.entries(PH)) if (typeof f === 'function') { PICS[k] = f; REAL.add(k); }
   const Pic = (key, o = {}) => B.Pic({ ...o, pic: o.pic ?? ((ctx, t, w, h) => { PICS[key](ctx, t, w, h); if (!REAL.has(key)) R3.finish(ctx, w, h, { vig: 0.3, grain: 0.05, seed: key.length }); }) });
 
   // ======================================================================= CAKE with little flags (confession)
-  const Cake = (o = {}) => E({ h: 260 * (o.s ?? 1), in: o.in ?? 'pop', ...o, onBake: (me, S, T) => { me._f = (o.flagAt !== undefined ? T(o.flagAt) : 1e9); } }, (ctx, t, me) => { ctx.scale(o.s ?? 1, o.s ?? 1); shadow(ctx, 0, 4, 130, 14, 0.4);
-    ell(ctx, 0, 0, 130, 26); ctx.fillStyle = '#e8eef4'; ctx.fill(); ink(ctx, 4); rr(ctx, -100, -110, 200, 106, 16); ctx.fillStyle = lin(ctx, 0, -110, 0, 0, [[0, '#f8e0c8'], [1, '#d8a878']]); ctx.fill(); ink(ctx, 4); ell(ctx, 0, -110, 100, 22); ctx.fillStyle = '#ffffff'; ctx.fill(); ink(ctx, 4);
-    for (let k = 0; k < 8; k++) { const a = k / 8 * TAU; circ(ctx, Math.cos(a) * 78, -110 + Math.sin(a) * 14, 9); ctx.fillStyle = '#e83a4a'; ctx.fill(); }
-    const nf = (o.flags ?? 4) + (t >= me._f ? 1 : 0); for (let k = 0; k < nf; k++) { const x = -60 + k * 32, y = -118 - (k % 2) * 6; const drop = k === nf - 1 && t >= me._f ? clamp((t - me._f) / 0.35) : 1; ctx.save(); ctx.translate(x, y - (1 - drop) * 120); ctx.fillStyle = '#e8d8b0'; ctx.fillRect(-1.5, -70, 3, 70); dannebrog(ctx, 1.5, -70, 46, 30, 2, t + k); ctx.restore(); } });
+  const strawberry = (ctx, x, y, r) => { ctx.save(); ctx.translate(x, y); ctx.beginPath(); ctx.moveTo(0, r * 1.1); ctx.bezierCurveTo(-r * 1.2, r * 0.2, -r, -r, 0, -r * 0.8); ctx.bezierCurveTo(r, -r, r * 1.2, r * 0.2, 0, r * 1.1);
+    ctx.fillStyle = rad(ctx, -r * 0.3, -r * 0.3, 1, r * 1.4, [[0, '#ff6a6a'], [0.5, '#d8182a'], [1, '#7a0812']]); ctx.fill(); ctx.fillStyle = 'rgba(255,240,180,0.8)'; for (let k = 0; k < 6; k++) ctx.fillRect(-r * 0.5 + (k % 3) * r * 0.45, -r * 0.2 + Math.floor(k / 3) * r * 0.5, 1.4, 1.4);
+    ctx.fillStyle = '#3a8a2a'; ctx.beginPath(); ctx.ellipse(0, -r * 0.85, r * 0.6, r * 0.22, 0, 0, TAU); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,0.7)'; ctx.beginPath(); ctx.ellipse(-r * 0.35, -r * 0.25, r * 0.15, r * 0.3, 0.4, 0, TAU); ctx.fill(); ctx.restore(); };
+  const Cake = (o = {}) => E({ h: 260 * (o.s ?? 1), in: o.in ?? 'pop', ...o, onBake: (me, S, T) => { me._f = (o.flagAt !== undefined ? T(o.flagAt) : 1e9); } }, (ctx, t, me) => { ctx.scale(o.s ?? 1, o.s ?? 1); shadow(ctx, 0, 6, 150, 20, 0.45);
+    // porcelain plate
+    ell(ctx, 0, 0, 140, 28); ctx.fillStyle = lin(ctx, 0, -28, 0, 28, [[0, '#f8fafc'], [0.6, '#dfe5ec'], [1, '#b8c0cc']]); ctx.fill(); ell(ctx, 0, -3, 112, 20); ctx.fillStyle = 'rgba(160,170,185,0.35)'; ctx.fill();
+    // the sponge: two layers with a cream filling, soft cylinder shading
+    const side = (y0, y1, stops) => { ctx.beginPath(); ctx.moveTo(-100, y0); ctx.lineTo(-100, y1); ctx.ellipse(0, y1, 100, 20, 0, Math.PI, 0, true); ctx.lineTo(100, y0); ctx.ellipse(0, y0, 100, 20, 0, 0, Math.PI, false); ctx.closePath(); ctx.fillStyle = lin(ctx, -100, 0, 100, 0, stops); ctx.fill(); };
+    side(-58, -6, [[0, '#b88050'], [0.35, '#f0c890'], [0.6, '#e0b07a'], [1, '#8a5a30']]); side(-64, -54, [[0, '#d8d0c0'], [0.35, '#fffaf0'], [1, '#c8bca8']]); side(-110, -62, [[0, '#b88050'], [0.35, '#f0c890'], [0.6, '#e0b07a'], [1, '#8a5a30']]);
+    const r0 = rng(4); ctx.save(); ctx.fillStyle = 'rgba(120,70,30,0.25)'; for (let k = 0; k < 120; k++) { const a = (r0() - 0.5) * Math.PI * 0.9, yy = -108 + r0() * 100; if (yy > -66 && yy < -52) continue; ctx.beginPath(); ctx.arc(Math.sin(a) * 98, yy + Math.cos(a) * 18, 0.8 + r0() * 1.4, 0, TAU); ctx.fill(); } ctx.restore();
+    // white frosting top with drips
+    ctx.beginPath(); ctx.ellipse(0, -110, 102, 22, 0, 0, TAU); ctx.fillStyle = rad(ctx, -30, -118, 4, 130, [[0, '#ffffff'], [1, '#e8e4dc']]); ctx.fill();
+    ctx.fillStyle = '#fbf8f2'; for (let k = 0; k < 14; k++) { const a = Math.PI * (0.05 + k / 14 * 0.9), x = -Math.cos(a) * 100, y = -110 + Math.sin(a) * 21, d = 8 + r0() * 18; ctx.beginPath(); ctx.ellipse(x, y + d / 2, 6, d / 2 + 2, 0, 0, TAU); ctx.fill(); }
+    for (let k = 0; k < 8; k++) { const a = k / 8 * TAU; strawberry(ctx, Math.cos(a) * 76, -112 + Math.sin(a) * 13, 10); }
+    const nf = (o.flags ?? 4) + (t >= me._f ? 1 : 0); for (let k = 0; k < nf; k++) { const x = -60 + k * 32, y = -118 - (k % 2) * 6; const drop = k === nf - 1 && t >= me._f ? clamp((t - me._f) / 0.35) : 1; ctx.save(); ctx.translate(x, y - (1 - drop) * 120);
+      ctx.fillStyle = lin(ctx, -1.5, 0, 1.5, 0, [[0, '#f4e2bc'], [1, '#b89058']]); ctx.fillRect(-1.5, -70, 3, 70); dannebrog(ctx, 1.5, -70, 46, 30, 2, t + k); ctx.restore(); } });
 
   /** a little sign on a stake ("Gracias, Tivoli. 1951.") */
   const ThanksSign = (o = {}) => E({ h: 200 * (o.s ?? 1), in: o.in ?? 'rise', ...o }, (ctx, t) => { ctx.scale(o.s ?? 1, o.s ?? 1); ctx.fillStyle = '#7a5a3a'; ctx.fillRect(-5, -110, 10, 110); K.slab(ctx, () => rr(ctx, -110, -170, 220, 70, 10), '#fff6e0', { depth: 5, side: '#8a6a3a', box: [-110, -170, 220, 70] });
     ctx.font = 'italic 700 26px Georgia'; ctx.fillStyle = '#1a2a6a'; ctx.textAlign = 'center'; ctx.fillText('Gracias, Tivoli.', 0, -140); ctx.fillText('1951', 0, -112); });
 
-  return { gato, Gato, cart, GolfCart, popcorn, Popcorn, note, Note, pick, Pick, UVLamp, skyPhone, SkyPhone, oldPhoto55, Train, Anchor, RCBoard, Visitors, flagRect, FlagPole, CrossShape, PICS, Pic, Cake, ThanksSign, drawCastle2D, dannebrog };
+  return { gato: drawCat, gato_flat: gato, Gato, cart, GolfCart, popcorn, Popcorn, note, Note, pick, Pick, UVLamp, skyPhone, SkyPhone, oldPhoto55, Train, Anchor, RCBoard, Visitors, flagRect, FlagPole, CrossShape, PICS, Pic, Cake, ThanksSign, drawCastle2D, dannebrog };
 }

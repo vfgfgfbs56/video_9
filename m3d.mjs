@@ -188,14 +188,14 @@ function drawFace(ctx, cam, F, env, near, aoH, isGround, cp0) {
 }
 
 // ------------------------------------------------------------------ textures (tex3d.mjs): perspective-correct by subdividing the face into small affine cells
-let TEXON = true; export const setTextures = v => { TEXON = !!v; };
+const PATC = new WeakMap(); let TEXON = true; export const setTextures = v => { TEXON = !!v; };
 function drawTex(ctx, cam, F, near, n, S) {
   const kind = F.m.tex, def = TX.TEXDEF[kind]; if (!def) return; const size = F.m.texSize ?? def[0], A0 = (F.m.texA ?? def[1]), psz = size * (def[2] ?? 20);
   const p0 = F.p[0]; const eu = norm(sub(F.p[1], p0)); const ev = norm(cross(n, eu));
   let s0 = 1e9, s1 = -1e9, t0 = 1e9, t1 = -1e9; for (const p of F.p) { const d = sub(p, p0); const s = dot(d, eu), t = dot(d, ev); s0 = Math.min(s0, s); s1 = Math.max(s1, s); t0 = Math.min(t0, t); t1 = Math.max(t1, t); }
   const W = (s, t) => add(p0, add(mul(eu, s), mul(ev, t)));
   ctx.save(); ctx.beginPath(); S.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath(); ctx.clip();
-  const T1 = TX.texOf(kind), T2 = TX.patchOf(kind); const pat1 = ctx.createPattern(T1, 'repeat'), pat2 = ctx.createPattern(T2, 'repeat');
+  const T1 = TX.texOf(kind), T2 = TX.patchOf(kind); let PC = PATC.get(ctx); if (!PC) { PC = new Map(); PATC.set(ctx, PC); } let pp = PC.get(kind); if (!pp) { pp = [ctx.createPattern(T1, 'repeat'), ctx.createPattern(T2, 'repeat')]; PC.set(kind, pp); } const [pat1, pat2] = pp;
   let budget = 30000; let nDraw = 0; const so = dot(p0, eu), to_ = dot(p0, ev);
   const draw1 = (c0, c1, c3, sa, ta, du, dv, pat, img, tsz, a, op) => { if (a <= 0.01) return; const k = tsz / img.width; ctx.save(); ctx.globalCompositeOperation = op; ctx.globalAlpha = a;
     ctx.transform((c1[0] - c0[0]) / du * k, (c1[1] - c0[1]) / du * k, (c3[0] - c0[0]) / dv * k, (c3[1] - c0[1]) / dv * k, c0[0] - ((c1[0] - c0[0]) / du * sa + (c3[0] - c0[0]) / dv * ta), c0[1] - ((c1[1] - c0[1]) / du * sa + (c3[1] - c0[1]) / dv * ta));

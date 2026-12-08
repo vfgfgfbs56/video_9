@@ -82,8 +82,7 @@ export default (K, X) => {
   rc.push(stage('L541', 'L543', { n: 2, boardIn: 'flip', els: () => [P.Pic('matterhorn', { x: 960, y: 640, w: 360, h: 220, label: '÷ 100', at: 'c0+0.3' })] }));
   rc.push(countBeat(2));
   rc.push(stage('L544', 'L548', { n: 2, ansAt: at('L544', 'L545'), sfx: [{ t: at('L544', 'L545'), kind: 'ding_ok', gain: 0 }], els: () => [chip('45 M  vs  4.478 M', 960, 640, { at: at('L544', 'L545', '+0.5'), size: 50, color: C.red })] }));
-  rc.push(stage('L549', 'L551', { n: 3, boardIn: 'flip', els: () => [P.Pic('', { x: 960, y: 640, w: 360, h: 220, label: 'BARCO DE VAPOR', at: 'c0+0.3', pic: (ctx, t, w, h) => { ctx.fillStyle = '#7ab0e0'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.fillStyle = '#2a6aa8'; ctx.fillRect(-w / 2, 30, w, h); const s = Math.sin(t * 3) * 4; ctx.fillStyle = '#ffffff'; ctx.fillRect(-120, -10 + s, 240, 40); ctx.fillStyle = '#c83a3a'; ctx.fillRect(-120, 20 + s, 240, 12); ctx.fillStyle = '#1c2236'; ctx.fillRect(-20, -70 + s, 18, 60); ctx.fillRect(10, -70 + s, 18, 60);
-    for (let i = 0; i < 22; i++) { K.circ(ctx, -110 + i * 10, -18 + s - (i % 3) * 4, 6); ctx.fillStyle = ['#c83a3a', '#2a2a3a', '#e8c83a'][i % 3]; ctx.fill(); } } })] }));
+  rc.push(stage('L549', 'L551', { n: 3, boardIn: 'flip', els: () => [P.Pic('steamboat', { x: 960, y: 640, w: 360, h: 220, label: 'BARCO DE VAPOR', at: 'c0+0.3' })] }));
   rc.push(countBeat(3));
   rc.push(stage('L552', 'L555', { n: 3, ansAt: at('L552', 'L553'), sfx: [{ t: at('L552', 'L553'), kind: 'ding_ok', gain: 0 }], els: () => [chip('¡AGUA EN LA CUBIERTA!', 960, 640, { at: at('L552', 'L554'), size: 44, color: '#2a6ad8' })] }));
   rc.push(stage('L556', 'L560', { n: 4, boardIn: 'flip', els: () => [chip('+ 400 AÑOS', 960, 640, { at: at('L556', 'L560'), size: 60, color: C.red })] }));

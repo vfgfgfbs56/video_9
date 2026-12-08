@@ -13,6 +13,7 @@ import * as M3 from './m3d.mjs';
 import * as MD from './models3d.mjs';
 import * as D from './dl3d.mjs';
 import * as H from './heist.mjs';
+import * as SH from './ship3d.mjs';
 import * as R3 from './picsreal.mjs';
 import { ptree as PT, pshrub as PS } from './sets3d.mjs';
 import { createCanvas } from '@napi-rs/canvas';
@@ -33,7 +34,7 @@ export function makeDLSets(K, A) {
   const rad = (ctx, x, y, r0, r1, stops) => { const g = ctx.createRadialGradient(x, y, r0, x, y, r1); stops.forEach(([o, c]) => g.addColorStop(o, c)); return g; };
   const sky = (ctx, stops, y1 = 900) => { ctx.fillStyle = lin(ctx, 0, -400, 0, y1, stops); ctx.fillRect(-1200, -900, 4400, 2900); };
   const glow = (ctx, x, y, r, col, a) => { ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = rad(ctx, x, y, 0, r, [[0, rgba(col, a)], [1, rgba(col, 0)]]); ctx.fillRect(x - r, y - r, 2 * r, 2 * r); ctx.restore(); };
-  const STARS = makeStars(11, 260, -600, 2500, -500, 600); const BOX = { x0: -600, y0: -500, x1: 2520, y1: 1300 }; const BOX3 = { x0: -120, y0: -80, x1: 2040, y1: 1160 };
+  const STARS = makeStars(11, 260, -600, 2500, -500, 600); const BOX = { x0: -600, y0: -500, x1: 2520, y1: 1300 }; const BOX3 = { x0: -240, y0: -140, x1: 2160, y1: 1220 };
   const SKY = { night: [[0, '#040818'], [0.5, '#121c48'], [0.82, '#2c2660'], [1, '#5a3a72']], dawn: [[0, '#2a3a78'], [0.5, '#8a7ab0'], [0.82, '#f4a47c'], [1, '#ffd6a4']],
     day: [[0, '#3f7ccc'], [0.55, '#8fb8e0'], [0.9, '#d4e2ee'], [1, '#e6ecf0']], sunset: [[0, '#2a3a8a'], [0.45, '#7a62b0'], [0.75, '#f08a8a'], [1, '#ffc890']] };
   const ENVS = { night: { ...M3.ENV.night, sky: [0.3, 0.34, 0.55], sunCol: [0.35, 0.4, 0.62], fogD: [300, 4000], fogMax: 0.55, fog: '#2a2a5a' },
@@ -52,8 +53,8 @@ export function makeDLSets(K, A) {
    *  heist = the lasso rips the castle out (crowd, rides, crater); after = the rest of the park slides away, the crowd stays;
    *  gone = the lot with the crater and the angry crowd; return = the park slides back, fireworks, the crowd cheers */
   const CRATER = H.crater(); const CRATER_PATCH = (F) => { const c = F.p.reduce((s_, p) => [s_[0] + p[0] / F.p.length, s_[1] + p[1] / F.p.length], [0, 0]); return Math.abs(c[0]) < 40 && c[1] > 150 && c[1] < 205; };
-  function park(o = {}) { const time = o.time ?? 'night', N = time === 'night', mode = o.mode ?? 'static', T = { ...HT, ...(o.T ?? {}) }, HKT = { ...H.HK, ...(o.T ?? {}) };
-    const heist = ['heist', 'after', 'gone', 'crater'].includes(mode); const cam = M3.camera(o.cam ?? (mode === 'crater' ? H.CRATER_CAM : heist ? H.HOOK_CAM : D.PARK_CAM)); const env = { ...ENVS[time] };
+  function park(o = {}) { const time = o.time ?? 'night', N = time === 'night', mode = o.mode ?? 'static', T = { ...HT, ...(o.T ?? {}) }, HKT = { ...H.HK, ...(o.T ? { shipIn: 0, sail0: 99 } : {}), ...(o.T ?? {}) };
+    const heist = ['heist', 'after', 'gone', 'crater', 'holed', 'return'].includes(mode); const cam = M3.camera(o.cam ?? (mode === 'crater' ? H.CRATER_CAM : heist ? H.HOOK_CAM : D.PARK_CAM)); const env = { ...ENVS[time] };
     let P = null, LT = null; const parkW = () => (P ??= D.park({ night: N, noCastle: true })), lotW = () => (LT ??= D.lot({ night: N, crater: { under: CRATER.under, solids: [] }, cars: !heist }));
     const crowd = H.makeCrowd(heist ? {} : { plaza: 70, inner: 130 }); const plazaOK = p => heist || p.y > 46;
     const shipX = o.shipX ?? -250, shipY = 760, SL = 260;
@@ -62,7 +63,7 @@ export function makeDLSets(K, A) {
     const parkFaces = (dy, lift, rip, o2 = {}) => { const W = parkW(); const tf = tfOf(dy, lift, rip); const pl = o2.hole ? W.plate.filter(F => !CRATER_PATCH(F)) : W.plate; const sol = o2.castle ? [...W.solids, ...W.castle] : W.solids;
       return { solids: dy || lift ? sol.map(tf) : sol, plate: dy || lift ? pl.map(tf) : pl, tf }; };
     const staticPark = mode === 'static';
-    const castleOnDeck = () => { const X = H.castleXf(99, H.HK); return [...H.xfFaces(parkW().castle, X), ...H.xfFaces(H.rootBall(), X)]; };
+    const castleOnDeck = () => { const X = H.castleXf(H.HK.sail0 - 0.01, H.HK); return [...H.xfFaces(parkW().castle, X), ...H.xfFaces(H.rootBall(), X)]; };
     // ---- the living park, one frame: rides + riders + crowd (+ the castle when it is home)
     const living = (t, dy, o2) => { const R = H.rides(t, N); const tf = dy ? tfOf(dy, 0, 0) : null; const mv = a => (tf ? a.map(tf) : a);
       const riders = H.riderSprites(R.R.map(r_ => [r_[0], r_[1] + dy, ...r_.slice(2)]), t, { night: N, panic: o2.panic });
@@ -70,6 +71,9 @@ export function makeDLSets(K, A) {
       return { F: [...mv(R.F), ...riders, ...people], G: R.G.map(g => [g[0], g[1] + dy, ...g.slice(2)]), L: R.L.map(l => ({ ...l, p: [l.p[0], l.p[1] + dy, l.p[2]] })) }; };
     const glowAll = (ctx, G, dy, a = 1) => { for (const [x, y, z, r, c, al] of parkW().glows) M3.glowAt(ctx, cam, [x, y + dy, z], r, c, al * a); for (const [x, y, z, r, c, al] of G) M3.glowAt(ctx, cam, [x, y, z], r, c, al * a); };
     const ship = () => (o.ship === false ? [] : H.bigShip());
+    const isCastleGlow = (x, y) => Math.abs(x) < 24 && y > 150 && y < 200;
+    const glowPark = (ctx, G, a = 1) => { for (const [x, y, z, r, c, al] of parkW().glows) if (!isCastleGlow(x, y)) M3.glowAt(ctx, cam, [x, y, z], r, c, al * a); for (const [x, y, z, r, c, al] of G) M3.glowAt(ctx, cam, [x, y, z], r, c, al * a); };
+    const shipFx = (ctx, sh, t) => { for (const g of sh.glows) M3.glowAt(ctx, cam, g.slice(0, 3), g[3], g[4], g[5]); SH.reflections(ctx, cam, sh.glows, t); SH.wake(ctx, cam, sh.m.x, sh.m.y, sh.m.v, t); };
     const layers = [...skyLayer(time, 560, { moonX: 1500, clouds: [[260, 150, 460, 1], [1500, 110, 480, 2], [2100, 190, 320, 3]] }),
       L(-80, 1, S3.cached(ctx => { const W = lotW(); env.lights = N ? parkW().lights : [];
         const extra = staticPark && o.ship !== false ? D.ship(shipX, shipY, { len: SL }) : (mode === 'gone' || mode === 'after') ? [...ship(), ...castleOnDeck()] : [];
@@ -80,17 +84,36 @@ export function makeDLSets(K, A) {
       const sp = parkSlide(t, T); const s = shipAt(t); env.lights = N ? parkW().lights.map(L_ => ({ ...L_, p: [L_.p[0], L_.p[1] + sp.dy, L_.p[2]] })) : [];
       const faces = []; if (s) faces.push(...D.ship(s[0], s[1], { len: SL })); if (sp.dy < 3000) { const pf = parkFaces(sp.dy, sp.lift, sp.rip, { castle: true }); faces.push(...pf.solids); M3.render(ctx, cam, faces, { env, ground: pf.plate, shadowBlur: 0 }); } }));
     if (mode === 'heist') layers.push(L(-74, 1, (ctx, t) => { const T2 = HKT; const ripped = t >= T2.rip; const X = H.castleXf(t, T2);
-      const pf = parkFaces(0, 0, 0); const lv = living(t, 0, { T: { notice: T2.land, shock: T2.rip + 0.15, anger: T2.fly1 - 0.3 }, panic: t > T2.rip + 0.3 });
+      const pf = parkFaces(0, 0, 0); const lv = living(t, 0, { T: { notice: T2.land, shock: T2.tug + 0.35, anger: T2.fly1 + 0.5 }, panic: t > T2.tug + 0.5 });
       const cr = ripped ? (t < T2.rip + 0.3 ? H.crater({ k: 0.75 + 0.25 * sm((t - T2.rip) / 0.3) }) : CRATER) : null; if (cr) { pf.plate = [...pf.plate, ...cr.under]; pf.solids = [...pf.solids, ...cr.solids]; }
       const castleF = H.xfFaces(parkW().castle, X), root = X.lift > 0 ? H.xfFaces(H.rootBall(), X) : []; const las = H.lasso(t, T2);
-      env.lights = N ? [...parkW().lights.filter(l => !ripped || l.p[1] < 150), ...lv.L] : [];
-      M3.render(ctx, cam, [...ship(), ...pf.solids, ...lv.F, ...castleF, ...root, ...las.F], { env, ground: pf.plate, shadowBlur: 0 });
-      glowAll(ctx, lv.G, 0); if (!ripped) M3.glowAt(ctx, cam, [0, 165.8, 2.2], 6, '#ffd890', 0.5);
-      H.fireworks(ctx, cam, t, H.BURSTS.filter(b => b.t < T2.tug));
+      const sh = H.megaShip(t, T2, { night: N });
+      env.lights = N ? [...parkW().lights.filter(l => !ripped || l.p[1] < 150), ...lv.L, ...sh.lights] : [];
+      M3.render(ctx, cam, [...sh.F, ...pf.solids, ...lv.F, ...castleF, ...root, ...las.F], { env, ground: pf.plate, shadowBlur: 0 });
+      shipFx(ctx, sh, t); glowAll(ctx, lv.G, 0); if (!ripped) M3.glowAt(ctx, cam, [0, 165.8, 2.2], 6, '#ffd890', 0.5);
+      H.fireworks(ctx, cam, t, H.BURSTS.filter(b => b.t < T2.lasso0 + 0.2));
       if (t > T2.tug && !ripped) H.cracks(ctx, cam, (t - T2.tug) / (T2.rip - T2.tug));
-      H.dust(ctx, cam, [0, 172, 2], T2.rip, t, { n: 30, life: 3.6 }); H.debris(ctx, cam, H.xfPoint([0, 175, -6], X), T2.rip + 0.2, t, { n: 46 });
+      // the strain: dust puffing out of the cracks all around the castle's foot, pebbles jumping
+      if (t > T2.tug - 0.1) for (let k = 0; k < 9; k++) { const an = k / 9 * Math.PI * 2 + 0.3; H.dust(ctx, cam, [Math.cos(an) * 25, 175 + Math.sin(an) * 18, 0.4], T2.tug + (k % 5) * 0.35, t, { n: 9, life: 2.2, seed: 40 + k }); }
+      if (t > T2.tug && t < T2.rip) H.debris(ctx, cam, [0, 158, 0.3], T2.tug + 0.4 + Math.floor((t - T2.tug) / 0.5) * 0.5, t, { n: 10, seed: Math.floor(t * 2) });
+      H.dust(ctx, cam, [0, 172, 2], T2.rip, t, { n: 36, life: 3.8 }); H.debris(ctx, cam, H.xfPoint([0, 175, -6], X), T2.rip + 0.2, t, { n: 46 });
       if (ripped) { H.spray(ctx, cam, CRATER.pipeEnd, T2.rip + 0.4, t); H.sparks(ctx, cam, [14, 168, -0.5], t); }
-      if (t > T2.fly1 - 0.1) H.dust(ctx, cam, [H.SHIP.x + 50, H.SHIP.y, H.deckZ()], T2.fly1, t, { n: 14, life: 2, col: '#c8d0e0', seed: 9 }); }));
+      // the landing on the deck: dust and earth bursting off the deck, spray where the hull slams down
+      if (t > T2.fly1 - 0.1) { const dk = H.megaDeck(t, T2); H.dust(ctx, cam, dk, T2.fly1, t, { n: 30, life: 2.6, col: '#a08a70', seed: 9 }); H.debris(ctx, cam, dk, T2.fly1, t, { n: 40, seed: 12 });
+        H.dust(ctx, cam, [sh.m.x - 120, sh.m.y - 26, 1], T2.fly1 + 0.1, t, { n: 24, life: 2.0, col: '#d8e4f0', seed: 14 }); H.dust(ctx, cam, [sh.m.x + 110, sh.m.y - 26, 1], T2.fly1 + 0.15, t, { n: 24, life: 2.0, col: '#d8e4f0', seed: 15 }); } }));
+    // the park after the theft: the castle is gone, the crater smokes, things explode out of it, the ferris wheel rocks / falls
+    if (mode === 'holed') layers.push(L(-74, 1, (ctx, t) => { const pf = parkFaces(0, 0, 0, { hole: true }); pf.plate = [...pf.plate, ...CRATER.under];
+      const R = H.rides(t, N, { noFerris: true, frozen: 3.3 }); const fw = H.ferrisWheel(t, N, { phi: H.wheelPhi(t, o.wheel ?? 'wobble'), spin: false, spinT: 3.3 });
+      const riders = H.riderSprites([...R.R, ...fw.R], t, { night: N, panic: true });
+      const people = H.crowdSprites(crowd.filter(plazaOK), t, o.crowdT ?? { notice: -2, shock: -1, anger: 1.5 }, { night: N });
+      env.lights = N ? [...parkW().lights.filter(l => l.p[1] < 150), ...R.L, { p: [0, 175, 4], col: [1, 0.6, 0.3], I: 0.7, r: 40 }] : [];
+      const sh = o.ship ? H.megaShip(H.HK.sail0 + 1.2 + t, H.HK, { night: N }) : null;
+      M3.render(ctx, cam, [...(sh ? sh.F : []), ...pf.solids, ...CRATER.solids, ...R.F, ...fw.F, ...riders, ...people], { env, ground: pf.plate, shadowBlur: 0 }); if (sh) shipFx(ctx, sh, t);
+      glowPark(ctx, [...R.G, ...fw.G], 0.85); H.craterFire(ctx, cam, [0, 175, -3], t);
+      H.spray(ctx, cam, CRATER.pipeEnd, -1, t); H.sparks(ctx, cam, [14, 168, -0.5], t);
+      for (const [k, e] of (o.explode ?? []).entries()) H.explosion(ctx, cam, [(k % 2 ? 6 : -5), 178, -1], e, t, { seed: 5 + k, s: 1.1 });
+      const hh = H.wheelHit(o.wheel); if (hh) H.dust(ctx, cam, [H.FERRIS.x, H.FERRIS.y - 30, 1], hh, t, { n: 40, life: 3.2, col: '#6a5a4a', seed: 21 });
+    }));
     if (mode === 'after') layers.push(L(-74, 1, (ctx, t) => { const s0 = o.slide0 ?? 0.3, s1 = o.slide1 ?? 1.9; const u = clamp((t - s0) / (s1 - s0)); const dy = 900 * Math.pow(u, 2.2), rip = u > 0 && u < 1 ? Math.sin(u * Math.PI) : 0;
       const pf = parkFaces(dy, Math.sin(u * Math.PI) * 6, rip); pf.plate = [...pf.plate, ...CRATER.under]; const lv = living(t + 7, dy, { T: { notice: -9, shock: -9, anger: -9 }, panic: true });
       env.lights = N && dy < 600 ? [...parkW().lights.map(l => ({ ...l, p: [l.p[0], l.p[1] + dy, l.p[2]] })), ...lv.L] : [];
@@ -104,24 +127,88 @@ export function makeDLSets(K, A) {
       H.steam?.(ctx, cam, t); })); }
     if (mode === 'gone') layers.push(L(-74, 1, (ctx, t) => { const people = H.crowdSprites(crowd.filter(p => p.zone === 'plaza'), t + 9, { notice: 0, shock: 0, anger: 0 }, { night: N });
       env.lights = []; M3.render(ctx, cam, people, { env, shadows: false }); H.spray(ctx, cam, CRATER.pipeEnd, -1, t); H.sparks(ctx, cam, [14, 168, -0.5], t); }));
-    if (mode === 'return') layers.push(L(-74, 1, (ctx, t) => { const u = clamp((t - (o.back0 ?? 0.3)) / (o.backDur ?? 1.6)); const e = 1 - Math.pow(1 - u, 2.4); const dy = 900 * (1 - e), lift = Math.sin(u * Math.PI) * 5, rip = Math.sin(u * Math.PI) * (1 - u);
-      const pf = parkFaces(dy, lift, rip, { castle: true }); const landed = (o.back0 ?? 0.3) + (o.backDur ?? 1.6); const lv = living(t, dy, { T: t > landed ? { cheer: true, cheer0: landed } : { notice: -9, shock: 99 } });
-      env.lights = N ? [...parkW().lights.map(l => ({ ...l, p: [l.p[0], l.p[1] + dy, l.p[2]] })), ...lv.L] : [];
-      M3.render(ctx, cam, [...D.ship(shipX, shipY, { len: SL }), ...pf.solids, ...lv.F], { env, ground: pf.plate, shadowBlur: 0 }); glowAll(ctx, lv.G, dy, 1 - clamp(dy / 900));
-      H.fireworks(ctx, cam, t - landed, H.BURSTS.map(b => ({ ...b, t: b.t + 0.35 }))); }));
+    // the ending: the castle flies back from the ship (moored where it lifted it) into its own hole, slams home, the crowd cheers, fireworks
+    if (mode === 'return') layers.push(L(-74, 1, (ctx, t) => { const T2 = H.HK, b0 = o.back0 ?? 0.3, fd = o.backDur ?? 1.8, dd = 0.45, landed = b0 + fd + dd;
+      let X; if (t < b0) X = H.castleXf(T2.fly1, T2);
+      else if (t < b0 + fd) { const u = (t - b0) / fd; X = H.castleXf(T2.fly1 - (T2.fly1 - T2.fly0) * u, T2); }
+      else if (t < landed) { const u = (t - b0 - fd) / dd; X = H.castleXf(T2.fly0 - (T2.fly0 - T2.rip) * u * u, T2); }
+      else { const b = Math.max(0, 1 - (t - landed) / 0.5); X = { d: [0, 0, Math.abs(Math.sin((t - landed) * 13)) * 1.2 * b], axis: [1, 0, 0], a: 0, piv: [0, 175, 0], lift: 0 }; }
+      const home = t >= landed; const pf = parkFaces(0, 0, 0, { hole: !home }); if (!home) { pf.plate = [...pf.plate, ...CRATER.under]; pf.solids = [...pf.solids, ...CRATER.solids]; }
+      const lv = living(t, 0, { T: home ? { cheer: true, cheer0: landed } : { notice: -2, shock: 99 } });
+      const castleF = H.xfFaces(parkW().castle, X), root = !home ? H.xfFaces(H.rootBall(), X) : [];
+      const sh = H.megaShip(T2.fly0, T2, { night: N });
+      env.lights = N ? [...parkW().lights.filter(l => home || l.p[1] < 150), ...lv.L, ...sh.lights] : [];
+      M3.render(ctx, cam, [...sh.F, ...pf.solids, ...lv.F, ...castleF, ...root], { env, ground: pf.plate, shadowBlur: 0 });
+      shipFx(ctx, sh, t); if (home) { glowAll(ctx, lv.G, 0); M3.glowAt(ctx, cam, [0, 165.8, 2.2], 6, '#ffd890', 0.5 * clamp((t - landed) / 0.4)); } else glowPark(ctx, lv.G);
+      // lift-off from the deck, the landing: a ring of dust, earth flying, then fireworks all over the sky
+      H.dust(ctx, cam, H.megaDeck(T2.fly0, T2), b0, t, { n: 20, life: 2.0, col: '#a08a70', seed: 19 });
+      for (let k = 0; k < 10; k++) { const an = k / 10 * Math.PI * 2; H.dust(ctx, cam, [Math.cos(an) * 26, 175 + Math.sin(an) * 20, 0.5], landed + (k % 3) * 0.05, t, { n: 10, life: 2.4, seed: 60 + k }); }
+      H.debris(ctx, cam, [0, 158, 0.5], landed, t, { n: 50, seed: 23 }); H.dust(ctx, cam, [0, 172, 2], landed, t, { n: 30, life: 3.0, seed: 24 });
+      if (home) { H.fireworks(ctx, cam, t - landed - 0.15, H.BURSTS); H.fireworks(ctx, cam, t - landed - 1.6, H.BURSTS.map(b => ({ ...b, P: [-b.P[0], b.P[1], b.P[2] + 8], seed: b.seed + 20 }))); } }));
     if (N) layers.push(L(-20, 1, (ctx, t) => S3.dust(ctx, t, 16, '#ffd8b0', 4, [0, 200, 1920, 800])));
     return { ambience: N ? 'night' : 'city', vignette: N ? 0.3 : 0.14, noFit: true, worldHost: true, sun3d: S3.sunOf({ shx: -0.5, shy: 0.22 }), layers, _cam: cam, _ship: t => shipAt(t), _shipLen: SL };
   }
   park.cam = () => M3.camera(D.PARK_CAM);
 
   // ================================================================ THE EMPTY LOT (crime scene)
-  function lot(o = {}) { const time = o.time ?? 'dawn'; const cam = M3.camera(D.LOT_CAM); const env = { ...ENVS[time === 'night' ? 'night' : time === 'day' ? 'day' : 'dawn'] };
-    let W = null; const w = () => (W ??= D.lot({ night: time === 'night', tape: o.tape !== false, crater: { under: CRATER.under, solids: [] } }));
-    return { ambience: time === 'night' ? 'night' : 'wind', vignette: 0.18, noFit: true, worldHost: true, sun3d: S3.sunOf({ shx: time === 'dawn' ? 0.6 : -0.5, shy: 0.22 }), layers: [
-      ...skyLayer(time, 520, { sunX: 1500, moonX: 1500 }),
-      L(-80, 1, S3.cached(ctx => { r3(ctx, cam, w().solids, { env, ground: w().ground, shadowBlur: 1.5 }); S3.haze(ctx, 380, 560, time === 'dawn' ? '#f0b8a0' : '#dbe6f2', 0.25); }, BOX3, 2)),
-    ] };
+  function lot(o = {}) { const time = o.time ?? 'dawn', N = time === 'night'; const cam = M3.camera(D.LOT_CAM); const env = { ...ENVS[N ? 'night' : time === 'day' ? 'day' : 'dawn'] };
+    let W = null; const w = () => (W ??= D.lot({ night: N, tape: o.tape !== false, crater: { under: CRATER.under, solids: [] }, cars: !(o.crowd) }));
+    // v2: the rest of the park is still there — only the castle is gone (crater), the ferris wheel rocks / falls / lies on its side
+    const withPark = o.park !== false; let PW = null; const pw = () => (PW ??= D.park({ night: N, noCastle: true }));
+    const wheel = o.wheel ?? 'fallen', staticWheel = wheel === 'fallen' || wheel === 'up'; const crowd = o.crowd ? H.makeCrowd({ plaza: 110, inner: 0, y0: 22, y1: 64 }).filter(p => p.zone === 'plaza' && p.y > 21) : [];
+    const parkLights = () => (N ? pw().lights.filter(l => l.p[1] < 150) : []);
+    const layers = [...skyLayer(time, 520, { sunX: 1500, moonX: 1500 }),
+      L(-80, 1, S3.cached(ctx => { env.lights = parkLights(); r3(ctx, cam, w().solids, { env, ground: w().ground, shadowBlur: 1.5 });
+        if (withPark) { const p = pw(), R = H.rides(3.3, N, { noFerris: true, frozen: 3.3, lit: N }); env.lights = [...parkLights(), ...R.L];
+          if (staticWheel) { const fw = H.ferrisWheel(0, N, { phi: H.wheelPhi(0, wheel), spin: false, spinT: 3.3, lit: N && wheel !== 'fallen' }); R.F.push(...fw.F); R.G.push(...fw.G); }
+          r3(ctx, cam, [...p.solids, ...CRATER.solids, ...R.F], { env, ground: [...p.plate.filter(F => !CRATER_PATCH(F)), ...CRATER.under], shadowBlur: 1.5,
+            after: g => { if (N) { for (const [x, y, z, r_, c, al] of p.glows) if (!(Math.abs(x) < 24 && y > 150 && y < 200)) M3.glowAt(g, cam, [x, y, z], r_, c, al); for (const [x, y, z, r_, c, al] of R.G) M3.glowAt(g, cam, [x, y, z], r_, c, al * 0.8); } } }); }
+        S3.haze(ctx, 380, 560, time === 'dawn' ? '#f0b8a0' : N ? '#2a2a5a' : '#dbe6f2', N ? 0.12 : 0.25); }, BOX3, 2)),
+    ];
+    if (withPark) layers.push(L(-74, 1, (ctx, t) => { const fw = staticWheel ? { F: [], G: [] } : H.ferrisWheel(t, N, { phi: H.wheelPhi(t, wheel), spin: false, spinT: 3.3, lit: N });
+      const people = crowd.length ? H.crowdSprites(crowd, t, o.crowdT ?? { notice: -2, shock: -1, anger: 2 }, { night: N }) : [];
+      env.lights = [...parkLights(), { p: [0, 175, 4], col: [1, 0.6, 0.3], I: N ? 0.7 : 0, r: 40 }];
+      M3.render(ctx, cam, [...fw.F, ...people], { env, shadows: false }); if (N) for (const [x, y, z, r_, c, al] of fw.G) M3.glowAt(ctx, cam, [x, y, z], r_, c, al * 0.8);
+      if (N) H.craterFire(ctx, cam, [0, 175, -3], t, 0.8);
+      for (const [k, e] of (o.explode ?? []).entries()) H.explosion(ctx, cam, [(k % 2 ? 5 : -4), 178, -1], e, t, { seed: 7 + k, s: 1.0 });
+      if (o.smoke !== false) smokeWisp(ctx, cam, [2, 178, 0], t, N);
+      const hh = H.wheelHit(wheel); if (hh) H.dust(ctx, cam, [H.FERRIS.x, H.FERRIS.y - 30, 1], hh, t, { n: 40, life: 3.2, col: N ? '#5a5048' : '#b8a088', seed: 21 }); }));
+    return { ambience: N ? 'night' : 'wind', vignette: 0.18, noFit: true, worldHost: true, sun3d: S3.sunOf({ shx: time === 'dawn' ? 0.6 : -0.5, shy: 0.22 }), layers };
   }
+  // ================================================================ THE SHIP CLOSE-UP: the castle lands on the deck, the ship sails off
+  function shipShot(o = {}) { const N = true; const SSx = { ...H.SS, ...(o.T ?? {}) }; const cam = M3.camera({ pos: [-30, -270, 16], pitch: 0.05, yaw: 0.02, f: 1300, cx: 960, cy: 560 });
+    const env = { ...ENVS.night, fogD: [400, 5000], fogMax: 0.5 }; let PW = null; const pw = () => (PW ??= D.park({ night: true, noCastle: true }));
+    const sx = t => (t < SSx.sail0 ? 0 : 30 * (t - SSx.sail0) ** 2), sv = t => (t < SSx.sail0 ? 0 : 60 * (t - SSx.sail0));
+    const heaveAt = t => { const h = t - SSx.hit; return (h > 0 ? -2.6 * Math.exp(-h * 1.5) * Math.cos(h * 5) : 0) + Math.sin(t * 0.9) * 0.25; };
+    const rollAt = t => { const h = t - SSx.hit; return (h > 0 ? 0.022 * Math.exp(-h * 1.2) * Math.sin(h * 4) : 0) + Math.sin(t * 0.7) * 0.004; };
+    const base = [H.CASTLE[0], H.CASTLE[1], 0], bay = SH.bayCenter();
+    const castleX = t => { const deck = [sx(t) + bay[0], bay[1], SH.SHIP3.D + 4 + heaveAt(t)]; const d0 = M3.sub(deck, base);
+      if (t < SSx.hit) { const u = t / SSx.hit; return { d: [d0[0] - 70 * (1 - u), d0[1] + 30 * (1 - u), d0[2] + 120 * (1 - u * u)], axis: [0.3, 1, 0], a: 0.28 * (1 - u), piv: base, lift: 1 }; }
+      const b = Math.max(0, 1 - (t - SSx.hit) / 0.5); return { d: [d0[0], d0[1], d0[2] + Math.abs(Math.sin((t - SSx.hit) * 12)) * 2.2 * b], axis: [0.3, 1, 0], a: Math.sin((t - SSx.hit) * 10) * 0.035 * b, piv: base, lift: 1 }; };
+    return { ambience: 'ocean', vignette: 0.28, noFit: true, worldHost: true, sun3d: S3.sunOf({ shx: -0.5, shy: 0.22 }), _cam: cam, layers: [
+      ...skyLayer('night', 560, { moonX: 1560, clouds: [] }),
+      L(-80, 1, S3.cached(ctx => { env.lights = []; const G = [M3.face([[-9000, -262, 0], [9000, -262, 0], [9000, 9000, 0], [-9000, 9000, 0]], '#14284a', { sky: 0.6, gloss: 0.95, tex: 'water', texSize: 9, patchA: 0.5, two: true })];
+        // the far shore: a dark low coast with the park's lights far away on the right
+        const S = []; const r = M3.rng(4); for (let i = 0; i < 40; i++) { const x = -3000 + i * 160 + r() * 60; S.push(...M3.box(x, 2600, 0, x + 120 + r() * 80, 2700, 8 + r() * 26, '#151a2c')); }
+        r3(ctx, cam, S, { env, ground: G, shadowBlur: 0 });
+        for (let i = 0; i < 70; i++) { const P = cam.proj([-2600 + r() * 5600, 2590, 3 + r() * 20]); if (P[2] < 1) continue; ctx.fillStyle = r() < 0.5 ? 'rgba(255,214,150,0.8)' : 'rgba(255,240,210,0.7)'; ctx.fillRect(P[0], P[1], 1.6, 1.6); } }, BOX3, 2)),
+      L(-74, 1, (ctx, t) => { const sh = SH.shipFaces(sx(t), 0, { night: true, heave: heaveAt(t), roll: rollAt(t) }); const X = castleX(t);
+        const castleF = H.xfFaces(pw().castle, X), root = H.xfFaces(H.rootBall(), X);
+        env.lights = [...sh.lights, { p: [sx(t) + bay[0], -40, SH.SHIP3.D + 30], col: [1, 0.85, 0.65], I: 1.1, r: 70 }];
+        M3.render(ctx, cam, [...sh.F, ...castleF, ...root], { env, shadows: false });
+        for (const g of sh.glows) M3.glowAt(ctx, cam, g.slice(0, 3), g[3], g[4], g[5]); SH.reflections(ctx, cam, sh.glows, t); SH.wake(ctx, cam, sx(t), 0, sv(t), t, { wakeLen: 200 });
+        // the impact: earth and dust bursting off the deck, spray along the hull as it slams down
+        const dk = [sx(t) + bay[0], bay[1] - 10, SH.SHIP3.D + 2]; H.dust(ctx, cam, dk, SSx.hit, t, { n: 34, life: 2.8, col: '#a08a70', seed: 9 }); H.debris(ctx, cam, dk, SSx.hit, t, { n: 60, seed: 12 });
+        for (let k = 0; k < 3; k++) H.dust(ctx, cam, [sx(t) + bay[0] - 30 + k * 30, -SH.SHIP3.B / 2 - 3, 1.5], SSx.hit + 0.08 + k * 0.04, t, { n: 8, life: 1.4, col: '#9fb2c8', seed: 30 + k });
+        if (t < SSx.hit) { const C = cam.proj(H.xfPoint([0, 175, 30], X)); ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createRadialGradient(C[0], C[1], 0, C[0], C[1], 260); g.addColorStop(0, 'rgba(255,220,170,0.12)'); g.addColorStop(1, 'rgba(255,220,170,0)'); ctx.fillStyle = g; ctx.fillRect(C[0] - 260, C[1] - 260, 520, 520); ctx.restore(); } }),
+      L(-20, 1, (ctx, t) => S3.dust(ctx, t, 10, '#c8d8f0', 3, [0, 300, 1920, 700])),
+    ] }; }
+  /** a slow column of smoke still rising out of the crater (always on, gentle) */
+  function smokeWisp(ctx, cam, P, t, N) { const C = cam.proj(P); if (C[2] < 1) return; const k = cam.F / C[2]; ctx.save(); ctx.filter = `blur(${Math.max(2, k * 1.4)}px)`;
+    for (let i = 0; i < 14; i++) { const ph = ((t * 0.12 + i / 14) % 1); const x = C[0] + Math.sin(ph * 5 + i) * 4 * k + ph * 10 * k, y = C[1] - ph * 55 * k, r_ = (3 + ph * 9) * k;
+      ctx.fillStyle = N ? `rgba(40,40,52,${0.35 * Math.sin(ph * Math.PI)})` : `rgba(120,110,110,${0.28 * Math.sin(ph * Math.PI)})`; ctx.beginPath(); ctx.arc(x, y, r_, 0, TAU); ctx.fill(); }
+    ctx.restore(); }
+
 
   // ================================================================ generic real-3D world (one cached render + optional live layer)
   function world3d(spec) { let W = null; const w = () => (W ??= spec.build()); const cam = M3.camera(spec.cam);
@@ -276,8 +363,8 @@ export function makeDLSets(K, A) {
     after: (ctx, cam, W) => { const [x, y, z] = W.dome; M3.glowAt(ctx, cam, [x, y - 7.3, z + 1.6], 5, '#ffcf80', 0.35); M3.glowAt(ctx, cam, [x + 10, y - 3.3, z + 2], 4, '#ffcf80', 0.25);
       const r = rng(5); for (let i = 0; i < 160; i++) { const P = [-700 + r() * 600, 600 + r() * 700, 0.5]; M3.glowAt(ctx, cam, P, 3 + r() * 3, r() < 0.7 ? '#ffd08a' : '#bcd4ff', 0.5); } } }); }
 
-  const ALL = { park, lot, oresund, tivoli, vagon, feria, obs };
-  const OUT = ['park', 'lot', 'oresund', 'tivoli', 'vagon', 'obs'];
+  const ALL = { park, lot, shipShot, oresund, tivoli, vagon, feria, obs };
+  const OUT = ['park', 'lot', 'shipShot', 'oresund', 'tivoli', 'vagon', 'obs'];
   const out = Object.fromEntries(Object.entries(ALL).map(([k, f]) => [k, o => { const fn = () => f(o); fn._outdoor = OUT.includes(k); fn._opts = o; return fn; }]));
   out.vAt = vAt; out.VPATH = VPATH; out.parkCam = () => M3.camera(D.PARK_CAM); out.hookCam = () => M3.camera(H.HOOK_CAM); out.lotCam = () => M3.camera(D.LOT_CAM);
   return out;
