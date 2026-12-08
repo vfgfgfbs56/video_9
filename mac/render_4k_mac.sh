@@ -8,10 +8,13 @@
 set -u
 HERE=$(cd "$(dirname "$0")" && pwd)
 PRJ=$(cd "$HERE/.." && pwd); ROOT=$(cd "$PRJ/.." && pwd); ENG=$ROOT/engine
-OUT=$PRJ/out; CH=$OUT/chunks4k; mkdir -p "$CH"
-WORKERS=${WORKERS:-3}; STEP=900
+RES=${RES:-2160}                         # RES=1080 bash mac/render_4k_mac.sh  -> fast 1080p version
+if [ "$RES" = 1080 ]; then SCALE=1; NEED_MB=2000; WORKERS=${WORKERS:-5}; NAME=disneyland_1080p
+else SCALE=2; NEED_MB=3500; WORKERS=${WORKERS:-3}; NAME=disneyland_4k; fi
+OUT=$PRJ/out; CH=$OUT/chunks$RES; [ "$RES" = 2160 ] && CH=$OUT/chunks4k; mkdir -p "$CH"
+STEP=900
 PY=$ROOT/.venv/bin/python3; [ -x "$PY" ] || PY=python3
-export CH ENG PRJ STEP
+export CH ENG PRJ STEP SCALE NEED_MB
 
 # keep the Mac awake while this script runs (display may sleep)
 caffeinate -i -w $$ &
@@ -51,7 +54,7 @@ CNT=$(wc -l < "$CH/list.txt"); EXP=$(( (N + STEP - 1) / STEP ))
 FF=$(node -e "import('$ENG/node_modules/ffmpeg-static/index.js').then(m=>console.log(m.default))" 2>/dev/null); [ -z "$FF" ] && FF=ffmpeg
 "$FF" -y -loglevel error -f concat -safe 0 -i "$CH/list.txt" -c copy "$OUT/disneyland_video.mp4" || exit 1
 "$PY" -I "$ROOT/audio/mix.py" "$OUT/cues.json" "$OUT/disneyland_audio.wav" --from 0 --to $(python3 -c "print($N/30)") || exit 1
-"$FF" -y -loglevel error -i "$OUT/disneyland_video.mp4" -i "$OUT/disneyland_audio.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$OUT/disneyland_4k.mp4" || exit 1
+"$FF" -y -loglevel error -i "$OUT/disneyland_video.mp4" -i "$OUT/disneyland_audio.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$OUT/$NAME.mp4" || exit 1
 rm -f "$OUT/disneyland_video.mp4"
-echo "[done] $OUT/disneyland_4k.mp4  (subtítulos: $OUT/disneyland.srt)"
+echo "[done] $OUT/$NAME.mp4  (subtítulos: $OUT/disneyland.srt)"
 echo "Cuando confirmes que el video está bien, puedes borrar $CH para liberar espacio."
